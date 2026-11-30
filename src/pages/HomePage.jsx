@@ -212,10 +212,10 @@ export default function HomePage({ onOpenQuizModal, onSelectCourse, onNavigate }
                 <div className="pt-6 mt-6 border-t border-purple-100/80 flex items-center space-x-3">
                   <button
                     onClick={() => onSelectCourse(course.id)}
-                    className="flex-1 py-3 rounded-xl text-xs font-bold bg-purple-50 hover:bg-purple-100 text-purple-900 border border-purple-200 transition-colors flex items-center justify-center space-x-1"
+                    className="flex-1 py-3 rounded-xl text-xs font-bold bg-purple-50 hover:bg-purple-100 text-purple-900 border border-purple-200 transition-colors flex items-center justify-center space-x-1.5"
                   >
-                    <span>Xem Đề Cương & Bài Học</span>
-                    <ChevronRight className="w-4 h-4" />
+                    <BookOpen className="w-4 h-4 text-purple-primary" />
+                    <span>Đọc Giáo Trình Số Hóa</span>
                   </button>
 
                   <button

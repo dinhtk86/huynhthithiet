@@ -117,17 +117,17 @@ export default function LearningHubPage({ onSelectCourse, onOpenQuizModal }) {
               </div>
 
               {/* Actions */}
-              <div className="flex items-center space-x-3 self-end sm:self-auto">
+              <div className="flex flex-wrap items-center gap-2 self-end sm:self-auto">
                 <button
                   onClick={() => onSelectCourse(course.id)}
-                  className="px-4 py-2.5 rounded-xl text-xs font-bold border border-purple-200 text-purple-900 hover:bg-purple-50 transition-colors flex items-center space-x-1"
+                  className="px-4 py-2.5 rounded-xl text-xs font-bold bg-purple-50 text-purple-900 border border-purple-200 hover:bg-purple-100 transition-colors flex items-center space-x-1.5"
                 >
-                  <span>Xem đề cương chi tiết</span>
-                  <ChevronRight className="w-4 h-4" />
+                  <BookOpen className="w-4 h-4 text-purple-primary" />
+                  <span>Đọc giáo trình số hóa</span>
                 </button>
                 <button
                   onClick={() => onOpenQuizModal(course.id)}
-                  className="px-5 py-2.5 rounded-xl text-xs font-bold bg-purple-primary text-white btn-3d shadow-3d-sm flex items-center space-x-1.5"
+                  className="px-4 py-2.5 rounded-xl text-xs font-bold bg-purple-primary text-white btn-3d shadow-3d-sm flex items-center space-x-1.5"
                 >
                   <Sparkles className="w-4 h-4" />
                   <span>Ôn tập 300 câu</span>

@@ -73,3 +73,34 @@
   border: 1px solid rgba(196, 167, 245, 0.5);
   box-shadow: 0 4px 10px rgba(50, 16, 95, 0.06);
 }
+
+/* Print Styles for Digitized Textbooks & Materials */
+@media print {
+  header, nav, footer, button {
+    display: none !important;
+  }
+  body, html {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+  }
+  article, section {
+    page-break-inside: auto;
+    break-inside: auto;
+  }
+  h1, h2, h3, h4 {
+    page-break-after: avoid;
+    break-after: avoid;
+    color: #32105F !important;
+  }
+  figure, svg {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    max-width: 100% !important;
+  }
+  .card-3d, .shadow-3d-lg, .shadow-3d-md, .shadow-3d-sm {
+    box-shadow: none !important;
+    border: 1px solid #E5E7EB !important;
+  }
+}

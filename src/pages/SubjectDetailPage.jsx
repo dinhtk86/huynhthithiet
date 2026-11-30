@@ -1,15 +1,31 @@
 import React, { useState } from 'react';
-import { ArrowLeft, BookOpen, Layers, Sparkles, CheckCircle2, ChevronRight, Eye, EyeOff, ShieldCheck, FileText, Download } from 'lucide-react';
+import { 
+  ArrowLeft, 
+  BookOpen, 
+  Layers, 
+  Sparkles, 
+  CheckCircle2, 
+  ChevronRight, 
+  Eye, 
+  EyeOff, 
+  ShieldCheck, 
+  FileText, 
+  Download,
+  BookMarked
+} from 'lucide-react';
 import CourseIcon3D from '../components/CourseIcon3D';
+import DigitalTextbookReader from '../components/DigitalTextbookReader';
 import { manifest, questionsByCourse } from '../data/questions';
+import { getCourseTextbook } from '../data/textbooks';
 
 export default function SubjectDetailPage({ courseId, onBack, onOpenQuizModal }) {
-  const [activeTab, setActiveTab] = useState('chapters'); // 'chapters' | 'questions' | 'references'
+  const [activeTab, setActiveTab] = useState('textbook'); // 'textbook' | 'chapters' | 'questions'
   const [revealedExplanations, setRevealedExplanations] = useState({});
   const [selectedChapterFilter, setSelectedChapterFilter] = useState('all');
 
   const courseObj = manifest.courses.find((c) => c.id === courseId) || manifest.courses[0];
   const allCourseQuestions = questionsByCourse[courseId] || [];
+  const currentTextbook = getCourseTextbook(courseId);
 
   const toggleExplanation = (qId) => {
     setRevealedExplanations((prev) => ({
@@ -70,30 +86,52 @@ export default function SubjectDetailPage({ courseId, onBack, onOpenQuizModal })
       </div>
 
       {/* Navigation Tabs */}
-      <div className="flex items-center space-x-2 border-b border-purple-200 pb-2">
+      <div className="flex items-center space-x-2 border-b border-purple-200 pb-2 overflow-x-auto">
+        <button
+          onClick={() => setActiveTab('textbook')}
+          className={`px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center space-x-2 shrink-0 ${
+            activeTab === 'textbook'
+              ? 'bg-purple-primary text-white shadow-3d-sm'
+              : 'text-slate-600 hover:text-purple-primary hover:bg-purple-50'
+          }`}
+        >
+          <BookMarked className="w-4 h-4" />
+          <span>Giáo trình điện tử toàn văn</span>
+        </button>
         <button
           onClick={() => setActiveTab('chapters')}
-          className={`px-5 py-2.5 rounded-2xl text-sm font-bold transition-all ${
+          className={`px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center space-x-2 shrink-0 ${
             activeTab === 'chapters'
               ? 'bg-purple-primary text-white shadow-3d-sm'
               : 'text-slate-600 hover:text-purple-primary hover:bg-purple-50'
           }`}
         >
-          Nội dung Đề cương & Các chương ({courseObj.chaptersCount})
+          <Layers className="w-4 h-4" />
+          <span>Cấu trúc đề cương ({courseObj.chaptersCount} chương)</span>
         </button>
         <button
           onClick={() => setActiveTab('questions')}
-          className={`px-5 py-2.5 rounded-2xl text-sm font-bold transition-all ${
+          className={`px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center space-x-2 shrink-0 ${
             activeTab === 'questions'
               ? 'bg-purple-primary text-white shadow-3d-sm'
               : 'text-slate-600 hover:text-purple-primary hover:bg-purple-50'
           }`}
         >
-          Ngân hàng 300 câu trắc nghiệm
+          <FileText className="w-4 h-4" />
+          <span>Ngân hàng 300 câu trắc nghiệm</span>
         </button>
       </div>
 
-      {/* Tab 1: Chapters View */}
+      {/* Tab 1: Full Interactive Digital Textbook Reader */}
+      {activeTab === 'textbook' && (
+        <DigitalTextbookReader
+          textbook={currentTextbook}
+          onOpenQuizModal={onOpenQuizModal}
+          courseId={courseId}
+        />
+      )}
+
+      {/* Tab 2: Chapters View */}
       {activeTab === 'chapters' && (
         <div className="space-y-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -141,7 +179,7 @@ export default function SubjectDetailPage({ courseId, onBack, onOpenQuizModal })
         </div>
       )}
 
-      {/* Tab 2: Question Bank Explorer */}
+      {/* Tab 3: Question Bank Explorer */}
       {activeTab === 'questions' && (
         <div className="space-y-6">
           {/* Chapter filter selector */}
