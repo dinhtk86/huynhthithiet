@@ -6,14 +6,10 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "htt_edtech_db"
-database_id = "your-d1-database-id-here"
+database_id = "3aa33855-80af-4c73-a836-3fdb24474e35"
 
 # Environment Variables (Non-sensitive)
 [vars]
 ENVIRONMENT = "production"
 APP_NAME = "Huynh Thi Thiet EdTech Portal"
 PROJECT_EMAIL = "dinhtk@kthcm.edu.vn"
-
-# Sensitive variables (Add via Cloudflare Dashboard or `wrangler secret put`):
-# GEMINI_API_KEY
-# GOOGLE_DRIVE_CLIENT_SECRET
