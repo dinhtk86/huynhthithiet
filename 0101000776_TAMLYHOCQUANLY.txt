@@ -1,0 +1,1775 @@
+﻿SỞ GIÁO DỤC VÀ ĐÀO TẠO THÀNH PHỐ HỒ CHÍ MINH khung doi 
+TRƯỜNG CAO ĐẲNG KINH TẾ THÀNH PHỐ HỒ CHÍ MINH
+-----🙞🙜🕮🙞🙜-----
+
+
+  
+
+
+
+
+
+GIÁO TRÌNH
+
+
+MÔN HỌC:
+	TÂM LÝ HỌC QUẢN LÝ
+	NGÀNH:
+	QUẢN TRỊ KINH DOANH
+	TRÌNH ĐỘ:
+	CAO ĐẲNG
+	
+
+
+
+
+
+
+
+
+
+Ban hành kèm theo Quyết định số:        /QĐ-…   ngày…….tháng….năm ......... …………........... của……………………………….
+
+
+
+
+
+
+
+
+
+
+
+
+Thành phố Hồ Chí Minh, năm 2019     
+(Lưu hành nội bộ)
+TUYÊN BỐ BẢN QUYỀN
+Tài liệu này thuộc loại sách giáo trình lưu hành nội bộ, nên các nguồn thông tin có thể được phép dùng nguyên bản hoặc trích dùng cho các mục đích về đào tạo và tham khảo trong quá trình học tập tại Trường Cao đẳng Kinh tế Thành phố Hồ Chí Minh.
+Mọi mục đích khác mang tính lệch lạc hoặc sử dụng với mục đích kinh doanh thiếu lành mạnh sẽ bị nghiêm cấm.
+
+
+
+
+
+
+________________
+
+
+LỜI GIỚI THIỆU
+Hoạt động quản trị đã trở thành một trọng những yếu tố có tầm quan trọng hàng đầu đối với việc phát triển của mọi tổ chức. Hoạt động quản trị là hoạt động có hướng đích, nó tác động lên đối tượng bị quản trị mà sâu xa đó chính là cơn người. Trong lý thuyết tâm lý xã hội trong quản trị, còn gọi là lý thuyết tác phong, là những quan điểm quản trị nhấn mạnh đến vai trò của yếu tố tâm lý, tình cảm, quan hệ xã hội của con người trong công việc. Chính vì thế đã đặt ra cho chúng ta cần phải nghiên cứu về tâm lí của những người lãnh đạo và lao động của các tổ chức. Bởi lẽ mỗi con người, mỗi tổ chức xã hội là một thế giới tâm lí rất phức tạp và phong phú. Thế giới tâm lí này là động lực nội tâm chi phối từ nhận thức đến hành vi của các chủ thể. Cuốn giáo trình này có thể là tài liệu tham khảo hoặc sử dụng làm giáo trình học tập cho sinh viên. 
+Môn học tâm lý học quản lý là môn học dành cho sinh viên năm thứ nhất thuộc chuyên ngành Quản trị kinh doanh. Môn học này đã được đưa vào giảng dạy tại trường Cao Đẳng Kinh Tế TP.HCM trong nhiều năm qua. Nội dung chủ yếu của học phần này bao gồm những nội dung như Tổng quan về tâm lý học, Các hiện tượng tâm lý cá nhân, các hiện tượng tâm lý tập thể và tâm lý của nhà lãnh đạo.
+Chúng tôi xin chân thành cảm ơn những tác giả của các tài liệu mà chúng tôi đã tham khảo trong quá trình biên soạn tài liệu tham khảo này. Nhân dịp này, lời cảm ơn cũng xin được gởi tới Hội đồng khoa học, các đồng nghiệp đã tham gia đóng góp những ý kiến quý báu.
+
+
+Thành phố Hồ Chí Minh, ngày 22 tháng 10 năm 2021
+DANH SÁCH THÀNH VIÊN THAM GIA BIÊN SOẠN
+
+
+ThS. Hoàng Tú Uyên
+	Chủ biên
+	ThS. Huỳnh Thị Thiệt
+	Thành viên
+	ThS. Trần Kim Đính
+	Thành viên
+	ThS. Nguyễn Thị Trúc Phương
+	Thành viên
+	
+
+________________
+
+
+MỤC LỤC
+
+
+TUYÊN BỐ BẢN QUYỀN        ii
+LỜI GIỚI THIỆU        1
+MỤC LỤC        2
+CHƯƠNG TRÌNH MÔN HỌC        5
+CHƯƠNG 1. TỔNG QUAN VỀ TÂM LÝ HỌC QUẢN LÝ        13
+1.1. Tâm lý        13
+1.1.1. Khái niệm        13
+1.1.2. Đặc điểm        14
+1.1.3. Chức năng        15
+1.1.4. Bản chất        16
+1.2. Tâm lý học quản trị        20
+1.2.1. Khái niệm        20
+1.2.2. Vai trò        20
+1.2.3. Đối tượng        22
+1.2.4. Nhiệm vụ        22
+1.2.5. Phương pháp nghiên cứu        23
+CHƯƠNG 2. NHỮNG HIỆN TƯỢNG TÂM LÝ CÁ NHÂN        26
+2.1. Hoạt động nhận thức        26
+2.1.1. Nhận thức cảm tính        26
+2.1.2. Trí nhớ        26
+2.1.3. Nhận thức lý tính        27
+2.2. Tình cảm        27
+2.2.1. Khái niệm        27
+2.2.2. Vai trò        27
+2.2.3. Đặc điểm        28
+2.2.4. Các quy luật        28
+2.3. Nhân cách        29
+2.3.1. Khái niệm        29
+2.3.2. Đặc điểm        30
+2.3.3. Cấu trúc        32
+2.4. Ý chí và hành động ý chí        36
+2.4.1. Ý chí        36
+2.4.2. Hành động ý chí        36
+2.5. Ngôn ngữ        37
+2.5.1. Khái niệm        37
+2.5.2. Chức năng        37
+2.5.3. Phân loại        38
+CHƯƠNG 3. NHỮNG HIỆN TƯỢNG TÂM LÝ TẬP THỂ        40
+3.1. Khái niệm tập thể        40
+3.2. Các giai đoạn phát triển của tập thể        41
+3.3.1.        Giai đoạn hình thành        41
+3.3.2.        Giai đoạn phân hóa        41
+3.3.3.        Giai đoạn hình thành trọn và phát triển        42
+3.3. Những hiện tượng tâm lý tập thể        42
+3.3.1. Mối quan hệ giữa các thành viên        42
+3.3.2. Sự hòa hợp giữa các thành viên        43
+3.3.3. Bầu không khí tâm lý tập thể        44
+3.3.4. Dư luận trong tập thể        45
+3.3.5. Xung đột trong tập thể        46
+CHƯƠNG 4. TÂM LÝ CỦA NHÀ LÃNH ĐẠO        48
+4.1. Khái niệm nhà lãnh đạo        48
+4.2. Ngôn ngữ của nhà lãnh đạo        56
+4.2.1. Truyền đạt        56
+4.2.2. Lắng nghe        56
+4.3. Phong cách lãnh đạo        56
+4.3.1. Khái niệm        56
+4.3.2. Các phong cách lãnh đạo        57
+4.4. Nhân cách của nhà lãnh đạo        58
+4.5. Uy tín của nhà lãnh đạo        58
+4.5.1. Khái niệm        58
+4.5.2. Đặc điểm        59
+4.5.3. Vai trò        60
+4.5.4. Phân loại        60
+4.6. Quyết định của nhà lãnh đạo        61
+4.6.1. Khái niệm        61
+4.6.2. Các yếu tố ảnh hưởng đến quá trình ra quyết định        61
+4.6.3. Các phương pháp ra quyết định        62
+4.6.4. Các giai đoạn của quá trình ra quyết định        64
+TÀI LIỆU THAM KHẢO        67
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+________________
+CHƯƠNG TRÌNH MÔN HỌC
+1. Tên môn học: TÂM LÝ HỌC QUẢN LÝ 
+2. Mã môn học: MH32
+3. Vị trí, tính chất, ý nghĩa và vai trò của môn học:
+3.1. Vị trí: Giáo trình dành cho người học trình độ Cao đẳng tại trường Cao đẳng Kinh tế Thành phố Hồ Chí Minh. 
+3.2. Tính chất: Giáo trình cung cấp kiến thức, kỹ năng và năng lực tự chủ và trách nhiệm cho người học liên quan đến tâm lý học quản lý. 
+3.3. Ý nghĩa và vai trò của môn học: Tâm lý học quản lý là môn học khoa học mang tính trừu tượng và dành cho đối tượng là người học thuộc các chuyên ngành Kinh tế như Quản trị kinh doanh, Kinh doanh thương mại, Kinh doanh xuất nhập khẩu, Logistics,... Môn học này đã được đưa vào giảng dạy tại trường Cao Đẳng Kinh Tế Thành phố Hồ Chí Minh.
+4. Mục tiêu môn học:
+4.1. Về kiến thức:
+A1. Trình bày được khái niệm cơ bản về tâm lý, tâm lý học quản trị, vai trò của tâm lý học quản trị.
+A2. Giải thích được đặc điểm, chức năng, bản chất của tâm lý, các phương pháp nghiên cứu tâm lý.
+A3. Mô tả được đối tượng, nhiệm vụ của tâm lý học quản trị.
+A4. Trình bày được khái niệm của các hoạt động nhận thức, tình cảm, ý chí, hành động ý chí, nhân cách.
+A5. So sánh được các loại ngôn ngữ.
+A6. Mô tả được các giai đoạn phát triển của tập thể.
+A7. Giải thích được những hiện tượng tâm lý xã hội trong tập thể.
+A8. Trình bày được khái niệm nhà lãnh đạo, phong cách lãnh đạo.
+A9. Trình bày được khái niệm uy tín, vai trò, đặc điểm uy tín của nhà lãnh đạo.
+A10. Trình bày được khái niệm quyết định, các yếu tố ảnh hưởng đến quá trình ra quyết định.
+4.2. Về kỹ năng:
+B1. Nhận diện được các hiện tượng tâm lý cá nhân.
+B2. Vận dụng được các quy luật nhận thức, tình cảm vào trong hoạt động quản trị.
+B3. Phân tích được cấu trúc của nhân cách.
+B4. Vận dụng được các hiện tượng tâm lý tập thể để giải quyết các tình huống.
+B5. Phân tích được hoạt động ngôn ngữ của nhà lãnh đạo.
+B6. Phân biệt được uy tín thật và uy tín giả của nhà lãnh đạo.
+B7. Nhận diện được các phong cách lãnh đạo.
+B8. Vận dụng được các phương pháp ra quyết định để đưa ra quyết định. 
+B9. Phân tích được các giai đoạn của quá trình ra quyết định.
+4.3. Về năng lực tự chủ và trách nhiệm:
+C1. Ý thức được tầm quan trọng của tâm lý trong các hoạt động và trong quản trị. 
+C2. Ý thức trách nhiệm rèn luyện kỹ năng, kiến thức, thái độ để ngày càng hoàn thiện bản thân. 
+5. Nội dung môn học:
+5.1. Chương trình khung
+Mã MH
+	Tên môn học
+	Số
+tín chỉ
+	Thời gian học tập (giờ)
+	Tổng
+số
+	Lý
+thuyết
+	Thực hành
+	Kiểm
+tra
+	I
+	Các môn học chung đại cương
+	20 (11,9)
+	435
+	175
+	239
+	21
+	MH01
+	Giáo dục Chính trị
+	4 (3,1)
+	75
+	41
+	29
+	5
+	MH02
+	Pháp luật
+	2 (2,0)
+	30
+	18
+	10
+	2
+	MH03
+	Tin học
+	3 (1,2)
+	75
+	15
+	58
+	2
+	MH04
+	Ngoại ngữ (1)
+Chọn 1 trong 3 môn:
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH04.1
+	Tiếng Anh (1)
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH04.2
+	Tiếng Trung (1)
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH04.3
+	Tiếng Hàn (1)
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH05
+	Ngoại ngữ (2)
+Chọn 1 trong 3 môn:
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH05.1
+	Tiếng Anh (2)
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH05.2
+	Tiếng Trung (2)
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH05.3
+	Tiếng Hàn (2)
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH06
+	Giáo dục thể chất 1 (*)
+	1 (0,1)
+	30
+	3
+	25
+	2
+	MH07
+	Giáo dục thể chất 2 (*)
+	1 (0,1)
+	30
+	2
+	26
+	2
+	MH08
+	Giáo dục Quốc phòng và an ninh (*)
+	3 (1,2)
+	75
+	36
+	35
+	4
+	II
+	Môn học giáo dục nghề nghiệp
+	64 (29,35)
+	1.590
+	435
+	1.099
+	56
+	1
+	Môn học cơ sở ngành
+	17 (9,8)
+	375
+	135
+	224
+	16
+	MH09
+	Toán kinh tế
+	3 (2,1)
+	60
+	30
+	28
+	2
+	MH10
+	Pháp luật kinh tế
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH11
+	Kinh tế vi mô
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH12
+	Nguyên lý kế toán 
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH13
+	Nguyên lý thống kê
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH14
+	Quản trị học
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH15
+	Marketing căn bản
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH16
+	Ngoại ngữ chuyên ngành Quản trị kinh doanh
+(Chọn 1 trong 3 ngoại ngữ sau):
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH16.1
+	Tiếng Anh chuyên ngành Quản trị kinh doanh
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH16.2
+	Tiếng Trung thương mại
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH16.3
+	Tiếng Hàn thương mại
+	2 (1,1)
+	45
+	15
+	28
+	2
+	2
+	Môn học bắt buộc chuyên ngành
+	33 (13,20)
+	900
+	195
+	679
+	26
+	MH17
+	Quản trị chiến lược 
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH18
+	Quản trị chất lượng
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH19
+	Quản trị Marketing
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH20
+	Quản trị nguồn nhân lực
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH21
+	Quản trị tài chính
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH22
+	Quản trị sản xuất 
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH23
+	Quản trị chuỗi cung ứng 
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH24
+	Quản trị rủi ro
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH25
+	Quản trị kinh doanh quốc tế
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH26
+	Kỹ năng quản trị
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH27
+	Đạo đức kinh doanh và 
+văn hóa doanh nghiệp
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH28
+	Kế toán quản trị
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH29
+	Khởi sự kinh doanh
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH30
+	Thực tập quản trị doanh nghiệp
+	3 (0,3)
+	135
+	0
+	135
+	0
+	MH31
+	Thực tập cuối khóa
+	4 (0,4)
+	180
+	0
+	180
+	0
+	3
+	Môn học tự chọn chuyên ngành
+	14 (7,7)
+	315
+	105
+	196
+	14
+	3.1
+	Nhóm môn tự chọn 1 
+(Chọn 2 trong 5 môn học sau)
+	4 (2,2)
+	90
+	30
+	56
+	4
+	MH32
+	Tâm lý học quản lý
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH33
+	Tư duy thiết kế
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH34
+	Tư duy phản biện
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH35
+	Lý thuyết tài chính tiền tệ
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH36
+	Soạn thảo văn bản
+	2 (1,1)
+	45
+	15
+	28
+	2
+	3.2
+	Nhóm môn tự chọn 2 
+(Chọn 3 trong 9 môn học sau)
+	6 (3,3)
+	135
+	45
+	84
+	6
+	MH37
+	Quản trị sự thay đổi
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH38
+	Quản trị dự án
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH39
+	Thương mại điện tử
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH40
+	Tin học ứng dụng trong kinh doanh
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH41
+	Thực hành quản trị trên máy
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH42
+	Hệ thống thông tin quản lý
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH43
+	Hành vi tổ chức
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH44
+	Phân tích hoạt động kinh doanh
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH45
+	Quản trị hành chính văn phòng
+	2 (1,1)
+	45
+	15
+	28
+	2
+	3.3
+	Nhóm môn tự chọn 3
+(Chọn 2 trong 9 môn học sau)
+	4 (2,2)
+	90
+	30
+	56
+	4
+	MH46
+	Phương pháp nghiên cứu kinh doanh
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH47
+	Quản trị bán lẻ
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH48
+	Quản trị thương hiệu
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH49
+	Tổ chức sự kiện
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH50
+	Nghệ thuật lãnh đạo
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH51
+	Đàm phán thương mại
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH52
+	Thị trường chứng khoán
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH53
+	Kế toán tài chính doanh nghiệp
+	2 (1,1)
+	45
+	15
+	28
+	2
+	MH54
+	Thuế
+	2 (1,1)
+	45
+	15
+	28
+	2
+	Tổng cộng
+	84 (40,44)
+	2.025
+	610
+	1.338
+	77
+	5.2. Chương trình chi tiết môn học
+STT
+	Tên chương, mục
+	Thời gian (55 tiết)
+	Tổng số
+	Lý thuyết
+	Thảo luận, 
+bài tập
+	Kiểm tra
+	1
+	Chương 1. Tổng quan về tâm lý học quản trị
+	9
+	3
+	6
+	0
+	2
+	Chương 2. Những hiện tượng tâm lý cá nhân
+	12
+	4
+	7
+	1
+	3
+	Chương 3. Những hiện tượng tâm lý tập thể 
+	12
+	4
+	7
+	1
+	4
+	Chương 4. Tâm lý của nhà lãnh đạo
+	12
+	4
+	8
+	0
+	5
+	Ôn tập
+	10
+	0
+	10
+	0
+	
+
+	Cộng
+	55
+	15
+	38
+	2
+	6. Điều kiện thực hiện môn học:
+6.1. Phòng học Lý thuyết/Thực hành: Đáp ứng phòng học chuẩn
+6.2. Trang thiết bị dạy học: Projetor, máy vi tính, bảng, phấn
+6.3. Học liệu, dụng cụ, mô hình, phương tiện: Giáo trình, mô hình học tập,…
+6.4. Các điều kiện khác: Người học tìm hiểu thực tế về công tác xây dựng phương án khắc phục và phòng ngừa rủi ro tại doanh nghiệp.
+7. Nội dung và phương pháp đánh giá:
+7.1. Nội dung:
+- Kiến thức: Đánh giá tất cả nội dung đã nêu trong mục tiêu kiến thức
+- Kỹ năng: Đánh giá tất cả nội dung đã nêu trong mục tiêu kỹ năng.
+- Năng lực tự chủ và trách nhiệm: Trong quá trình học tập, người học cần:
++ Nghiên cứu bài trước khi đến lớp.
++ Chuẩn bị đầy đủ tài liệu học tập.
++ Tham gia đầy đủ thời lượng môn học.
++ Nghiêm túc trong quá trình học tập.
+7.2. Phương pháp:
+Người học được đánh giá tích lũy môn học như sau:
+7.2.1. Cách đánh giá
+- Áp dụng quy chế đào tạo Cao đẳng hệ chính quy ban hành kèm theo Thông tư số 09/2017/TT-LĐTBXH, ngày 13/3/2017 của Bộ trưởng Bộ Lao động – Thương binh và Xã hội.
+- Hướng dẫn thực hiện quy chế đào tạo áp dụng tại Trường Cao đẳng Kinh Tế Thành phố Hồ Chí Minh như sau:
+Điểm đánh giá
+	Trọng số
+	+ Điểm kiểm tra thường xuyên (Hệ số 1)                                                       
+	40%
+	+ Điểm kiểm tra định kỳ (Hệ số 2)                                                        
+	+ Điểm thi kết thúc môn học                                            
+	60%
+	7.2.2. Phương pháp đánh giá
+Phương pháp đánh giá
+	Phương pháp tổ chức
+	Hình thức kiểm tra
+	Chuẩn đầu ra đánh giá
+	Số cột kiểm tra
+	Thời điểm kiểm tra
+	Thường xuyên
+	Viết
+	Tự luận/Trắc nghiệm
+	A4, A5, A6, A7, B1, B2, B3, B4, C1
+	1
+	Sau 33 tiết
+	Định kỳ
+	Viết/Thuyết trình
+	Thuyết trình/Tự luận/Trắc nghiệm
+	A5, A6, A7, A8, A9, B1, B2, B3, B4, B5, B6, B7, C1, C2
+	1
+	Sau 12 tiết
+	Kết thúc môn học 
+	Viết
+	Trắc nghiệm kết hợp Tự luận
+	A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, B1, B2, B3, B4, B5, B6, B7, B8, B9, C1
+	1
+	Sau 55 tiết
+	7.2.3. Cách tính điểm
+- Điểm đánh giá thành phần và điểm thi kết thúc môn học được chấm theo thang điểm 10 (từ 0 đến 10), làm tròn đến một chữ số thập phân. 
+- Điểm môn học là tổng điểm của tất cả điểm đánh giá thành phần của môn học nhân với trọng số tương ứng. Điểm môn học theo thang điểm 10 làm tròn đến một chữ số thập phân, sau đó được quy đổi sang điểm chữ và điểm số theo thang điểm 4 theo quy định của Bộ Lao động Thương binh và Xã hội về đào tạo theo tín chỉ.
+8. Hướng dẫn thực hiện môn học
+8.1. Phạm vi, đối tượng áp dụng: Đối tượng Cao đẳng Quản trị kinh doanh
+8.2. Phương pháp giảng dạy, học tập môn học
+8.2.1. Đối với người dạy
+* Lý thuyết: Áp dụng phương pháp dạy học tích cực bao gồm: thuyết trình ngắn, nêu vấn đề, hướng dẫn đọc tài liệu, bài tập tình huống, câu hỏi thảo luận….
+* Bài tập: Phân chia nhóm nhỏ thực hiện bài tập theo nội dung đề ra.
+* Thảo luận: Phân chia nhóm nhỏ thảo luận theo nội dung đề ra.
+* Hướng dẫn tự học theo nhóm: Nhóm trưởng phân công các thành viên trong nhóm tìm hiểu, nghiên cứu theo yêu cầu nội dung trong bài học, cả nhóm thảo luận, trình bày nội dung, ghi chép và viết báo cáo nhóm.
+8.2.2. Đối với người học: Người học phải thực hiện các nhiệm vụ như sau:
+- Nghiên cứu kỹ bài học tại nhà trước khi đến lớp. Các tài liệu tham khảo sẽ được cung cấp nguồn trước khi người học vào học môn học này (trang web, thư viện, tài liệu...)
+- Tham dự tối thiểu 70% các buổi giảng lý thuyết. Nếu người học vắng >30% số tiết lý thuyết phải học lại môn học mới được tham dự kì thi lần sau.
+- Tự học và thảo luận nhóm: là một phương pháp học tập kết hợp giữa làm việc theo nhóm và làm việc cá nhân. Một nhóm gồm 8-10 người học sẽ được cung cấp chủ đề thảo luận trước khi học lý thuyết, thực hành. Mỗi người học sẽ chịu trách nhiệm về 1 hoặc một số nội dung trong chủ đề mà nhóm đã phân công để phát triển và hoàn thiện tốt nhất toàn bộ chủ đề thảo luận của nhóm.  
+- Tham dự đủ các bài kiểm tra thường xuyên, định kỳ.
+- Tham dự thi kết thúc môn học.
+- Chủ động tổ chức thực hiện giờ tự học.
+9. Tài liệu tham khảo:
+TT
+	Tên tên giả
+	Tên sách – giáo trình
+	Năm XB
+	NXB
+	01
+	         Thái Trí Dũng
+	Tâm lý học quản trị kinh doanh (Tái bản lần V)
+	2012
+	NXB Lao động - Xã hội 
+	02
+	Nguyễn Thị Thúy Dung
+	Tâm lý học quản lý, lãnh đạo
+	2015
+	NXB Giáo dục Việt Nam
+	
+
+CHƯƠNG 1. TỔNG QUAN VỀ TÂM LÝ HỌC QUẢN LÝ
+* GIỚI THIỆU CHƯƠNG 1
+Chương 1 là chương giới thiệu bức tranh tổng quan về một số nội dung cơ bản để người học có được kiến thức nền tảng và dễ dàng tiếp cận nội dung môn học ở những chương tiếp theo.
+* MỤC TIÊU CHƯƠNG 1
+Sau khi học xong chương này, người học có khả năng:
+* Trình bày được khái niệm cơ bản về tâm lý, tâm lý học quản trị.
+* Giải thích được đặc điểm, chức năng, bản chất của tâm lý.
+* Trình bày được vai trò của tâm lý học quản trị.
+* Xác định được đối tượng, nhiệm vụ của tâm lý học quản trị.
+* Liệt kê được các phương pháp cơ bản nghiên cứu tâm lý.
+* PHƯƠNG PHÁP GIẢNG DẠY VÀ HỌC TẬP CHƯƠNG 1
+* Đối với người dạy: sử dụng phương pháp giảng giảng dạy tích cực (diễn giảng, vấn đáp, dạy học theo vấn đề); yêu cầu người học thực hiện câu hỏi thảo luận và bài tập chương 1 (cá nhân hoặc nhóm).
+* Đối với người học: chủ động đọc trước giáo trình (chương 1) trước buổi học; hoàn thành đầy đủ câu hỏi thảo luận và bài tập tình huống chương 1 theo cá nhân hoặc nhóm và nộp lại cho người dạy đúng thời gian quy định.
+* ĐIỀU KIỆN THỰC HIỆN CHƯƠNG 1
+* Phòng học chuyên môn hóa/nhà xưởng: Không
+* Trang thiết bị máy móc: Máy chiếu và các thiết bị dạy học khác
+* Học liệu, dụng cụ, nguyên vật liệu: Chương trình môn học, giáo trình, tài liệu tham khảo, giáo án, phim ảnh, và các tài liệu liên quan.
+* Các điều kiện khác: Không có
+* KIỂM TRA VÀ ĐÁNH GIÁ CHƯƠNG 1
+* Nội dung:
+* Kiến thức: Kiểm tra và đánh giá tất cả nội dung đã nêu trong mục tiêu kiến thức
+* Kỹ năng: Đánh giá tất cả nội dung đã nêu trong mục tiêu kĩ năng.
+* Năng lực tự chủ và trách nhiệm: Trong quá trình học tập, người học cần:
++ Nghiên cứu bài trước khi đến lớp
++ Chuẩn bị đầy đủ tài liệu học tập.
++ Tham gia đầy đủ thời lượng môn học.
++ Nghiêm túc trong quá trình học tập.
+* Phương pháp:
+* Điểm kiểm tra thường xuyên: 1 điểm kiểm tra (hình thức: hỏi miệng)
+* Kiểm tra định kỳ lý thuyết: không có
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* NỘI DUNG CHƯƠNG 1
+1.1. Tâm lý
+1.1.1. Khái niệm
+Tâm lí học quản lí ra đời vào đầu thế kỉ XX, nhưng những tiền đề cho sự ra đời của nó đã  xuất hiện rất sớm. Đó là những tiền đề về mặt thực tiễn và những tiền đề về mặt tư duy, lí luận. Từ xa xưa, con người đã biết sử dụng hoạt động quản lí vào việc tổ chức các cộng đồng của  mình. Những khái niệm quản lí cơ bản đã có từ 5000.năm trước Công nguyên. Trong Kinh Thánh,  Jethro giảng giải cho Moses về lợi ích của sự uỷ quyền và của tổ chức vững mạnh. 
+Thời Hi Lạp cổ đại, những kĩ xảo tinh vi như quản lí tập trung và dân chủ đã được áp dụng.  Trong tập nghị luận của mình, Socrate nói: "…Những người biết cách sử dụng con người sẽ điều  khiển công việc hoặc cá nhân hoặc tập thể một cách sáng suốt, trong khi những người không biết  làm như vậy, sẽ mắc sai lầm trong việc điều hành công việc này". Quan điểm về vị trí của con  người, về nghệ thuật sử dụng con người như một điều kiện tiên quyết để đảm bảo quản lí thành  công của nhà triết học Cổ đại Hi Lạp này đến nay vẫn còn giữ nguyên tính thời sự và giá trị thực  tiễn của nó.
+1.1.2. Đặc điểm 
+Khi nói đến tâm lý người cần nắm một số đặc điểm cơ bản sau:  - Tâm lý là hiện tượng tinh thần là đời sống nội tâm của con người.  Mặc dù nói là tâm lý diễn ra ở não, nhưng những nhà nghiên cứu đã nghiên  cứu kỹ não của các nhà bác học và một số nhân vật nổi tiếng để xem có gì  khác biệt không thì đến nay vẫn chưa phát hiện thấy điều gì khác biệt so với  não của người thường. Thực tế chúng ta không thể cân đong, đo, đếm trực  tiếp tâm lý mà chỉ có thể đoán định thông qua những gì cá nhân biểu hiện ra  bên ngoài.  
+- Tâm lý là một hiện tượng tinh thần gần gũi, thân thuộc với con  người. Tâm lý không phải là những gì cao siêu xa lạ, mà chính là những gì  con người suy nghĩ, hành động, cảm nhận... hàng ngày.  
+- Tâm lý người phong phú, đa dạng và đầy tính tiềm tàng. Tâm lý  phong phú đa dạng do tâm lý mỗi người một khác, và hơn nữa tâm lý không  phải là bất biến mà luôn biến đổi theo thời gian. Mặc dù gần gũi thân thuộc  nhưng con người còn rất nhiều điều chưa hiểu về chính tâm lý của mình, ví  dụ như hiện tượng của các thần đồng, liệu con người có giác quan thứ sáu  hay không,...Điều này giống như tâm lý là một cánh đồng rộng mênh mông  mà những gì khoa học tâm lý nghiên cứu được thì còn giới hạn. 
+- Tâm lý người có tính chất chủ thể nên tâm lý không ai giống ai. Do  mỗi người có cấu trúc hệ thần kinh và cơ thể khác nhau; tuổi tác khác nhau;  giới tính khác nhau; nghề nghiệp khác nhau; địa vị xã hội khác nhau; điều  kiện sống khác nhau...  
+- Tâm lý người là kết quả của quá trình xã hội hoá. Con người chúng  ta luôn sống trong xã hội do đó chịu sự tác động của xã hội đó và sẽ có  chung những đặc điểm của xã hội mà mình sống trong đó; ở mỗi giai đoạn  lịch sử của xã hội, xã hội đó có những đặc thù riêng, đặc điểm tâm lý xã hội  riêng.  
+- Tâm lý có sức mạnh to lớn. Năm 1902, nhà bác học Cô-phen-hap,  người Đan mạch, đã làm thí nghiệm trên một tử tù và chứng minh rằng con  người có thể tự ám thị mình và giết chết bản thân chỉ trong một thời gian  ngắn. Tâm lý có thể giúp con người tăng thêm sức mạnh, vượt qua khó khăn  để đi đến thành công, cũng có thể khiến con người trở nên yếu ớt, bạc nhược  và thất bại.
+1.1.3. Chức năng 
+Hiện thực khách quan quyết định tâm lý con người, nhưng chính tâm lý con người lại tác động trở lại hiện thực bằng tính năng động, sáng tạo của nó thông qua hoạt động, hành động, hành vi. Mỗi hoạt động, hành động của con người đều do "cái tâm lý" điều hành. Sự điều hành ấy biểu hiện qua những mặt sau:
+-Tâm lý có chức năng chung là định hướng cho hoạt động, ở đây muốn nói tới vai trò động cơ, mục đích của hoạt động. Động cơ có thể là một nhu cầu được nhận thức, hứng thú, lí tưởng, niềm tin, lương tâm, danh vọng...
+- Tâm lý có thể thúc đẩy lôi cuốn con người hoạt động, khắc phục moi khó khăn vươn tới mục đích đã đề ra hoặc kiềm hãm, hạn chế hoạt động của con người
+- Tâm lý điều khiển, kiểm tra quá trình hoạt đông bằng chương trình, kế hoạch, phương pháp, phương thức tiến hành hoạt động, làm cho hoạt động của con người trở nên có ý thức, đem lại hiệu quả nhất định.
+Cuối cùng, tâm lý giúp con người điều chỉnh hoạt động cho phù hợp với m ục tiêu đã xác định, đồng thời phù hợp với điều kiện và hoàn cảnh thực tế cho phép.
+Nhờ có các chức năng định hướng, điều khiển, điều chỉnh nói trên mà tâm lý giúp con người không chỉ thích ứng với hoàn cảnh khách quan, mà còn nhận thức, cải tạo và sáng tạo ra thế giới, và chính trong quá trình đó con người nhận thức, cải tạo chính bản thân mình.
+Nhờ chức năng điều hành nói trên mà nhân tố tâm lý giữ vai trò cơ bản, có tính quyết định trong hoạt động của con người.
+1.1.4. Bản chất 
+Tâm lý người là sự phản ánh hiện thực khách quan vào não người thông qua chủ thể
+Tâm lý người không phải do thượng đế, do trời sinh ra, cũng không phải là do não tiết ra như gan tiết ra mật. tâm lý người là sự phản ánh hiện thực khách quan vào não con người thông qua,"lăng kính chủ quan".
+Thế giới khách quan tồn tại bằngcác thuốộ tính không gian, thời gian và luông vận động. Phản ánh là thuộc tính chung của mọi sự vật, hiện tượng đang vận động. Nói một cách chung nhất, phản ánh là quá trình tác động qua lại giữa hệ thống này và hệ thống khác, kết quả là để lại dấu vết (hình ảnh) tác động ở cả hệ thống tác động và hệ thống chịu sự tác động, chẳng hạn:
++ Viên phấn được dùng để viết lên bảng đen để lại vết phấn trên bảng và ngược lại bảng đen làm mòn (để lại vết) trên viên phấn (phản ánh cơ học).
++ Hệ thống khí hyđrô tác động qua lại với hệ thống khí ôxi, đó là phản ánh (phản ứng) hoá học để lại một vết chung của hai hệ thống là nước (2H2 + o2 = 2H2o).
+Phản ánh diễn ra từ đơn giản đến phức tạp và có sự chuyển hoá lẫn nhau, từ phản ánh cơ vật lí, hoá học đến phản ánh sinh vật và phản ánh xã hội, trong đó có phản ánh tâm lý.
+- Phản ánh tâm lý là một loại phản ánh đặc biệt:
++ Đó là sự tác động của hiện tượng khách quan vào con người, vào hệ thần kinh, bộ não người -tổ chức cao nhất của vật chất, Chỉ có hệ thần kinh và bộ não người mới có khả năng nhận tác động của hiện thực khách quan, tạo ra trên não hình ảnh tinh thần (tâm lý) chứa đựng trong vết vật chất, đó là các quá trình sinh lí, sinh hoá ở trong hệ thần kinh và não bộ. C. Mác nói: Tinh thần, tư tưởng, tâm lý... chẳng qua là vật chất được chuyển vào trong đầu óc, biến đổi trong đó mà có.
+Điều đó có nghĩa là, về mặt cơ chế hình thành và diễn biến của tâm lý có thể coi tâm lý diễn ra theo cơ chế một phản xạ có điều kiện với ba khâu chủ yếu sau:
+Khâu thứ nhất là khâu tiếp nhận các kích thích từ thế giới bên ngoài tạo nên hưng phấn dẫn truyền vào não theo đường hướng tâm.
+Khâu thứ hai, diễn ra ở trung ương thần kinh của bộ não, tạo nên các hình ảnh tâm lý.
+Khâu thứ ba - khâu trả lời, dẫn truyền hưng phấn từ trung ương thần kinh theo đường li tâm gây nên các phản ứng của cơ thể. Người ta coi tất cả các hiện tượng tâm lý đều có cơ sở sinh lí là các phản xạ có điều kiện.
++ Phản ánh tâm lý lí tạo ra "hình ảnh tâm lý" (bản "sao chép", "bản chụp") về thế giới, hình ảnh tâm lý là kết quả của quá trình phản ánh thế giới quan vào não. Song hình ảnh tâm lý khác về chất so với các hình ảnh cơ, vật lí, sinh vật ở chỗ:
+Hình ảnh tâm lý mang tính Sinh động, sáng tao, thí dụ: hình ảnh tâm lý về cuốn sách trong đầu một con người biết chữ, khác xa về vật chất với hình ảnh vật lí có tính chất "chét cứng", hình ảnh vật chất của chính cuốn sách đó có ở trong gương.
+Hình ảnh tâm lý mang tính chủ thể, mang đậm màu sắc cá nhân (hay nhóm người) mang hình ành tâm lý đó, hay nói cách khác hình ảnh tâm lý là hình ảnh chủ quan về hiện thực khách quan. Tính chủ thể của hình ảnh tâm lý thể hiện ở chỗ: mỗi chủ thể trong khi tạo ra hình ảnh tâm lý về thế giới đã đưa vốn hiểu biết, vốn kinh nghiệm, đưa cái riêng của mình (về nhu cầu, xu hướng, tính khí, năng lực)... vào trong hình ảnh đó, làm cho nó mang đậm màu sắc chủ quan.
+Hay nói cách khác, con người phản ánh thế giới bằng hình ảnh tâm lý, thông qua "lăng kính chủ quang của mình.
+- Tính chủ thể trong phản ánh tâm lý thể hiện ở chỗ:
++ Cùng nhận sự tác động của thế giới về cùng một hiện thực khách quan nhưng ở những chủ thể khác nhau xuất hiện những hình ảnh tâm lý với những mức độ, sắc thái khác nhau.
++ Cũng có khi cùng một hiện thực khách quan tác động đến một chủ thể duy nhất nhưng vào những thời điểm khác nhau, ở những hoàn cảnh khác nhau với trạng thái cơ thể, trạng thái tinh thần khác nhau, có thể cho ta thấy mức độ biểu hiện và các sắc thái tâm lý khác nhau ở chủ thể ấy.
++ Chính chủ thể mang hình ảnh tâm lý là người cảm nhận, cảm nghiệm và thể hiện nó rõ nhất.
++ Cuối cùng thông qua các mức độ và sắc thái tâm lý khác nhau mà mỗi chủ thể tỏ thái độ, hành vi khác nhau đối với hiện thực.
+Do đâu mà tâm lý người này khác tâm lý người kia về thế giới khách quan?
+Điều đó do nhiều yếu tố chi phối. trước hết, do mỗi con người có những đặc điểm riêng về cơ thể, giác quan, hệ thần kinh và não bộ. Mỗi người có hoàn cảnh sống khác nhau, điều kiện giáo dục không như nhau và đặc biệt là mỗi cá nhân thể hiện mức độ tích cực hoạt động, tích cực giao lưu khác nhau trong cuộc sống. Vì thế, tâm lý người này khác tâm lý người kia.
+Từ luận điểm nói trên, chúng ta có thể rút ra một số kết luận thực tiễn sau:
+- Tâm lý có nguồn gốc là thế giới khách quan, vì thế khi nghiên cứu, cũng như khi hình thành, cải tạo tâm lý người phải nghiên cứu hoàn cảnh trong đó con người sống và hoạt động.
+- Tâm lý người mang tính chủ thể, vì thế trong dạy học, giáo dục cũng như trong quan hệ ứng xử phải chú ý nguyên tắc sát đối tượng (chú ý đến cái riêng trong tâm lý mỗi người).
+- Tâm lý là sản phẩm của hoạt động và giao tiếp, vì thế phải tổ chức hoạt động và các quan hệ giao tiếp đế nghiên cứu, hình thành và phát triển tâm lý con người.
+Bản chất xã hội của tâm lý người
+- Tâm lý người là sự phản ánh hiện thực khách quan, là chức năng của não, là kinh nghiệm xã hội lịch sử biến thành cái riêngcủa mỗi người.. âm lý con người khác xa với tâm lý của một số loài động vật cao cấp ở chỗ: tâm lý người - có bản chất xã hội và mang tính lịch sử.
+- Bản chất xã hội và tính lịch sử của tâm lý người thể hiện như sau:
++ Tâm lý người có nguồn gốc là thế giới khách quan (hếgiới tự nhiên và xã hội), trong đó cuộc sống xã hội là cái quyết định (quyết định luận xã hội). Ngay cả phần tự nhiên trong thế giới cũng được xã hội hoá. Phần xã hội hoá thế giới quyết định tâm hlíngười thể hiện qua: các quan hệ kinh tế - xã hội, các mối quan hệ đạo đức pháp quyền, các mối quan hệ con người -con người từ quan hệ gia đình, làng xóm, quê hương, khối phố cho đến các quan hệ nhóm, các quan hệ cộng đồng... các mối quan hệ trên quyết định bản chất tâm lý người (bản chất con người là sự tổng hoà các mối quan hệ xã hội). Trên thực tế, con người thoát li khỏi các quan hệ xã hội, quan hệ người - người, đều làm cho tâm lý mất bản tính người (những trường hợp trẻ em do động vật nuôi từ bé, tâm lý của các trẻ này không hơn hẳn tâm lý loài vật).
++ Tâm lý người là sản phẩm của hoạt động và giao tiếp của con người trong các mối quan hệ xã hội. Con người là một thực thể tự nhiên và điều chủ yếu là một thực thể xã hội. Phần tự nhiên ở con người (như đặc điểm cơ thể, giác quan, thần kinh, bộ não) được xã hội hoá ở mức cao nhất. Là một thực thể xã hội, con người là chủ thể của nhận thức, chủ thể của hoạt động, giao tiếp với tư cách một chủ thể tích cực, chủ động sáng tạo, tâm lý của con người là sản phẩm của hoạt động con người với tư cách là chủ thể xã hội, vì thế tâm lý người mang đầy đủ dấu ấn xã hội lịch sử của con người.
++ Tâm lý của mỗi cá nhân là kết quả của quá trình lĩnh hội, tiếp thu vốn kinh nghiệm xã hôi, nền văn hoá xã hội, thông qua hoạt động, giao tiếp (hoạt động vui chơi, học tập, lao động, công tác xã hội), trong đó giáo dục giữ vai trò chủ đạo hoạt động của con người và mối quan hệ giao tiếp của con người trong xã hội giữ vai trò quyết định.
++ Tâm lý của mỗi người hình thành, phát triển và biến đổi cùng với sự phát triển của lịch sử dân tộc và cộng đồng. Tâm lý của mỗi người chịu sự chế ước bởi lịch sử của cá nhân và cộng đồng.
+Tóm lại, tâm lý người có bản chất xã hội, vì thế phải nghiên cứu môi trường xã hội, nền văn hoá xã hội, các quan hệ xã hội trong đó con người sống và hoạt động. Cần phải tổ chức có hiệu quả hoạt động dạy học và giáo dục, cũng như các hoạt động chủ đạo ở từng giai đoạn lứa tuổi khác nhau để hình thành, phát triển tâm lý con người.
+1.2. Tâm lý học 
+1.2.1. Khái niệm
+Tâm lý học là ngành khoa học nghiên cứu hoạt động, tinh thần và tư tưởng của con người (cụ thể đó là những cảm xúc, ý chí và hành động). Tâm lý học cũng chú tâm đến sự ảnh hưởng của hoạt động thể chất, trạng thái tâm lý và các yếu tố bên ngoài lên hành vi và tinh thần của con người. 
+1.2.2. Đối tượng
+Ngành này tập trung vào loài người, tuy một vài khía cạnh của động vật cũng thỉnh thoảng được nghiên cứu. Động vật ở đây có thể được nghiên cứu như là những chủ thể độc lập, hoặc – một cái nhìn gây tranh cãi hơn – được nghiên cứu như một cách tiếp cận đến sự hiểu biết bộ máy tâm thần của con người (qua tâm lý học so sánh). Tâm lý học được định nghĩa một cách rộng rãi như là "khoa nghiên cứu những hành vi và những tiến trình tâm thần của con người".
+1.2.3. Vai trò
+Tâm lý học vừa được nghiên cứu một cách khoa học lẫn phi khoa học. Tâm lý học chủ đạo ngày nay đa phần đặt nền tảng trênthuyết thực chứng, thông qua những phân tích định lượng và sử dụng những phương pháp khoa học để thử và bác bỏ nhữnggiả thuyết. Tâm lý học có khuynh hướng chiết trung, sử dụng và tiếp thu kiến thức thu thập được từ nhiều ngành khoa học khác để hiểu và lý giải hành vi của con người
+1.2. Tâm lý học quản trị
+1.2.1. Khái niệm
+Tâm lý học quản lý là một ngành của khoa học tâm lý. Nó nghiên cứu đặc điểm tâm lý của con người trong hoạt động quản lý, đề ra, kiến nghị và sử dụng các nhân tố khi xây dựng và điều hành các hệ thống xã hội
+1.2.2. Vai trò
+Về mặt triết lý tâm lý học quản lý giúp những nhà quản lý có được một mạng lưới hệ thống lý luận và nhận thức được những quy luật chung nhất trong việc quản lý con người trong đối nhân xử thế khi quản lý và chỉ huy quần chúng. Mặt khác, nó còn giúp những nhà chỉ huy tránh được những sai lầm đáng tiếc trong tuyển chọn cán bộ, trong ứng xử, trong tiếp xúc trong hoạch định chủ trương và kế hoạch quản lý.
+Về mặt thực tiễn và ứng dụng, tâm lý học quản trị đã mang lại nhiều quyền lợi cho công tác làm việc quản lý, tạo ra hiệu suất và hiệu suất cao lao động cao hơn, làm cho xã hội ngày càng văn minh và văn minh hơn. Có thể nêu 1 số ít ảnh hưởng tác động chính của tâm lý học quản trị trên những bình diện sau đây:
+Vận dụng tâm lý học trong công tác quản lý nhân sự 
+Thực chất là vận dụng tâm lý học trong việc tổ chức triển khai, sử dụng nhìn nhận, tinh chỉnh và điều khiển con người. Các tri thức về tâm lý học giúp những nhà quản lý hiểu biết về năng lượng, sở trường, tính cách, đạo đức, sức khỏe thể chất … của con người. Từ đó có sự phân công hài hòa và hợp lý, phát huy thế mạnh của mỗi cá thể, tạo hiệu suất lao động cao và tạo điều kiện kèm theo tăng trưởng con người.
+Ngoài ra tâm lý học quản lý còn giúp cho việc tuyển dụng nhân viên phù hợp với yêu cầu của doanh nghiệp. 
+Vận dụng tâm lý học trong việc hoàn thiện các quy trình sản xuất, cải tiến các thao tác lao động 
+Trong nghành nghề dịch vụ này tâm lý học giúp những nhà quản lý xử lý mối quan hệ giữa con người và máy móc. Con người phải học cách sử dụng, tinh chỉnh và điều khiển máy móc đồng thời con người phải sản xuất, nâng cấp cải tiến máy móc cho tương thích với đặc điểm tâm sinh lý của con người để đạt hiệu suất cao làm việc tốt nhất .
+Việc đưa ra những yếu tố thẩm mỹ và nghệ thuật vào môi trường tự nhiên sản xuất, kinh doanh thương mại như sắc tố âm nhạc … tạo nên tâm trạng tự do, nhẹ nhàng, giảm stress, stress cho người lao động.
+Vận dụng tâm lý học trong việc giải quyết những vấn đề tâm lý học xã hội trong tập thể lao động
+Mối quan hệ giữa những nhóm những phòng ban trong doanh nghiệp, kiến thiết xây dựng bầu không khí tâm lý tốt đẹp, lành mạnh của tập thể, dư luận tập thể, truyền thống lịch sử của doanh nghiệp, ngăn ngừa và giải quyết và xử lý kịp thời những xích míc và xung đột xảy ra trong tập thể nếu có …
+Vận dụng tâm lý học để hoàn thiện nhân cách, năng lực quản lý bộ máy, quản lý doanh nghiệp và của bản thân người lãnh đạo
+Nhân cách con người quản lý ảnh hưởng tác động quan trọng đến hoạt động giải trí quản lý, tâm lý học nêu ra những phẩm chất và năng lượng thiết yếu giúp những nhà chỉ huy dựa vào đó để hoàn thành xong mình hơn. Các yếu tố uy tín phong cách của người chỉ huy … và những yếu tố khác hoàn toàn có thể giúp những nhà những nhà chỉ huy tránh được sai lầm đáng tiếc trong quan hệ người với người.
+Công tác quản lý vừa là khoa học, vừa là thẩm mỹ và nghệ thuật và cả sự phát minh sáng tạo. Vì vậy nhà chỉ huy rất cần những tri thức về quản lý, về tâm lý học và những tri thức khác để hoàn toàn có thể đảm đương tốt vai trò “ người cầm lái ” trong tập thể lao động .
+1.2.3. Đối tượng
+Đối tượng điều tra và nghiên cứu trực tiếp của tâm lý quản trị là hàng loạt những hiện tượng kỳ lạ tâm lý của cá thể và tập thể người lao động ( khách thể của quản lý ) như tình cảm, nguyện vọng, nhận thức, hành vi của những cá thể, đặc thù tâm lý của nhóm, của tập thể, bầu không khí tâm lý tập thể, xung đột trong tập thể …
+Ngoài ra tâm lý học quản lý còn nghiên cứu và điều tra những hoạt động giải trí tâm lý của bản thân nhà quản lý như đặc thù nhân cách, phong thái, đạo đức, uy tín người chỉ huy, những yếu tố tâm lý của việc ra quyết định hành động …
+Tóm lại đối tượng người tiêu dùng điều tra và nghiên cứu của tâm lý học quản lý là hàng loạt đời sống tâm lý của những thành viên trong doanh nghiệp, trong tổ chức triển khai kinh tế tài chính. Ngoài ra những yếu tố tâm lý khác của quy trình quản lý cũng là một trong những đối tượng người tiêu dùng điều tra và nghiên cứu quan trọng của tâm lý học quản lý tân tiến.
+1.2.4. Nhiệm vụ 
+Việc xác lập trách nhiệm của tâm lý học quản lý cũng rất khó khăn vất vả. Quản lý và chỉ huy là những quy trình rất phức tạp và phong phú vì nó tương quan đến con người với những quan hệ xã hội muôn màu, muôn vẻ. Tâm lý học quản trị có trách nhiệm góp thêm phần đặt cơ sở khoa học cho việc nâng cao hiệu suất cao của quy trình quản lý. Ngay ở những nước tư bản, doanh thu luôn gắn liền với tổ chức triển khai sản xuất.
+Vì vậy, việc tổ chức sản xuất kinh doanh như thế nào để đạt hiệu quả cao đã trở thành mối quan tâm hàng đầu của các nhà sản xuất và các nhà nghiên cứu quản lý. Do đó một số nhiệm vụ cơ bản được đặt ra cho tâm lý học quản trị là: 
++ Nghiên cứu những cơ sở tâm lý của việc nâng cao hiệu suất cao công tác làm việc quản lý, chỉ huy cũng như việc nâng cao hiệu suất lao động của những người thực thi .
+Nghiên cứu những nhu yếu tâm lý học so với việc tuyển chọn, sắp xếp, sử dụng cán bộ quản lý, lao động và những người triển khai .
++ Nghiên cứu những biện pháp tâm lý – sư phạm để đào tạo bồi dưỡng cán bộ, phát triển toàn bộ nhân cách của cán bộ, công nhân viên chức phát triển quan hệ xã hội tốt đẹp trong tập thể lao động cũng như trong tập thể lãnh đạo…
+1.2.5. Phương pháp nghiên cứu
+Những nguyên tắc cơ bản chỉ đạo việc nghiên cứu
+Nguyên tắc quyết định duy vật biện chứng. Tâm lý người có nguồn gốc từ hiện thực khách quan. Trong đó, nguồn gốc xã hội là cái quyết định.
+Nguyên tắc thống nhất tâm lý, ý thức, nhân cách với hoạt động. Tâm lý, ý thức, nhân cách luôn thống nhất biện chứng với nhau. Phải nghiên cứu tâm lý trong quá trình vận động của nó và nghiên cứu qua quá trình hoạt động, sản phẩm hoạt động của cá nhân. 
+Nguyên tắc tương quan. Nghiên cứu các hiện tượng tâm lý trong mối liên hệ giữa chúng với nhau và với các hiện tượng khác.
+Nguyên tắc tính cụ thể. Nghiên cứu tâm lý của một người hoặc một nhóm người cụ thể chứ không phải nghiên cứu một cách chung chung.
+Các phương pháp nghiên cứu tâm lý
+Phương pháp quan sát
+Quan sát là phương pháp thu thập thông tin ban đầu của đối tượng thông qua các giác quan để ghi nhận đánh giá những đặc điểm tâm lý bên ngoài của đối tượng. Năng lực quan sát của mỗi người khác nhau tùy thuộc vào kinh nghiệm và kỹ năng của người quan sát.
+Một số yếu cầu để quan sát tốt là:
+Xác định rõ đối tượng và mục đích quan sát.
+Lập kế hoạch quan sát cụ thể và chọn hình thức quan sát phù hợp.
+Chuẩn bị những phương tiện phù hợp, mọi điều kiện phục vụ cho việc quan sát.
+Phương pháp thực nghiệm
+Phương pháp thực nghiệm chính là phương pháp thử bằng tình huống. Xây dựng những tình huống thực tế để đối tượng tham gia vào giải quyết những tình huống đó, nhằm có thể phát hiện được những đặc điểm tâm lý mà đối tượng thể hiện ra trong quá trình xử lý tình huống.
+Phương pháp này rất hiệu quả khi muốn kiểm tra tính cách và năng lực thật sự của nhân viên cấp dưới, hoặc là thử nghiệm xem sự vận hành hoạt động của một mô hình thử nghiệm,…
+Phương pháp điều tra (anket)
+Là dùng những bản chứa một loạt câu hỏi (đóng hoặc mở) được xây dựng theo một nguyên tắc nhất định, đặt ra cho một số lớn đối tượng. Thông qua những câu trả lời chúng ta đánh giá tâm lý chung của họ. 
+Đây không phải là một bài kiểm tra, mà là một bản thu thập thông tin từ số đông 🡪 rẻ nhất và nhanh nhất.
+Phương pháp này thường sử dụng để lấy ý kiến của tập thể về một vấn đề nào đó, thu thập phản hồi của người dùng với sản phẩm 🡪 câu hỏi cần được soạn thảo một cách chuẩn xác, khách quan.
+Phương pháp trắc nghiệm (test)
+Trắc nghiệm là một bài kiểm tra tập hợp những câu hỏi nhỏ, được tích hợp nhiều đáp án để cho đối tượng có thể lựa chọn. Kết quả điểm đánh giá của bài trắc nghiệm sẽ phản ánh được đặc điểm tâm lý của đối tượng.
+Có nhiều loại trắc nghiệm để xác dịnh được hẩm chất tâm lý con người như: trí tuệ, tài năng, tình cảm, trí nhớ,…
+Phương pháp đàm thoại (trò chuyện), phỏng vấn
+Thông qua buổi trao đổi, trò chuyện trực tiếp nhà quản trị đặt ra những câu hỏi nhằm khai thác thong tin từ đối tượng. Dựa trên những câu trả lời, nhà quản trị sẽ chọn lọc và phân tích đặc điểm của đối tượng.
+Phương pháp phân tích sản phẩm
+Thông qua nghiên cứu sản phẩm của một đối tượng, ta có thể biết được các đặc điểm tâm lý, trình độ và năng lực của chủ thể đó.
+Phương pháp nghiên cứu tiểu sử cá nhân
+Đây là một phương pháp có giá trị thực tiễn rất lớn. Thông qua việc nghiên cứu tiểu sử của các nhà lãnh đạo – quản lý, giúp cho ta tìm hiểu được những đức tính cần có, kinh nghiệm trong cách xử lý và giải quyết tình huống trong quá trình quản lý.
+
+
+
+
+* CÂU HỎI VÀ TÌNH HUỐNG THẢO LUẬN CHƯƠNG 1
+1. Trình bày khái niệm và vai trò của tâm lý học quản lý?
+2. Phân tích nhiệm vụ của tâm lý học quản lý?
+3. Mô tả phương pháp nghiên cứu tâm lý người?
+________________
+CHƯƠNG 2. NHỮNG HIỆN TƯỢNG TÂM LÝ CÁ NHÂN
+   * GIỚI THIỆU CHƯƠNG 2
+Chương 2 là chương giới thiệu những hiện tượng tâm lý cá nhân để người học có được kiến thức và kỹ năng thực hành.
+   * MỤC TIÊU CHƯƠNG 2
+Sau khi học xong chương này, người học có khả năng
+   * Trình bày được khái niệm và quy luật của các hoạt động nhận thức.
+   * Trình bày được khái niệm tình cảm, ý chí, hành động ý chí.
+   * Mô tả được vai trò, đặc điểm và các quy luật của tình cảm. 
+   * Trình bày được khái niệm, đặc điểm nhân cách.
+   * Phân tích được cấu trúc của nhân cách.
+   * Trình bày được khái niệm, chức năng của ngôn ngữ.
+   * Xác định được các loại ngôn ngữ.
+   * PHƯƠNG PHÁP GIẢNG DẠY VÀ HỌC TẬP CHƯƠNG 2
+   * Đối với người dạy: sử dụng phương pháp giảng giảng dạy tích cực (diễn giảng, vấn đáp, dạy học theo vấn đề); yêu cầu người học thực hiện câu hỏi thảo luận và bài tập chương 2 (cá nhân hoặc nhóm).
+   * Đối với người học: chủ động đọc trước giáo trình (chương 2) trước buổi học;  hoàn thành đầy đủ câu hỏi thảo luận và bài tập tình huống chương 2 theo cá nhân hoặc nhóm và nộp lại cho người dạy đúng thời gian quy định.
+   * ĐIỀU KIỆN THỰC HIỆN BÀI GIẢNG CHƯƠNG 2
+   * Đối với người dạy: sử dụng phương pháp giảng giảng dạy tích cực (diễn giảng, vấn đáp, dạy học theo vấn đề); yêu cầu người học thực hiện câu hỏi thảo luận và bài tập chương 1 (cá nhân hoặc nhóm).
+   * Đối với người học: chủ động đọc trước giáo trình (chương 1) trước buổi học; hoàn thành đầy đủ câu hỏi thảo luận và bài tập tình huống chương 1 theo cá nhân hoặc nhóm và nộp lại cho người dạy đúng thời gian quy định.
+   * ĐIỀU KIỆN THỰC HIỆN CHƯƠNG 2
+   * Phòng học chuyên môn hóa/nhà xưởng: Không
+   * Trang thiết bị máy móc: Máy chiếu và các thiết bị dạy học khác
+   * Học liệu, dụng cụ, nguyên vật liệu: Chương trình môn học, giáo trình, tài liệu tham khảo, giáo án, phim ảnh, và các tài liệu liên quan.
+   * Các điều kiện khác: Không có
+   * KIỂM TRA VÀ ĐÁNH GIÁ CHƯƠNG 2
+   * Nội dung:
+   * Kiến thức: Kiểm tra và đánh giá tất cả nội dung đã nêu trong mục tiêu kiến thức
+   * Kỹ năng: Đánh giá tất cả nội dung đã nêu trong mục tiêu kĩ năng.
+   * Năng lực tự chủ và trách nhiệm: Trong quá trình học tập, người học cần:
++ Nghiên cứu bài trước khi đến lớp
++ Chuẩn bị đầy đủ tài liệu học tập.
++ Tham gia đầy đủ thời lượng môn học.
++ Nghiêm túc trong quá trình học tập.
+   * Phương pháp:
+   * Điểm kiểm tra thường xuyên: 1 điểm kiểm tra (hình thức: hỏi miệng/ thuyết trình)
+   * Kiểm tra định kỳ lý thuyết:  không có
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   * NỘI DUNG CHƯƠNG 2
+2.1. Hoạt động nhận thức
+2.1.1. Nhận thức cảm tính
+Nhận thức cảm tính là mức độ nhận thức đầu tiên của con người, trong đó chúng ta chỉ phản ánh được những đặc điểm bên ngoài của những sự vật, hiện tượng riêng lẻ khi chúng trực tiếp tác động vào các giác quan của ta. Nhận thức cảm tính là nhận thức bằng các giác quan và một cách trực tiếp. Nhận thức cảm tính chưa cho ta biết được bản chất, quy luật, những thuộc tính bên trong của các sự vật và hiện tượng, vì vậy mà nó phản ánh còn hời hợt, chưa sâu sắc và còn sai lầm. Nhận thức cảm tính có 2 quá trình cơ bản, đó là cảm giác và tri giác
+2.1.2. Trí nhớ
+Trí nhớ là quá trình tâm lí có liên quan chặt chẽ tới toàn bộ đời sống tâm lí của con người. Nếu không có trí nhớ, con người không thể có được quá khứ và cũng không thể có được tương lai: người đó chỉ sống được với  những gì  đang diễn ra.  Một người như vậy không  thể  làm  được  bất  kì  việc  gì, họ  cũng không biết  mình là ai và cũng không thể định hướng được thời gian, không gian.
+Trí nhớ là điều kiện không thể thiếu  để  con người  có được  đời sống tâm lí  bình thường, ổn định và lành mạnh.  Trí  nhớ  cũng  còn là điều kiện để con người phát triển được các chức năng tâm lí cấp cao, tích luỹ  kinh  nghiệm  và  sử dụng những kinh nghiệm đó vào  trong đời  sống,  đáp ứng  với  yêu cầu ngày càng  cao  của cuộc sống cá nhân và xã hội.
+Đối với nhận thức, trí nhớ có vai trò đặc biệt to lớn. Nhờ có trí nhớ, các biểu tượng của cảm giác, tri giác được lưu giữ làm nguyên  liệu cho  tư  duy.  Trí  nhớ cũng còn là nơi lưu giữ các quyết định, khái niệm..., kết quả của tư duy và các biểu tượng cảm xúc...
+Trong Tâm lí học, trí nhớ  được  định nghĩa  là một  quá  trình ghi  lại, giữ lại  và tái hiện những gì cá nhân thu được  trong hoạt  động sống của mình.  Như  vậy  nét đặc trưng nhất của trí nhớ  là trung thành với  tất  cả những  gì  cá nhân  đã trải  qua. Trí nhớ không làm thay đổi những thông  tin  mà  nó  thu  được  và giữ  gìn.  Đây cũng chính là sự khác biệt của trí nhớ với nhận thức cũng như với tưởng tượng.
+2.1.3. Nhận thức lý tính
+Nhận thức lý tính là giai đoạn tiếp theo và cao hơn về chất của quá trình nhận thức, nó nảy sinh trên cơ sở nhận thức cảm tính. Nếu chỉ bằng cảm giác, tri giác thì nhận thức của con người sẽ rất hạn chế, bởi vì con người không thể bằng cảm giác mà hiểu được những cái như tốc độ ánh sáng, giá trị của hàng hoá, quan hệ giai cấp, hình thái kinh tế – xã hội, v.v.. Muốn hiểu được những cái đó phải nhờ đến sức mạnh của tư duy trừu tượng.
+2.2. Tình cảm
+2.2.1. Khái niệm
+Tình cảm là những thái độ xúc cảm ổn định của con người đối với những sự vật hiện tượng của hiện thực khách quan, phản ánh ý nghĩa của chúng trong mối quan hệ với động cơ nhu cầu của cá nhân.
+2.2.2. Vai trò 
+   * Với nhận thức
+   * Tình cảm chi phối nhận thức và là nguồn động lực kích thích con người tìm tòi khám phá chân lý.
+   * Nhận thức là cơ sở, chỉ đạo tình cảm.
+   * Lý và tình thống nhất trong nhân sinh quan của con người.
+   * Với hành động
+   * Tình cảm nảy sinh, biểu hiện và phát triển trong hành động, là động lực thúc đẩy, chi phối hành động của con người.
+   * Với nhân cách
+   * Tình cảm có quan hệ và chi phối toàn bộ các thuộc tính tâm lý của nhân cách.
+2.2.3. Đặc điểm
+   * Tính nhận thức: đối tượng, nguyên nhân gây ra, mức độ biểu hiện tình cảm… thường được chủ thể nhận thức.
+   * Tính xã hội: tình cảm thực hiện chức năng tỏ thái độ của con người trong hiện thực. Nó chỉ có ở con người, thông qua phương tiện ngôn ngữ và giao tiếp.
+   * Tính khái quát: tình cảm được hình thành do sự tổng hợp, động hình hóa, khái quát hóa những xúc cảm đa dạng thuộc cùng một mối quan hệ.
+   * Tính ổn định: tình cảm là thuộc tính tâm lý, là kết cấu tâm lý tiềm tàng, khó hình thành, khó mất đi 🡪 tạo nên nét đặc trưng cho cá nhân.
+   * Tính chân thực: tình cảm phản ánh chân thực nội tâm và thái độ của cá nhân ngay cả khi con người cố tình ch dấu nó. Tính đối cực (2 mặt): tình cảm liên quan đến sự thỏa mãn hay không thỏa mãn nhu cầu. Vì vậy, nó có tính 2 mặt.Tính đối cực càng rõ nét thì tình cảm càng sâu sắc.
+2.2.4. Các quy luật 
+   * Quy luật lây lan
+   * Xúc cảm, tình cảm của con người có thể “truyền lây” từ người này sang người khác, nhờ tính xã hội của tình cảm, phương tiện ngôn ngữ và giao tiếp.
+“Lá lành đùm là rách”, “Tương thân tương ái”
+   * Quy luật thích ứng
+   * Một xúc cảm – tình cảm nếu lặp đi lặp lại nhiều lần một cách đơn điệu sẽ suy yếu, lắng xuống 🡪 Chai dạn tình cảm
+   * Cần “đổi mới”
+   * Quy luật tương phản
+   * Sự xuất hiện một xúc cảm – tình cảm này có thể làm tăng hoặc giảm một xúc cảm – tình cảm khác một cách đồng thời hoặc nối tiếp.
+   * Cần trân trọng quá khứ để biết giữ gìn thành quả hiện tại
+   * Quy luật pha trộn
+   * Cùng một lúc trong một con người có thể tồn tại hai loại tình cảm, xúc cảm trái ngược nhau.
+   * Quy luật di chuyển
+   * Xúc cảm – tình cảm có thể di chuyển từ đối tượng này sang đối tượng khác mà con người đôi khi không kịp làm chủ.
+“Giận cá chém thớt”
+   * Quy luật hình thành tình cảm
+   * Tình cảm được hình thành từ các xúc cảm đa dạng và biểu hiện ra qua xúc cảm.
+2.3. Nhân cách
+2.3.1. Khái niệm 
+Từ nhân cách (personality) được bắt nguồn từ thuật ngữ Latinh có  nghĩa là mặt nạ, nhấn mạnh đến tàm quan trọng của những tác động bên  ngoài. Có nhiều định nghĩa về nhân cách, Allfort (1961) đã phân biệt các  định nghĩa thành 3 loại: ấn tượng bên ngoài, cấu trúc nội tại và quan điểm  thực chứng. Theo chúng tôi có thể coi nhân cách là toàn bộ những đặc điểm  tâm lý đã ổn định của cá nhân tạo nên giá trị xã hội, hành vi xã hội của cá  nhân.  
+Khi được sinh ra cá nhân chưa phải là một nhân cách. Nhân cách hình  thành trong quá trình cá nhân sống và lớn lên trong xã hội. Tuỳ theo điều  kiện sống mà nhân cách sẽ phát triển theo chiều hướng nào. Thông thường  khi ý thức phát triển đến một trình độ nào đó thì nhân cách mới bắt đầu hình  thành, và phát triển theo quá trình trưởng thành của con người. Sự hình  thành và phát triển nhân cách phụ thuộc vào các yếu tố sau:  
+- Các đặc điểm bẩm sinh di truyền.  
+- Giáo dục của cả gia đình và xã hội đóng một vai trò chủ đạo. 
+ - Hoạt động của cá nhân  
+- Qua hoạt động giao lưu.
+2.3.2. Đặc điểm
+Hiện nay, trong các tài liệu, giáo trình tâm lí học thường nêu lên bốn đặc điểm cơ bản của nhân cách: tính ổn định, tính thống nhất, tính tích cực và tính giao lưu của nhân cách.
+Tính ổn định của nhân cách
+Dưới ảnh hưởng của cuộc sống và giáo dục, từng thuộc tính tạo nên nhân cách có thể được biến đổi, được chuyển hóa, nhưng trong tổng thể thì chúng tạo thành một cấu trúc trọn vẹn của nhân cách. Cấu trúc này tương đối ổn định nói lên bộ mặt tâm lí – xã hội của cá nhân ấy trong một khoảng thời gian nào đó của cuộc đời con người. Nhờ có tính ổn định tương đối này của nhân cách, người ta có thể đánh giá được giá trị xã hội của một nhân cách nào đó ở thời điểm hiện tại và có thể dự đoán trước được hành vi của nó trong những tình huống nhất định.
+Tính thống nhất của nhân cách
+Nhân cách là một chỉnh thể thống nhất của các thuộc tính hay các phẩm chất và năng lực của con người. Các thuộc tính đó có liên quan, kết hợp chặt chẽ với nhau tạo thành một hệ thống nhất chứ không phải là một phép cộng đơn giản các thuộc tính riêng lẻ. Vì vậy khi xem xét, đánh giá một nét nào đó của nhân cách phải xét nó trong mối liên hệ với các thuộc tính khác của nhân cách và toàn bộ nhân cách. Chẳng hạn, tinh thần dũng cảm của một chiến sĩ cảnh sát làm nhiệm vụ bảo vệ dân khác xa với sự dũng cảm của một kẻ trong một băng cướp, khi đánh giá về mặt đạo đức của nhân cách. Vì vậy, không được giáo dục nhân cách theo “từng phần”, từng thuộc tính riêng lẻ tách bạch mà phải giáo dục con người như một nhân cách hoàn chỉnh.
+Tính tích cực của nhân cách
+Nhân cách là một sản phẩm của xã hội. Nhân cách không chỉ là khách thể chịu sự tác động của các mối quan hệ xã hội, mà điều quan trọng hơn là nó chủ động tham gia vào các mối quan hệ đó, là chủ thể của các mối quan hệ xã hội ấy, nghĩa là nó có tính tích cực của mình. Tính tích cực của nhân cách biểu hiện ở những hoạt động muôn hình muôn vẻ với mục đích cải tạo thế giới xung quanh và cải tạo chính bản thân mình. Nếu không hoạt động, con người không thể tồn tại, nhân cách của họ không thể được hình thành và phát triển. Giá trị đích thực của nhân cách, chức năng xã hội và cốt cách làm người của cá nhân thể hiện rõ nét ở tính tích cực của nhân cách. Như vậy, cá nhân được coi là nhân cách khi nó tích cực hoạt động và giao lưu trong xã hội một cách có ý thức. Do đâu có được tính tích cực của nhân cách. Theo quan niệm của tâm lí học thì nguồn gốc tính tích cực của nhân cách chính là nhu cầu. Tính tích cực của nhân cách thể hiện trong quá trình thỏa mãn nhu cầu của nó. Khác với động vật và bằng hoạt động lao động của mình, con người không thỏa mãn nhu cầu bằng các đối tượng có sẵn mà luôn luôn sáng tạo ra những đối tượng mới, các phương thức mới để thỏa mãn nhu cầu vật chất và tinh thần ngày càng phong phú, đa dạng và ngày càng cao của mình.
+Tính giao lưu của nhân cách
+Nhân cách chỉ có thể tồn tại trong sự giao lưu với những nhân cách khác. Vì lí do nào đó mà ngay từ lúc mới sinh con người bị tách khỏi xã hội loài người thì không thể tồn tại và phát triển như một nhân cách. Chẳng hạn, một đứa trẻ mới sinh bị bỏ rơi ở ngoài rừng được các con vật nuôi hay một đứa trẻ bị nuôi ở dưới hầm từ lúc còn rất bé không được tiếp xúc, giao lưu với những nhân cách khác thì không thể trở thành một nhân cách. Như vậy, nhân cách không thể tồn tại, không thể hình thành và phát triển bên ngoài sự giao tiếp, bên ngoài xã hội loài người. Nhu cầu giao lưu hay giao tiếp được xuất hiện rất sớm và có thể coi như một nhu cầu bẩm sinh của con người. Nhu cầu của con người trước hết là nhu cầu về người khác. Vì sao vậy? Bởi vì chỉ có thông qua giao tiếp cá nhân mới có thể gia nhập các mối quan hệ với các cá nhân khác trong các nhóm xã hội và quan hệ với toàn xã hội. Qua giao tiếp, cá nhân lĩnh hội được các chuẩn mực đạo đức và hệ thống giá trị xã hội và cũng nhờ có giao tiếp, mỗi cá nhân được nhìn nhận, được đánh giá theo quan niệm về giá trị, đạo đức của thời đại cá nhân đó đang sống. Trên cơ sở đó, cá nhân tự điều chỉnh, điều khiển bản thân theo các chuẩn mực xã hội và cũng qua giao tiếp mỗi cá nhân có thể tham gia đóng góp những giá trị phẩm chất nhân cách của mình cho sự phát triển xã hội.
+Đặc điểm này của nhân cách là cơ sở tâm lí học cho nhiều phương pháp biện pháp giáo dục trẻ, đặc biệt là nguyên tắc giáo dục trong tập thể và bằng tập thể do nhà giáo dục 
+2.3.3. Cấu trúc 
+Cấu trúc là sự thống nhất toàn vẹn các phần tử và sự liên hệ về mọi mặt giữa chúng. Cấu trúc tâm lí của nhân cách cũng vậy. Theo nhà tâm lí học Nga K.K. Platônốp thì nhân cách không phải là vô định, không phải là cái túi với những đặc điểm của nhân cách vô tình bị bỏ vào trong đó. Nhân cách có một cấu trúc nhất định. Nhân cách bao gồm các phần tử và các phần tử liên hệ với nhau theo cách thức khác nhau. Chính các phần tử kết hợp lại bằng sự liên hệ theo một cách thức tạo nên nhân cách toàn vẹn. Nhân cách cũng có ảnh hưởng ngược trở lại các phần tử và các mối liên hệ giữa các phần tử. Từ đó có thể nói, câu trúc nhân cách là sự sắp xếp các thuộc tính hay các thành phần của nhân cách thành một chỉnh thể trọn vẹn tương đối ổn định trong một liên hệ và quan hệ nhất định. Có nhiều quan điểm khác nhau về cấu trúc nhân cách tuỳ thuộc vào quan niệm của mỗi tác giả về bản chất của nhân cách. Có tác giả xem xét cấu trúc nhân cách gồm ba, bốn hay năm thành phần. Có thể nêu ra một số loại cấu trúc nhân cách sau:
+Loại cấu trúc hai phần:
++ Trong tài liệu tâm lí học Việt Nam đưa ra quan niệm cho rằng cấu trúc nhân cách gồm hai thành phần cơ bản là đức và tài hay còn gọi là phẩm chất và năng lực.
++ Quan niệm cấu trúc nhân cách có hai tầng: Tầng “nổi” sáng tỏ gồm ý thức, tự ý thức, ý thức nhóm và tầng “sâu” tối tăm bao gồm tiềm thức, vô thức.
+Loại cấu trúc ba thành phần:
++ S. Phrớt quan niệm cấu trúc nhân cách gồm ba phần: cái nó, cái tôi và cái siêu tôi. Mỗi bộ phận hoạt động theo nguyên tắc nhất định và có liên hệ chặt chẽ với nhau.
++ A.G. Covaliốp cho rằng trong cấu trúc của nhân cách bao gồm ba thành phần là các quá trình tâm lí, các trạng thái tâm lí và các thuộc tính tâm lí cá nhân.
++ Quan điểm coi nhân cách bao gồm ba lĩnh vực cơ bản; nhận thức (bao gồm cả tri thức và năng lực trí tuệ), tình cảm (rung cảm, thái độ) và lí trí (phẩm chất ý chí, kĩ năng, kĩ xảo, thói quen).
+Loại cấu trúc bốn thành phần:
+– K.K. Platônốp nêu lên bốn tiểu cấu trúc của nhân cách như sau:
+Tiểu cấu trúc có nguồn gốc sinh học (bao gồm khí chất, giới tính, lứa tuổi và có cả những đặc điểm bệnh lí).
+Tiểu cấu trúc về đặc điểm của các quá trình tâm lí như các phẩm chất của cảm giác, tri giác, trí nhớ, tư duy; những phẩm chất của ý chí; những đặc điểm của xúc cảm, tình cảm.
+Tiểu cấu trúc về vốn kinh nghiệm gồm các tri thức, kĩ năng, kĩ xảo, năng lực,…
+Tiểu cấu trúc xu hướng nhân cách: nhu cầu, hứng thú, lí tưởng, thế giới quan, niềm tin
+– Quan điểm coi nhân cách gồm bốn nhóm thuộc tính tâm lí điển hình của cá nhân: xu hướng, tính cách, khí chất và năng lực (những thuộc tính này đang được thừa nhận tương đối rộng rãi).
+– Theo nhà tâm lí học Việt Nam, Phạm Minh Hạc thì nhân cách con người bao gồm bốn bộ phận sau:
+Xu hướng của nhân cách: Đó là hệ thống những thúc đẩy quy định tính lựa chọn của các thái độ và tính tích cực của con người. Xu hướng của nhân cách bao gồm nhiều thuộc tính khác nhau, bao gồm một hệ thống các nhu cầu, hứng thú, niềm tin, lí tưởng tác động qua lại với nhau. Trong đó có một thành phần nào đó chiếm ưu thế và có ý nghĩa chủ đạo, đồng thời các thành phần khác giữ vai trò làm chỗ dựa, làm nền.
+Những khả năng của nhân cách: bao gồm một hệ thống các năng lực, đảm bảo cho sự thành công của hoạt động. Các năng lực cá nhân là tiền đề tâm lí đảm bảo cho những xu hướng của nhân cách trở thành hiện thực, chúng có liên quan và tác động qua lại với nhau. Thông thường, có một năng lực nào đó chiếm ưu thế còn những năng lực khác thì phụ thuộc vào nó và tăng cường cho nó (tức năng lực chủ đạo). Rõ ràng là, cấu trúc của xu hướng nhân cách sẽ ảnh hưởng đến tính chất của mối tương quan giữa các năng lực của nó. Về phần mình, sự phân hóa của các năng lực sẽ lại ảnh hưởng đến thái độ lựa chọn của nhân cách đối với hiện thực.
+Phong cách, hành vi của nhân cách: Phong cách, cũng như các đặc điểm tâm lí trong hành vi của nhân cách là do tính cách và khí chất của nhân cách đó quy định. Tính cách là hệ thống thái độ của con người đối với thế giới xung quanh và bản thân. được thể hiện trong hành vi của họ. Tính cách tạo nên phong cách hành vi của con người trong môi trường xã hội và phương thức giải quyết những nhiệm vụ thực tế của họ. Khí chất là những thuộc tính cá thể quy định động thái của hoạt động tâm lí con người, quy định sắc thái thể hiện bên ngoài của đời sống tinh thần của họ.
+Hệ thống điều khiển của nhân cách: Hệ thống này thường được gọi là cái “tôi” của nhân cách. “Cái tôi” là một cấu tạo tự ý thức của nhân cách, nó thực hiện sự điều chỉnh: tăng cường hay làm giảm bớt hoạt động, tự kiểm tra và sửa chữa các hành vi và hoạt động, dự kiến và hoạch định cuộc sống và hoạt động của cá nhân. Tuỳ theo mức độ phát triển mà hệ thống tự điều chỉnh này được củng cố và con người trở thành chủ nhân của các sức mạnh của mình. Tuỳ thuộc vào sự giáo dục và lối sống của đứa trẻ và người lớn mà phẩm chất của “cái tôi” được xác định, khả năng tự điều chỉnh các sức mạnh và phương tiện của bản thân được xác định Biểu tượng về “cái tôi” của bản thân sẽ quy định mức độ kì vọng, mức độ tính tích cực tương ứng của nhân cách cũng như mức độ phát triển của các năng lực.
+Loại cấu trúc năm thành phần:
+Nhà tâm lí học Cộng hoà Séc J. Stêfanôvic đưa ra cấu trúc nhân cách gồm năm đặc điểm:
+
+
+Đặc điểm tính tích cực – động cơ của nhân cách như xu hướng, nguyện vọng, hứng thú, kế hoạch sống.
+Đặc điểm lập trường – quan hệ của nhân cách thể hiện mặt giá trị của nhân cách bao gồm lập trường, lí tưởng và quan điểm sống.
+Đặc điểm về mặt hành động của nhân cách bao gồm tri thức kĩ xảo thói quen.
+Đặc điểm tự điều chỉnh của nhân cách gồm tự ý thức, tự đánh giá, tự phê bình của nhân cách.
+Đặc điểm về động thái của nhân cách thể hiện ở khí chất
+Cấu trúc nhân cách đức và tài
+Sau đây chúng ta phân tích chi tiết hơn về quan điểm cấu trúc nhân cách của các nhà tâm lí học Việt Nam để có thể dễ dàng vận dụng trong công tác giáo dục thế hệ trẻ ở nước ta. Đó là quan điểm coi cấu trúc nhân cách gồm hai mặt thống nhất với nhau là đức và tài (phẩm chất và năng lực). Có thể biểu diễn cấu trúc theo bảng sau:
+Phẩm chất (Đức) Năng lực (Tài) 
+– Phẩm chất xã hội (đạo đức, chính trị) như: thế giới quan, nhân sinh quan, lí tưởng, niềm tin, lập trường, thái độ…
+ – Năng lực xã hội hóa: khả năng thích ứng, hòa nhập, sáng tạo; tính mềm dẻo cơ động, linh hoạt trong cuộc sống 
+– Phẩm chất cá nhân (đạo đức tư cách): cái nết, thói quen, các ham muốn, hứng thú
+– Năng lực chủ thể hóa: khả năng thể hiện tính độc đáo, đặc sắc, khả năng thể hiện cái riêng, sáng kiến, cái “bản lĩnh” của cá nhân
+– Phẩm chất ý chí: tính mục đích, tính tự chủ, tính kỉ luật, tính quả quyết, tính phê phán, hoài nghi khoa học… 
+– Năng lực hành động: khả năng hành động có mục đích, chủ động tích cực có hiệu quả 
+– Cung cách ứng xử: tác phong, lễ tiết, tính khí… 
+– Năng lực giao tiếp: khả năng thiết lập và duy trì mối quan hệ với người khác
+2.4. Ý chí và hành động ý chí
+2.4.1. Ý chí
+   * Ý chí là một phẩm chất của nhân cách, thể hiện năng lực thực hiện những hành động có mục đích, đòi hỏi phải có sự nỗ lực khắc phục khó khăn.
+   * Ý chí là mặt năng động của ý thức, là sự biểu hiện của ý thức trong thực tiễn.
+   * Ý chí là điểm hội tụ của nhận thức, tình cảm và hành động của con người
+   * Giá trị chân chính của ý chí không phụ thuộc vào cường độ mạnh hay yếu, mà chủ yếu phụ thuộc vào mục đích của nó.
+   * Ý chí được hình thành, biến đổi tùy theo điều kiện xã hội – lịch sử và điều kiện vật chất của đời sống xã hội.
+   * Ý chí luôn đi kèm theo một hành động nào đó 🡪 hành động ý chí.
+2.4.2. Hành động ý chí
+Hành động ý chí là hành động có ý thức, có chủ tâm, đòi hỏi nỗ lực khắc phục khó khăn, thực hiện đến cùng mục đích đã đề ra. Hành động ý chí có các đặc điểm: tiếp quyết định hành động bằng cường độ vật lí mà thông qua cơ chế động cơ hoá hành động, trong đó chủ thể nhận thức ý nghĩa của kích thích để từ đó quyết định có hành động hay không.
+   * Một hành động ý chí phải thỏa mãn các điều kiện:
+   * Có mục đích rõ ràng và chứa đựng nội dung đạo đức
+   * Bao giờ cũng có sự lưa chọn phương tiện, biện pháp, đấu tranh động cơ.
+   * Có sự kiểm soát của ý thức.
+Hành động ý chí là hành động có ý thức, có chủ tâm, đòi hỏi sự nỗ lực khắc phục khó khăn, thực hiện đến cùng mục đích đã đề ra.
+2.5. Ngôn ngữ
+2.5.1. Khái niệm
+Ngữ ngôn là tiếng nói chung của một dân tộc, bao gồm một hệ thống các ký hiệu từ ngữ có chức năng là một phương tiện của giao tiếp, một công cụ của tư duy.
+Ngữ ngôn là đối tượng của khoa học về tiếng, gồm hai bộ phận là từ vựng -  các ý nghĩa của từ và ngữ pháp – hệ thống các quy tắc, quy định việc ghép các từ thành câu.
+Ngôn ngữ là quá trình mỗi cá nhân sử dụng một thứ ngữ ngôn nào đó để giao tiếp.
+Ngôn ngữ là một quá trình tâm lý. Nó là đối tượng của tâm lý học, có bản chất xã hội, tính lịch sử, tính cụ thể. Sự khác biệt cá nhân về ngôn ngữ thể hiện ở cách phát âm, cấu trúc của câu và sự lựa chọn từ.
+“Ngôn ngữ và ngữ ngôn có quan hệ mật thiết, tác động qua lại lẫn nhau”.
+2.5.2. Chức năng
+Chức năng tư duy: nói lên nội dung bên trong của ngôn ngữ, bao gồm:
+   * Chức năng chỉ nghĩa: chỉ chính bản thân sự vật hiện tượng.
+   * Chức năng khái quát hóa: chỉ một loại sự vật hiện tượng có cùng chung thuộc tính bản chất (biểu hiện mối quan hệ chặt chẽ giữa ngôn ngữ và tư duy)
+   * Chức năng lập kế hoạch: sắp xếp các bước của hoạt động theo trình tự và nội dung mỗi bước. 
+Chức năng giao tiếp: nói lên hình thức bên ngoài của ngôn ngữ, thực hiện việc giao tiếp của một cá nhân với người khác và với xã hội, bao gồm:
+   * Chức năng thông tin (thông báo): truyền đạt và lĩnh hội kinh nghiệm xã hội – lịch sử (là hình thức biểu hiện của ý nghĩ).
+   * Chức năng biểu cảm: biểu thị thái độ, quan hệ với thông tin nhận được (làm tăng hoặc giảm giá trị của thông tin, là phương tiện tác động giáo dục…).
+   * Chức năng thúc đẩy hành động: kích thích, thuyết phục người nghe…
+2.5.3. Phân loại 
+Ngôn ngữ bên ngoài là thứ ngôn ngữ hướng vào người khác, được dùng để truyền đạt và tiếp thu tư tưởng. Gồm 2 loại: ngôn ngữ nói và ngôn ngữ viết.
+   * Ngôn ngữ nói là ngôn ngữ được hướng vào người khác, biểu hiện bằng âm thanh và được tiếp thu bằng cơ quan thính giác. Phát sinh sớm nhất, cả phương diện tiến hóa của loài và sự phát triển của cá thể.
+   * Ngôn ngữ nói đối thoại:
+   * Thường diễn ra trong một hoàn cảnh, tình huống cụ thể.
+   * Là sự giao tiếp trực tiếp giữa hai hay nhiều người dưới dạng trò chuyện hoặc trao đổi thông qua lời nói hoặc cử chỉ, nét mặt,…
+   * Vị trí, vai trò của mỗi bên có sự thay đổi trong quá trình giao tiếp, giúp mọi người hiểu nhau hơn,…
+   * Cấu trúc ngôn ngữ đối thoại thường không chặt chẽ rất đơn giản. Ít có tính chủ định và thường bị động.
+   * Ngôn ngữ nói độc thoại
+   * Là loại ngôn ngữ mà trong dó một người nói và những người khác nghe.
+   * Là loại ngôn ngữ một chiều, liên tục, dễ gây căng thằng cho cả người nói lẫn người nghe,…
+   * Yêu cầu chặt chẽ về: nội dung, hình thức, kết cấu của điều muốn nói; tìm hiểu về đối tượng, vừa theo dõi ngôn ngữ của chính mình và phản ứng của người nghe.
+   * Ngôn ngữ viết là thứ ngôn ngữ hướng vào người khác, được biểu hiện bằng các ký tự chữ viết và được tiếp thu bằng thị giác. Nhờ ngôn ngữ viết, con người tiếp xúc với nhau một cách gián tiếp. Yêu cầu đối với người viết và người đọc: tỷ mỉ, chính xác, phải tuân thủ đầy đủ các quy tắc ngữ pháp, chính tả và logic,…
+Ngôn ngữ bên trong là ngôn ngữ cho mình, hướng vào chính mình, giúp cho con người suy nghĩ được, tự điều chỉnh, tự giáo dục được. Ngôn ngữ bên trong không phải là phương tiện của giao tiếp, nó là cái vỏ của từ ngữ của tư duy.
+   * Đặc điểm
+   * Không phát ra âm thanh
+   * Thường được rút gọn
+Tồn tại dưới dạng những cảm giác vận động theo một cơ chế đặc biệt.
+
+
+
+
+   * CÂU HỎI VÀ TÌNH HUỐNG THẢO LUẬN CHƯƠNG 2
+   1. Trình bày quy luật của hoạt động nhận thức cảm tính?
+   2. Mô tả các quy luật của tình cảm?
+   3. Phân tích cấu trúc của nhân cách?
+________________
+CHƯƠNG 3. NHỮNG HIỆN TƯỢNG TÂM LÝ TẬP THỂ
+      * GIỚI THIỆU CHƯƠNG 3
+Chương 3 là chương giới thiệu về những hiện tượng tâm lý tập thể để người học có được kiến thức và kỹ năng thực hành.
+      * MỤC TIÊU CHƯƠNG 3
+Sau khi học xong chương này, người học có khả năng:
+      * Trình bày được khái niệm tập thể.
+      * Mô tả được các giai đoạn phát triển của tập thể.
+      * Giải thích được những hiện tượng tâm lý xã hội trong tập thể.
+      * Vận dụng được các hiện tượng tâm lý tập thể để giải quyết các tình huống.
+      * PHƯƠNG PHÁP GIẢNG DẠY VÀ HỌC TẬP CHƯƠNG 3
+      * Đối với người dạy: sử dụng phương pháp giảng giảng dạy tích cực (diễn giảng, vấn đáp, dạy học theo vấn đề); yêu cầu người học thực hiện câu hỏi thảo luận và bài tập chương 3 (cá nhân hoặc nhóm).
+      * Đối với người học: chủ động đọc trước giáo trình (chương 3) trước buổi học;  hoàn thành đầy đủ câu hỏi thảo luận và bài tập tình huống chương 3 theo cá nhân hoặc nhóm và nộp lại cho người dạy đúng thời gian quy định.
+      * ĐIỀU KIỆN THỰC HIỆN CHƯƠNG 3
+      * Phòng học chuyên môn hóa/nhà xưởng: Không
+      * Trang thiết bị máy móc: Máy chiếu và các thiết bị dạy học khác
+      * Học liệu, dụng cụ, nguyên vật liệu: Chương trình môn học, giáo trình, tài liệu tham khảo, giáo án, phim ảnh, và các tài liệu liên quan.
+      * Các điều kiện khác: Không có
+      * PHƯƠNG PHÁP KIỂM TRA VÀ ĐÁNH GIÁ CHƯƠNG 3
+      * Nội dung:
+      * Kiến thức: Kiểm tra và đánh giá tất cả nội dung đã nêu trong mục tiêu kiến thức
+      * Kỹ năng: Đánh giá tất cả nội dung đã nêu trong mục tiêu kĩ năng.
+      * Năng lực tự chủ và trách nhiệm: Trong quá trình học tập, người học cần:
++ Nghiên cứu bài trước khi đến lớp
++ Chuẩn bị đầy đủ tài liệu học tập.
++ Tham gia đầy đủ thời lượng môn học.
++ Nghiêm túc trong quá trình học tập.
+      * Phương pháp:
+      * Điểm kiểm tra thường xuyên: 1 điểm kiểm tra (hình thức: hỏi miệng/ thuyết trình)
+      * Kiểm tra định kỳ lý thuyết: không có
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      * NỘI DUNG CHƯƠNG 3
+3.1. Khái niệm tập thể
+Là tập hợp người có tổ chức, các thành viên gắn chặt với nhau bởi những giá trị chung, giá trị này vừa có ý nghĩa với các thành viên vừa có ý nghĩa xã hội. Đó là tiêu chuẩn cơ bản phân biệt tập thể với các loại phường hội.
+Như vậy, có thể hiểu tập thể là một loại nhóm có tổ chức, có mục đích và nhiệm vụ chung, mục đích và nhiệm vụ chung đó vừa có ý nghĩa đối với từng cá nhân vừa có giá trị đối với xã hội.
+Thực chất tập thể là một loại nhóm phát triển cao mà ở đó các thành viên được tổ chức chặt chẽ.
+Mỗi thành viên giữ một vị trí nhất định trong tập thể nhưng đều hướng tới mục đích, nhiệm vụ chung của tập thể. Các thành viên đều nhận thức được ý nghĩa của mục đích và nhiệm vụ chung đối với cá nhân mình, coi đó là một giá trị và phấn đấu để đạt giá trị đó, bảo vệ giá trị đó. Đồng thời mục đích, nhiệm vụ chung của tập thể có ý nghĩa với xã hội, hay nói khác đi, giá trị mà tập thể theo đuổi không chỉ có ý nghĩa đối với mỗi cá nhân mà còn có ý nghĩa với cả xã hội. Chính những giá trị đó đã thu hút, hấp dẫn cá nhân vào tập thể, gắn bó với tập thể.
+Tập thể là một tập hợp người được hình thành chính thức, hoạt động theo một mục đích nhất định phục vụ lợi ích và tiến bộ xã hội.
+3.2. Các giai đoạn phát triển của tập thể
+Tập thể cũng như bất kỳ sự vật, hiện tượng nào cũng có quá trình hình thành và phát triển. Sự phát triển của tập thể đi cùng với sự phát triển về mặt tâm lý của các thành viên và sự hoàn thiện về mặt cơ cấu của tập thể.
+Dựa vào những cơ sở khác nhau mà người ta chia thành những giai đoạn khác nhau, thường thì tập thể trải qua ba giai đoạn sau.
+      1. Giai đoạn hình thành
+Đây là giai đoạn tập thể mới bắt đầu hình thành, mới xây dựng cơ cấu chức năng nên còn nhiều vấn đề mới lạ.
+      * Đặc trưng
+      * Các thành viên chưa có sự hợp tác với nhau, mối liên kết mới bắt đang dần hình thành, chưa được sâu sắc🡪 dẫn đến sự phân hóa giữa các thành viên trong tập thể 🡪 xuất hiện nhiều nhóm và nhiều thủ lĩnh.
+      * Các thành viên đang tìm hiểu về yêu cầu, phong cách lãnh đạo và hoạt động của tập thể, chưa bộc lộ được khả năng của bản thân.
+      * Nhà quản trị cần xây dựng một hệ thống quản lý, nề nếp kỷ cương, đưa ra các yêu cầu cụ thể và kiểm tra kịp thời 🡪 tránh sự đùn đẩy công việc và trách nhiệm giữa các thành viên.
+      2. Giai đoạn phân hóa
+      * Đây là giai đoạn tập thể đang trưởng thành, cơ bản hình thành được cơ chế quản lý.
+      * Đặc trưng
+      * Các thành viên đã bắt đầu liên kết với nhau, bắt đầu hình thành các bộ phận trong tập thể. Mỗi thành viên bắt đầu bộc lộ nhân cách, đặc điểm cá nhân.
+      * Sự liên kết đã bắt đầu diễn ra theo chiều hướng phức tạp, có những thành phần tích cực và tiêu cực trong tập thể. Các thành viên chưa có ý thức tự giác và sự thống nhất trong hoạt động.
+      * Nhà quản trị cần phải biết chọn lọc, xây dựng một đội ngũ cán bộ tích cực  để có thể trợ giúp trong các công việc. Tìm cách khơi dậy các nhân tố tích cực để phát huy các thế mạnh trong tập thể. Hạn chế và ngăn ngừa các nhân tố tiêu cực. 
+      3. Giai đoạn hình thành trọn và phát triển
+      * Đây là giai đoạn tập thể đã hình thành trọn vẹn, có sự liên kết thật sự giữa các thành viên trong tập thể.
+      * Đặc trưng
+      * Các thành viên có sự phát triển cao về mặt nhân cách. Họ biết cách hoàn thành nhiệm vụ của mình, quan tâm giúp đỡ với đồng nghiệp để cùng hoàn thành mục tiêu chung 🡪 bầu không khí tương đối tốt.
+      * Tập thể trở thành khối đoàn kết, có ý thức kỷ luật và tự giác cao.
+      * Nhà quản trị cần có sự thảo luận, bàn bạc thống nhất ý kiến với các thành viên trong tập thể 🡪 thể hiện được sự tôn trọng cấp dưới, cho thấy được tính dân chủ trong quá trình lãnh đạo 🡪 lòng tin của tập thể.
+Duy trì, phát huy làm cho tập thể không ngừng hoàn thiện và phát triển.
+3.3. Những hiện tượng tâm lý tập thể
+3.3.1. Mối quan hệ giữa các thành viên
+      * Trong tập thể các thành viên thường xuất hiện mối quan hệ với nhau thông qua giao tiếp. Khi xem xét mối quan hệ của thành viên này với thành viên khác cần chú ý ba mặt: trí tuệ, tình cảm, nghị lực.
+      * Trí tuệ: thể hiện qua sự đánh giá, quan sát và tư duy về người khác. Chỉ khi nhận thức đúng về họ thì ta mới có cách ứng xử và thiết lập mối quan hệ cho phù hợp.
+      * Tình cảm: nhờ nhận thức mà ta có cái nhìn khách quan về người đó 🡪 hình thành những xúc cảm, tình cảm với họ như có thiện cảm hay ác cảm, tin tưởng hay nghi ngờ,..
+      * Nghị lực: phân biệt ở mức độ ảnh hưởng của người này lên người khác. Tùy vào sự nỗ lực của bản thân trong một việc nào đó sẽ tác động đến người khác 🡪 có thể điều chỉnh hoạt động của họ.
+      * Có hai loại mối quan hệ: quan hệ chính thức và quan hệ không chính thức
+      * Quan hệ chính thức là những mối quan hệ được xã hội quy định, thừa nhận được ghi trong điều lệ, thông tư,… Mối quan hệ này có tính chất hành chính, thể hiện ở vai trò, chức năng, nhiệm vụ, quyền hạn của mỗi thành viên và bộ phận trong tổ chức.
+      * Quan hệ không chính thức là những mối quan hệ được hình thành do tâm lý, mang đậm tính cảm xúc cá nhân.
+      * Nhà quản trị cần:
+      * Xây dựng hệ thống tổ chức logic, quy định rõ ràng nhiệm vụ, quyền hạn trách nhiệm của từng thành viên 🡪 mọi người nhận thức được rõ vai trò, vị trí của mình trong công việc và trong mối quan hệ với các thành viên khác🡪 phối hợp với nhau cùng đạt đến mục tiêu.
+      * Phối hợp xây dựng và điều chỉnh mối quan hệ chính thức và không chính thức giữa các thành viên. Quan tâm đến mối quan hệ giữa các thành viên, tổ chức các hoạt động giải trí nhằm giúp mọi người hiểu nhau hơn, gần gũi và tin cậy lẫn nhau 🡪 tạo mối quan hệ tốt đẹp, tạo bầu không khí thoải mái trong môi trường làm việc.
+3.3.2. Sự hòa hợp giữa các thành viên
+      * Khái niệm
+“Sự hòa hợp là sự kết hợp tốt nhất giữa các thuộc tính và phẩm chất tâm lý của các thành viên trong tập thể để đảm bảo cho công việc chung đạt được hiệu suất cao và bầu không khí tâm lý thoải mái”.
+      * Đặc điểm
+      * Sự hòa hợp có thể là sự giống nhau về sở thích, quan điểm,.. hoặc là sự khác nhau nhưng không gây mâu thuẫn, xung đột mà là sự bù trừ, bổ sung những thiếu sót lẫn nhau.
+      * Mọi người biết tôn trọng, tin tưởng yêu quý lẫn nhau, lắng nghe và chia sẻ với nhau những sở thích, tư tưởng, quan điểm của bản thân sẽ là cơ sở để sự hòa hợp được lâu dài và phát triển.
+      * Có những loại hòa hợp (những khía cạnh về sự hòa hợp) là:
+      * Về mặt sinh lý – thể chất
+      * Về mặt tâm lý – sinh lý
+      * Về mặt tâm lý – đạo đức
+      * Tùy vào từng tính chất công việc, hoạt động của tập thể mà người quản trị quan tâm và chú trọng đến loại hòa hợp nào hơn. Ví dụ: đối với một thợ bốc vác thì khía cạnh về sự hòa hợp mà nhà quản trị cần lưu ý hơn cả là mặt sinh lý – thể chất. Hay đối với một tập thể nhân viên ngân hàng thì nhà quản trị cần quan tâm hơn đến mặt tâm sinh lý và mặt tâm lý – đạo đức.
+      * Tiêu chuẩn để đánh giá sự hòa hợp
+      * Kết quả hoạt động chung
+      * Mức độ hao phí năng lượng cảm xúc
+      * Mức độ hài lòng, thỏa mãn về hoạt động chung
+      * Tùy theo tuổi tác, thời gian, điều kiện sống mà sự hòa hợp có thể thay đổi 🡪 thường xuyên xem xét, đanh giá sự hòa hợp để có sự điều chỉnh cần thiết.
+3.3.3. Bầu không khí tâm lý tập thể
+      * Khái niệm
+“Bầu không khí tâm lý xã hội của tập thể là trạng thái tâm lý phản ánh tính chất, nội dung của các mối quan hệ giữa thành viên trong tập thể:.
+      * Vai trò
+      * Bầu không khí rất quan trọng, ảnh hưởng đến tình cảm, tinh thần của tập thể 🡪 ảnh hưởng đến năng suất lao động lao động.
+Tinh thần thoải mái
+Làm việc hăng hái
+Tinh thần uể oải
+Làm việc trễ nải
+      * Những yếu tố ảnh hưởng đến bầu không khí tâm lý
+      * Những tác động từ môi trường vĩ mô: đặc điểm của sự phát triển kinh tế - xã hội trong nước, hoạt động của các tổ chức lãnh đạo tập thể, mối liên hệ của tập thể với các tổ chức bên ngoài,…
+      * Những tác động từ môi trường vi mô: những yếu tố liên quan đến tính chất và nội dung lao động, thời gian hoàn thành cong việc, hệ thống tiền lương, tiền thưởng, những yếu tố tâm lý xã hội của tập thể,…
+3.3.4. Dư luận trong tập thể
+      * Khái niệm
+“Dư luận xã hội trong tập thể là toàn bộ những phán đoán, đánh giá, biểu thị thái độ của quần chúng đối với những sự kiện diễn ra trong đời sống tập thể”.
+  
+  
+
+      * Vai trò
+      * Dư luận tập thể phản ánh thực trạng của tập thể🡪 nhà quản trị và các thành viên biết được tình hình của tập thể: thuận lợi, khó khăn, thời cơ, thách thức.
+      * Phản ánh thái độ, tâm tư nguyện vọng, nhận xét đánh gá của các thành viên về tập thể 🡪 nhà quản trị có thể kiểm tra, đánh giá, xem xét và điều chỉnh các quyết định của mình cho hợp lý.
+      * Dư luận giúp cho mỗi thành viên tự nhận thức và điều chỉnh bản thân.
+      * Phân loại: có thể chia 2 loại là dư luận chính thức và dư luận không chính thức.
+      * Dư luận chính thức
+      * Dư luận được cả bộ máy quản trị thừa nhận.
+      * Lan truyền bằng con đường chính thức: thông báo, quyết định, hoặc trong các cuộc họp…
+      * Nhà quản trị cần phải biết cách xây dựng dư luận tập thể đúng đắn, lành mạnh.
+      * Dư luận không chính thức
+      * Dư luận được hình thành một cách tự phát, không được bộ máy quản trị thừa nhận.
+      * Tin đồn là thành phần quan trọng 🡪 dư luận không chính thức. Tin đồn làm cho dư luận chính thức mất hiệu lực, gây hoang mang cho thành viên trong tổ chức. Tin đồn là thông tin chỉ chứa đựng một phần sự thật, là, méo mó, sai sự thật.
+      * Nhà quản trị cần phải thường xuyên nắm bắt tình hình tập thể để kịp thời ngăn chặn những dư luận sai, ảnh hưởng xâu đến tập thể.
+      * Quá trình hình thành dư luận tập thể
+      * Giai đoạn khởi đầu là sự nảy sinh vấn đề, một vài thành viên đưa ra ý kiến, cảm nghĩ về hiện tượng, vấn đề đó.
+      * Giai đoạn phát triển vấn đề là từ ý kiến của một vài người chuyển sang ý kiến của nhiều người thông qua trao đổi, thảo luận. Có nhiều ý kiến khác nhau xoay quanh vấn đề nảy sinh.
+      * Giai đoạn cuối là hình thành dư luận. Những ý kiến khác nhau trở nên thống nhất, hình thành nên sự đánh giá, phán xét mà ý kiến đó thỏa mãn đa số thành viên 🡪 dư luận.
+      * Những yếu tố ảnh hưởng đến sự hình thành dư luận
+      * Tính chất của sự kiện, hiện tượng mà dư luận phản ánh.
+      * Trình độ văn hóa, hệ tư tưởng, trình độ chính trị - xã hội của tập thể.
+Những nhân tố tâm lý xã hội tác động đến dư luận xã hội.
+3.3.5. Xung đột trong tập thể
+      * Khái niệm
+“Xung đột là sự nảy sinh mâu thuẫn giữa con người với con người trong quá trình giải quyết những vấn đề của tập thể, làm thay đổi trạng thái cân bằng, gây rối loạn tập thể”.
+      * Ảnh hưởng của xung đột đến tập thể
+      * Xung đột gây rối loạn trật tự tổ chức, phá vỡ cơ cấu chức năng của tập thể 🡪 hình thành nhiều nhóm đối lập, tự ý thay đổi mục dích, kế hoạch của tập thể 🡪 tập thể sẽ dễ bị tan rã.
+      * Bầu không khí trở nên căng thẳng, ngột ngạt, mọi người có cái nhìn không tốt về nhau 🡪 ảnh hưởng đến đời sống tinh thần và hiệu quả làm việc của các thành viên trong tập thể.
+      * Nguyên nhân gây ra xung đột
+      * Tập thể chưa có sự liên kết, cơ cấu tổ chức chưa được chặt chẽ, hợp lý, chưa có sự phân công nhiệm vụ rõ ràng giữa  các thành viên 🡪 các thành viên thường đụng chạm, tranh cãi về các vấn đề về quyền lợi, danh dự, uy tín,..
+      * Do phong cách lãnh đạo chưa phù hợp với sự phát triển của tập thể.
+      * Các thông tin chưa được chính xác và kịp thời 🡪 tin đồn gây xôn xao tập thể 🡪 tranh cãi, bất đồng quan điểm.
+      * Trong tập thể có nhiều nhóm, nhiều thủ lĩnh 🡪 các thủ lĩnh bất đồng quan điểm với nhau về một vấn đề nào đó.
+      * Phân loại:dựa vào cường độ mà người ta phân xung đột thành 2 loại
+      * Xung đột chức năng
+      * Xung đột phi chức năng
+
+
+      * CÂU HỎI VÀ TÌNH HUỐNG THẢO LUẬN CHƯƠNG 3
+      1. Mô tả các giai đoạn phát triển của tập thể?
+      2. Trình bày các bước hình thành dư luận trong tập thể?
+      3. Phân tích yếu tố ảnh hưởng đến bầu không khí tâm lý trong tập thể ?
+
+
+CHƯƠNG 4. TÂM LÝ CỦA NHÀ LÃNH ĐẠO
+      * GIỚI THIỆU CHƯƠNG 4
+Chương 4 là chương giới thiệu các hình thức lập luận trong tư duy phản biện để người học có được kiến thức và kỹ năng thực hành.
+      * MỤC TIÊU CHƯƠNG 4
+Sau khi học xong chương này, người học có khả năng:
+      * Trình bày được khái niệm nhà lãnh đạo, phong cách lãnh đạo.
+      * Giải thích được hoạt động ngôn ngữ của nhà lãnh đạo.
+      * Xác định được các phong cách lãnh đạo. 
+      * Mô tả được nhân cách của nhà lãnh đạo. 
+      * Trình bày được khái niệm uy tín của nhà lãnh đạo.
+      * Giải thích được vai trò, đặc điểm uy tín của nhà lãnh đạo. 
+      * Xác định được các loại uy tín của nhà lãnh đạo.
+      * Trình bày được khái niệm quyết định, các yếu tố ảnh hưởng đến quá trình ra quyết định.
+      * Phân tích được các giai đoạn của quá trình ra quyết định.
+
+
+      * PHƯƠNG PHÁP GIẢNG DẠY VÀ HỌC TẬP CHƯƠNG 4
+      * Đối với người dạy: sử dụng phương pháp giảng giảng dạy tích cực (diễn giảng, vấn đáp, dạy học theo vấn đề); yêu cầu người học thực hiện câu hỏi thảo luận và bài tập chương41 (cá nhân hoặc nhóm).
+      * Đối với người học: chủ động đọc trước giáo trình (chương 4) trước buổi học;  hoàn thành đầy đủ câu hỏi thảo luận và bài tập tình huống chương 4 theo cá nhân hoặc nhóm và nộp lại cho người dạy đúng thời gian quy định.
+      * ĐIỀU KIỆN THỰC HIỆN CHƯƠNG 4
+      * Phòng học chuyên môn hóa/nhà xưởng: Không
+      * Trang thiết bị máy móc: Máy chiếu và các thiết bị dạy học khác
+      * Học liệu, dụng cụ, nguyên vật liệu: Chương trình môn học, giáo trình, tài liệu tham khảo, giáo án, phim ảnh, và các tài liệu liên quan.
+      * Các điều kiện khác: Không có
+      * KIỂM TRA VÀ ĐÁNH GIÁ CHƯƠNG 4
+      * Nội dung:
+      * Kiến thức: Kiểm tra và đánh giá tất cả nội dung đã nêu trong mục tiêu kiến thức
+      * Kỹ năng: Đánh giá tất cả nội dung đã nêu trong mục tiêu kĩ năng.
+      * Năng lực tự chủ và trách nhiệm: Trong quá trình học tập, người học cần:
++ Nghiên cứu bài trước khi đến lớp
++ Chuẩn bị đầy đủ tài liệu học tập.
++ Tham gia đầy đủ thời lượng môn học.
++ Nghiêm túc trong quá trình học tập.
+      * Phương pháp:
+      * Điểm kiểm tra thường xuyên: 1 điểm kiểm tra (hình thức: hỏi miệng/ thuyết trình)
+      * Kiểm tra định kỳ lý thuyết: 1 điểm kiểm tra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      * NỘI DUNG CHƯƠNG 4
+4.1. Khái niệm nhà lãnh đạo
+Lãnh đạo là gì? Đó là một câu hỏi được nhiều nhà nghiên cứu quan tâm, thậm chí một số  nhà chính trị cũng đề cập đến vấn đề này. 
+Sự lãnh đạo là một trong những đề tài nghiên cứu rộng lớn nhất trong Tâm lí học, đặc biệt là  Tâm lí học công nghiệp và tổ chức. Stogdill trong gần 10 năm đã tổng kết những nghiên cứu về sự  lãnh đạo và viết thành một cuốn sách được xuất bản năm 1981. Trong cuốn sách này ông đã tổng  kết được hơn 3.000 công trình nghiên cứu về sự lãnh đạo. Một nhà nghiên cứu khác là Bass cũng  trong. vòng 7 năm (1974 - 1981) đã tổng kết những công trình nghiên cứu về sự lãnh đạo và ông  đã đưa ra nhận định: Trong vòng 7 năm này đã có hơn 5.000 công trình nghiên cứu về sự lãnh đạo.  Từ năm 1981 đến nay, những công trình nghiên cứu về vấn đề này chắc chắn còn lớn hơn con số  đã thống kê được. 
+Như vậy, sự lãnh đạo rõ ràng đã trở thành một đề tài quan trọng của khoa học tâm lí. Có thể  dẫn ra một số định nghĩa về sự lãnh đạo như sau: 
+Jonh D. Millet trong cuốn sách Management on the public service cho rằng: 
+"Lãnh đạo là dìu dắt và điều khiển công việc của một tổ chức để đạt được những mục tiêu  mong muốn". 
+Keith Davis - một chuyên gia nghiên cứu về giao tiếp nhân sự lại nhìn nhận khái niệm lãnh  đạo từ góc độ của giao tiếp: "Lãnh đạo là tìm hiểu mối quan hệ tương hỗ giữa các cá nhân trong  một tổ chức và dùng những động lực để thúc đẩy họ đạt được những mục tiêu mong muốn". Theo  ông, lãnh đạo bao gồm các công việc: dự trù kế hoạch, tổ chức ra quyết định, phối hợp, kiểm soát.  Song, lãnh đạo không chỉ đơn thuần là việc ra quyết định, mệnh lệnh và tổ chức thực hiện chúng,  mà còn là sự tìm hiểu những nguyện vọng thầm kín, năng lực của những người thừa hành, tạo điều  kiện để chúng được thực hiện, qua đó tạo nên sự hợp tác một cách vui vẻ, tự nguyện của những  người dưới quyền. 
+Trong cuốn sách Nghệ thuật lãnh đạo (The Art of Leadership) Ordway Tead viết: "Lãnh đạo  là hoạt động ảnh hưởng tới người khác nhằm thực hiện những mục tiêu nhất định, mà những mục  tiêu này thoả mãn được những mong muốn của mọi người" (Ordway Tead, 1935).  
+Cùng đồng quan điểm cho rằng lãnh đạo là sự ảnh hưởng tới người khác, nhưng Paul E.  Spector đã chỉ ra sự ảnh hưởng đó một cách cụ thể hơn: "Lãnh đạo là sự ảnh hưởng đến quan  điểm, thái độ, niềm tin, tình cảm và hành vi của người khác" (Paul E. Spector, 2000). 
+Khái niệm lãnh đạo cũng được đề cập đến trong các Từ điển tâm lí học. Trong cuốn  Dictionary of Psychology của J.P. Chaplin, xuất bản tại Mĩ năm 1968 viết: 
+"Lãnh đạo là sự vận dụng quyền lực, là sự định hướng, dẫn dắt và kiểm tra người khác trong  hoạt động quản lí".
+Trong cuốn Từ điển Tâm lí học xuất bản tại Matxcơva năm 1990, các nhà tâm lí học Xô viết  định nghĩa: "Lãnh đạo là mối quan hệ về chi phối và phục tùng, tác động và tuân theo trong quan  hệ liên nhân cách của nhóm". 
+Trong cuốn Bách thư khoa quốc tế về tâm lí học International Encyclopedia of Psychology)  xuất bản năm 1996 cho rằng: Lãnh đạo là tổ hợp về sự tương tác giữa cá nhân và nhóm. Trong  nhóm, hành vi của cá nhân bị quy định và chịu ảnh hưởng của những người khác. Có một số người  ảnh hưởng đến người khi nhiều hơn, họ có thể tác động tích cực hoặc tiêu cực đến người khác, có  thể gọi họ là những người lãnh đạo. Sự ảnh hưởng này có thể nẩy sinh thông qua những quan hệ  liên nhân cách hoặc có thể phụ thuộc vào cấu trúc quan hệ mà ở đó một số cá nhân sử dụng quyền  lực hoặc trách nhiệm để tác động đến người khác. 
+Trên đây chỉ là một số định nghĩa trong rất nhiều định nghĩa về sự lãnh đạo. Phân tích các  định nghĩa này cho phép ta đưa ra một định nghĩa có tính khái quát hơn về sự lãnh đạo: Lãnh đạo  là sự ảnh hưởng xã hội, là hoạt động có mục đích trong một tổ chức, là sự tác động hợp pháp trên  những người khác nhằm thực hiện những mực đích đã định. 
+Với định nghĩa trên về sự lãnh đạo, ta thấy có một số khía cạnh cần chú ý sau: 
+- Thứ nhất, lãnh đạo là quá trình ảnh hưởng của người lãnh đạo đến những người dưới  quyền. 
+- Thứ hai, bản chất của sự lãnh đạo là sự ảnh hưởng và tác động có mục đích để đạt được  những mục tiêu của tổ chức đề ra, cũng như nhằm thoả mãn mọi mong muốn của những người  dưới quyền. 
+Khi tổng kết về những công trình nghiên cứu về sự lãnh đạo, Bass (1990) đã chỉ ra có một  số cách tiếp cận chính về khái niệm lãnh đạo sau: 
+Thứ nhất, lãnh đạo là một nhân cách  
+Những người theo cách tiếp cận này cho rằng người lãnh đạo phải có những nét nhân cách  hoặc những phẩm chất cá nhân nhất định (Bernard, 1926, Jenkins, 1947). Chỉ có những người có  những đặc điểm nổi bật, có khả năng ảnh hưởng đến những người khác mới trở thành những người  lãnh đạo, còn những người không có những yếu tố đó sẽ trở thành người bị lãnh đạo. 
+Thứ hai, lãnh đạo là sự ảnh hưởng 
+Khi định nghĩa lãnh đạo là sự ảnh hưởng có nghĩa là hành vi người lãnh đạo ảnh hưởng đến  những người dưới quyền và người lãnh đạo mong muốn điều này (Bass, 1990; House và Beetz,  1979). Đây có thể được xem là cách định nghĩa hiện đại nhất về sự lãnh đạo. 
+Thứ ba, lãnh đạo là hành vi
+Khi nói lãnh đạo là hành vi khiến người ta dễ suy nghĩ đây là một định nghĩa đơn giản về sự  lãnh đạo. Song chúng ta sẽ thấy rất rõ điều này khi tìm hiểu người lãnh đạo trong tổ chức và khi  người lãnh đạo thực hiện các hành vi của mình (Fiedler, 1967; Hemphill, 1949). Theo các tác giả  này thì sự lãnh đạo gồm cả hành vi giám sát. Sự lãnh đạo sẽ không có hiệu quả khi hành vi giám  sát không được thực hiện. 
+Thứ tư lãnh đạo là quyền lực 
+Lãnh đạo là phạm vi mà ở đó người lãnh đạo có thể sử dụng quyền lực đối với các thành  viên khác của nhóm. Mặt khác, quyết định của người lãnh đạo có thể bị những người dưới quyền  chống lại (French và Raven, 1958), tức là phản ứng của cấp dưới với quyền lực của người lãnh  đạo. Khi nói quyền lực của người lãnh đạo được đo bằng phản ứng của những người dưới quyền  thì có thể xem đó là hành vi của người lãnh đạo. Những tác giả theo cách tiếp cận này cho rằng,  một số người có quyền lực và sức mạnh cần thiết có thể trở thành những người lãnh đạo tốt. Bởi  vì, quyền lực là đặc điểm đặc trưng của tổ chức. Các thành viên của tổ chức đều có thể trở thành  người lãnh đạo tuỳ thuộc khả năng ảnh hưởng của họ đối với những người khác. Song, chỉ có  những cá nhân mà bản thân họ có đủ quyền lực mới trở thành những người lãnh đạo. 
+Thứ năm, lãnh đạo là sự thực hiện mục đích.  
+Sự lãnh đạo sẽ giúp tổ chức thực hiện được những mục đích của nó, đặc biệt trong những  thời điểm căng thẳng (Bollons, 1959; Couley, 1928). Ở đây, lãnh đạo được xem là một yếu tố có  tầm quan trọng hàng đầu đối với việc thực hiện các mục đích của tổ chức. 
+Thứ sáu lãnh đạo là mối quan hệ tương tác 
+Những người theo quan điểm này cho rằng, sự lãnh đạo không chỉ phụ thuộc vào hành vi,  nhân cách, quyền lực... của người lãnh đạo, mà còn phụ thuộc vào phản ứng của những người dưới  quyền (Danserau, Grean, Haga, 1975; Greaen, Novak, Sommerkamp, 1982; Linden, Grean, 1980).  Những tác giả này còn khuyến cáo rằng mối tương tác giữa người lãnh đạo và bị lãnh đạo cần  được phát triển một cách trực tiếp: “Một - Một”. Mối tương tác này rất đa dạng, có thể theo những  cách thức khác nhau, tuỳ thuộc và các đặc điểm tâm lí cá nhân, vào tính chất của công việc. Một  số nhà tâm lí học còn khẳng định: Sự tương tác giữa người lãnh đạo và bị lãnh. đạo là điều rất  quan trọng trong hoạt động quản lí. Nó giống như thực thể của sự lãnh đạo, như là yếu tố đảm bảo  cho thành công của sự lãnh đạo.  
+Có thể nói sáu cách tiếp cận (hay sáu định nghĩa trên) được xem như là những khía cạnh,  những biểu hiện cơ bản của sự lãnh đạo. 
+Khi định nghĩa về sự lãnh đạo, J. Conger, G. Spreitzer và E. Lawler lại nhìn nhận sự lãnh  đạo từ năm góc độ (năm mô hình):  
+1) Lãnh đạo như một chuyến đi (As a journey) 
+2) Lãnh đạo như là nhân cách (As character)
+3) Lãnh đạo là một chuỗi các quyết định quan trọng (As a senes of crucial decisions). 4) Lãnh đạo là một loạt các vai trò (As a set of roles). 
+5) Lãnh đạo là một tổ hợp các mối quan hệ (As a set of relationships). 
+- Lãnh đạo như một chuyến đi 
+Điều này thể hiện ở chỗ, lãnh đạo thực hiện một chuỗi nhiệm vụ khác nhau, thực hiện các  vai và các vị thế khác nhau. Lãnh đạo còn là sự chuyển giao quyền lực thành công. Lãnh đạo là  một chuyến đi có nhiều người đồng hành. Trong suốt chuyến đi này, người lãnh đạo cam kết thực  hiện một hay một số nhiệm vụ nào đó. Lãnh đạo là một chuyến đi về vật chất, lí tưởng và tinh  thần. Cũng trong chuyến đi này, người lãnh đạo cần lấy những người khác làm trung tâm hơn là  lấy bản thân mình. 
+- Lãnh đạo như là nhân cách 
+Người lãnh đạo cần phải có những phẩm chất nhất định, những phẩm chất cần thiết. Đây là  xu hướng nghiên cứu về người lãnh đạo trong những thập kỉ 50-60 của thế kỉ XX. Người lãnh đạo  cần tạo lập được uy tín đối với cấp dưới, tự ý thức, tự đánh giá về bản thân và về những người  khác. Ngày nay, khi nói đến những phẩm chất của người lãnh đạo, các nhà nghiên cứu nói nhiều  đến: trí tuệ, cảm xúc, ý thức và sự cởi mở. 
+- Lãnh đạo là một chuỗi các quyết định quan trọng 
+Người lãnh đạo cần phải xác định được là ra quyết định một mình hay có sự tham khảo của  những người khác. Người lãnh đạo tự mình xác định về quá trình ra quyết định hay cần sự tham  gia của những người khác. Trong số các quyết định của người lãnh đạo, cần có quyết định về chọn  người kế nhiệm mình một cách thích hợp. 
+- Lãnh đạo là một loạt các vai trò 
+Trong tổ chức, người lãnh đạo thường đảm nhận một l ìt các vai khác nhau. Để thực hiện  được điều này, người lãnh đạo cần có những tri thức, kĩ năng điều hành và khả năng tập hợp các  thành viên. 
+- Lãnh đạo là một tổ hợp các mối quan hệ 
+Người lãnh đạo là trung tâm của các mối quan hệ trong tổ chức. Người lãnh đạo cần xây  dựng và giữ gìn các mối quan hệ với cấp dưới, cần tạo ra được sự ủng hộ của cấp dưới đối với  mình. 
+Khi bàn đến khái niệm lãnh đạo, chúng ta cũng cần tìm hiểu khái niệm người lãnh đạo. Về  khái niệm này cũng có những cách định nghĩa khác nhau.
+Theo Paul E. Spector (2000), người lãnh đạo là người chỉ huy hoặc là ông chủ của những  người khác: Người lãnh đạo là người có ảnh hưởng đến người khác ở mức độ rất lớn. 
+Napoleon Bonapare lại nhấn mạnh đến sự hợp tác của những người dưới quyền như một yếu  tố quan trọng hàng đầu đảm bảo cho sự thành công. Ông nói: 
+"Người lãnh đạo phải khắc sâu vào tâm hồn mọi người cái ý chí dù muốn hay không cũng  phải hợp tác vì sự thành công của tập thể và tính chất trọng đại của công việc. Người lãnh đạo phải  biết sử dụng ở mức độ cao nhất nghệ thuật thích nghi, biết phối hợp những khả năng thích hợp vào  những vị trí phù hợp với khả năng của họ”. 
+Trong cuốn Từ điển Tâm lí học (Dictionary of Psychology, 1968) của J.P. Chaplin định  nghĩa về người lãnh đạo như sau: 1) Là người dẫn dắt, người định hướng và điều khiển hành vi  của người khác; 2) Là người có những đặc điểm nổi bật về nhân cách và những phẩm chất khác  đảm bảo cho sự lãnh đạo. 
+Trong Từ điển Tâm lí học (1990) do các nhà tâm lí học Xô viết biên soạn đã xác định khái  niệm người lãnh đạo như sau: "Người lãnh đạo là thành viên của nhóm có quyền đưa ra những  quyết định trong những tình huống cần thiết. Nói cách khác, người lãnh đạo là cá nhân có quyền  lực, đóng vai trò trung tâm trong tổ chức hoạt động chung và điều chỉnh các mối quan hệ tương hỗ  của tổ chức". 
+Các nhà tâm lí học Xô viết còn phân ra một số kiểu người lãnh đạo sau: Theo nội dung hoạt  động có: người lãnh đạo định hướng và người lãnh đạo thực hiện. Theo đặc điểm hoạt động có:  người lãnh đạo toàn diện và người lãnh đạo theo tình huống. Theo định hướng hoạt động có: người  lãnh đạo thiên về tình cảm và người lãnh đạo thiên về công việc. 
+Trong cuốn sách Leader, fools and importor (1993), Manfred F. R. và Kets De Vries cho  rằng người lãnh đạo như tấm gương đối với những người thừa hành. Các tác giả này cho rằng:  Người ta có thể nhìn vào người lãnh đạo để đánh giá bản thân mình, từ đó có thể thay đổi suy nghĩ  và hành vi của bản thân. Tấm gương của người lãnh đạo có thể trở thành động lực phát triển cho  bản thân những người dưới quyền. Sự khác nhau về quyền lực, uy tín, vị thế, sự tôn vinh, khát  vọng... giữa người lãnh đạo và người thừa hành đã dẫn tới sự khác nhau về ảnh hưởng và sự phản  chiếu trong tổ chức. 
+Những người thừa hành thường hướng khả năng tưởng tượng của mình về phía người lãnh  đạo của họ, lí giải mọi cái về người lãnh dạo bằng một sự tưởng tượng sáng tạo. Sự quyến rũ (có  tính tưởng tượng) của người lãnh đạo đã làm cho những người thừa hành tin tưởng vào người lãnh  đạo - Một hình ảnh do họ tạo nên bằng sự tưởng tượng và nhiều khi bằng ảo giác.  
+Mặt khác, qua những quan niệm của những người thừa hành về người lãnh đạo thông qua  những hành động thực tế như: Cử chỉ, lời nói, nhất là các cử chỉ, lời nói có tính chất khen ngợi, xu  nịnh, tâng bốc... đã làm cho không ít người lãnh đạo hiểu sai về hình ảnh thực của mình, họ trỏ nên  huyễn hoặc về mình, về vai trò của mình trong tổ chức. Tức là họ tự đánh giá mình cao hơn cái mà  mình có, từ đó có thể tự cho mình những quyền hạn và hành động mà đáng lẽ ra họ không có được. Điều đáng tiếc là những tưởng tượng như vậy đã dẫn tới không ít sai lầm trước khi cả người  lãnh đạo và người bị lãnh đạo nhận ra niềm tin mà họ tự tạo. 
+Người lãnh đạo một tổ chức có những đặc điểm sau:  
+a) Người lãnh đạo được bổ nhiệm một cách chính thức.  
+b) Người lãnh đạo được luật pháp trao cho những quyền hạn và nghĩa vụ nhất định theo  chức vụ mà người đó đảm nhiệm.  
+c) Người lãnh đạo có một hệ thống quyền hạn được thiết lập một cách chính thức để tác  đông đến những người dưới quyền.  
+d) Người lãnh đạo là người đại diện cho nhóm của mình trong quan hệ chính thức với các tổ  chức khác để giải quyết những vấn đề có liên quan đến nhóm. 
+e) Người lãnh đạo phải chịu trách nhiệm trước luật pháp về tình hình thực hiện nhiệm vụ  của tập thể mình. 
+Người lãnh đạo muốn tổ chức được tập thể thực hiện những mục tiêu đề ra thì anh ta phải  nắm được tâm tư, nguyện vọng, nhu cầu của những người dưới quyền, động viên họ để tạo ra sức  mạnh chung. 
+Như vậy khi nói đến khái niệm "người lãnh đạo", chúng ta không chỉ đề cập đến khía cạnh  quyền lực của người đó được trao mà còn đề cập đến nghệ thuật kích thích, lôi cuốn và thúc đẩy  những người bị lãnh đạo thực hiện hoạt động chung nhằm thực hiện các mục đích đề ra. Người  lãnh đạo muốn thành công phải khơi dậy được sự hợp tác của những người dưới quyền.
+4.2. Ngôn ngữ của nhà lãnh đạo 
+4.2.1. Truyền đạt
+Truyền đạt là quá trình chúng ta giải thích, truyền tải cho người khác hiểu về một suy nghĩ, ý kiến hay chỉ thị nào đó. Kết quả của quá trình này sẽ giúp người nghe sáng tỏ vấn đề mà họ đang quan tâm để dễ dàng đưa ra quyết định hoặc thực thi một việc nào đó.
+Thông thường, khi nói đến việc truyền đạt chúng ta thường chỉ nghĩ tới việc sử dụng từ ngữ và cách diễn đạt. Tuy nhiên, trên thực tế để việc truyền đạt  hiệu quả thì cần cả những yếu tố khác nữa. Như mô hình kim tự tháp về giao tiếp dưới đây, Truyền đạt nằm trên đồng thời chịu ảnh hưởng từ hai yếu tố là sự Tin tưởng và Lắng nghe.
+4.2.2. Lắng nghe
+Nghe là một quá trình thụ động chỉ việc chúng ta tiếp nhận mọi loại âm thanh. Còn lắng nghe là một quá trình chủ động, tập trung và mong muốn thấu hiểu nội dung của người nói. Phân tích những gì họ nói rồi đưa ra lời đối đáp ý nghĩa hoặc chia sẻ, cho lời khuyên với người đối diện.
+Lắng nghe là biểu thị sự quan tâm, đồng cảm, chia sẻ với người nói. Lắng nghe để hiểu và đưa ra lời khuyên hợp lý. Lắng nghe để nhận ra hàm ý, thông điệp trong câu nói người đối diện.
+4.3. Phong cách lãnh đạo
+4.3.1. Khái niệm
+Phong cách lãnh đạo là phương thức và cách tiếp cận của một nhà lãnh đạo để đề ra các phương hướng, thực hiện các kế hoạch và tạo động lực cho nhân viên. Dưới góc nhìn của một nhân viên, phong cách đó thường được thể hiện qua các hành động hoặc rõ ràng hoặc ngầm ý từ lãnh đạo của họ (Newstrom, Davis, 1993)
+Lãnh đạo là tiến trình điều khiển, tác động đến người khác để họ góp phần làm tốt các công việc hướng đến việc hoàn thành các mục tiêu đã định của doanh nghiệp.
+Mỗi một một vị lãnh đạo đều có một phương pháp lãnh đạo ưa thích nhưng cũng có kết hợp nhiều phong cách lãnh đạo cho phù hợp với từng hoàn cảnh. Lãnh đạo thường cảm thấy thoải mái nhất trong một phong cách, nhưng họ vẫn hiểu rằng phải chọn những phong cách hoặc điểm nhìn khác đề phù hợp trong tình huống vì thế hay có thuật ngữ “Lãnh đạo tình huống” 
+4.3.2. Các phong cách lãnh đạo
+Phong cách lãnh đạo chuyên quyền
+Người lãnh đạo chuyên quyền là người thích ra lệnh và chờ đợi sự phục tùng, là người quyết đoán, ít có lòng tin vào cấp dưới. Họ thúc đẩy nhân viên chủ yếu bằng đe doạ và trừng phạt.
+  Phong cách lãnh đạo dân chủ
+Người lãnh đạo theo phong cách dân chủ thường tham khảo ý kiến của cấp dưới về các hành động và quyết định được đề xuất và khuyến khích sự tham gia của họ. Loại người lãnh đạo nầy bao gồm những nhà lãnh đạo không hành động nếu không có sự đồng tình của cấp dưới và những nhà lãnh đạo tự quyết định nhưng có tham khảo ý kiến của cấp dưới trước khi hành động. Người lãnh đạo dân chủ luôn có lòng tin và hy vọng vào cấp dưới.
+–Phong cách lãnh đạo tự do
+Người lãnh đạo theo phong cách tự do rất ít sử dụng quyền lực của họ và dành cho cấp dưới mức độ tự do cao. Họ xem vai trò của họ chỉ là người giúp đỡ các hoạt động của thuộc cấp bằng cách cung cấp thông tin và hành động như một đầu mối liên hệvới môi trường bên ngoài. 
+Việc sử dụng phong cách nào đó phụ thuộc vào những điều kiện và hoàn cảnh cụ thể. Một nhà quản trị có thể rất chuyên quyền trong trường hợp khẩn cấp. Người đội trưởng đội cứu hoả không thể tổ chức một cuộc hội thảo dân chủ với các đội viên để bàn cách tốt nhất dập tắt một đám cháy đang xảy ra mà phải nhanh chóng đưa ra những mệnh lệnh mà ông ta cho là tốt nhất.
+4.4. Nhân cách của nhà lãnh đạo
+Nhân cách người lãnh đạo là tổ hợp những đặc điểm, phẩm chất tâm lý của cá nhân người lãnh đạo, quy định hành vi xã hội, giá trị xã hội và bản sắc của cá nhân đó. Trong đó: “Tổ hợp” những đặc điểm, phẩm chất tâm lý này quan hệ tác động qua lại trong một cấu trúc nhất định, cấu trúc khác nhau nhân cách khác nhau. “Bản sắc” là nói đến cái riêng, cái đơn nhất. “Giá trị xã hội” là muốn nói các thuộc tính đó thể hiện ở việc làm, cách ứng xử, và hoạt động phổ biến được xã hội đánh giá.
+4.5. Uy tín của nhà lãnh đạo
+4.5.1. Khái niệm
+Uy tín là khả năng tác động của người đó đến người khác, là sự ảnh hưởng đến người khác, cảm hoá người khác, làm cho người khác tin tưởng, phục tùng và tuân theo mình một cách tự giác.
+Uy tín của người lãnh đạo, theo khái niệm đã trình bày trên thì đó là sự thừa nhận của xã hội về nhân cách của người lãnh đạo; sự đánh giá của tập thể về sự phù hợp giữa những phẩm chất và năng lực của người lãnh đạo đó đáp ứng được những yêu cầu khách quan của công tác lãnh đạo mà cơ quan, đơn vị đó đặt ra, do đó mà được mọi người tin tưởng, mến phục và phục tùng một cách tự giác.
+Uy tín bao gồm hai mặt: Uy và tín. Theo từ điển Hán Việt của tác giả Đào Duy Anh (NXB Khoa học xã hội, 1992) thì: Uy tín là có uy quyền mà được người ta tín nhiệm.
+- Uy quyền: là quyền lực của người lãnh đạo do nhà nước cấp để cho anh ta thực hiện nhiệm vụ được giao; nó là vốn liếng ban đầu mà nhà nước cấp và là cơ sở để tạo ra cái tín của người lãnh đạo.
+- Tín nhiệm: là ảnh hưởng đến mọi người xung quanh; được mọi người tin tưởng, tôn trọng và tuân phục. Đây là cái vốn mà người lãnh đạo tự tạo ra cho mình trong hoạt động quản lý, lãnh đạo. Rõ ràng có uy mà không có tín thì không thể lãnh đạo được, sớm muộn thì người lãnh đạo đó cũng sẽ bị đào thải. Bởi thế, trong việc đề bạt cán bộ quản lý, ta phải chú ý phát hiện những cán bộ có tín rồi mới giao uy quyền thích hợp cho họ.
+
+
+Nói chung, uy tín của người lãnh đạo là sự kết hợp hài hòa giữa hai yếu tố uy quyền và sự tín nhiệm, thiếu một trong hai yếu tố đó sẽ không có uy tín..
+4.5.2. Đặc điểm 
+Thứ nhất uy tín nhà quản trị là sự kết hợp hài hòa giữa uy quyền và sự tín nhiệm, phục tùng tự nguyện của người khác.
+Uy quyền của nhà quản trị là điều kiện khách quan để nhà quản trị tạo được uy tín nếu có một năng lực tương xứng. Uy quyền là quyền lực của chức vụ mang tính pháp quy thông qua bổ nhiệm hoặc bầu cử. Những người dưới quyền đều phải tuân thủ và thi hành nhiệm vụ được giao phó dựa trên những quy định rõ ràng cụ thể của tổ chức. Chức vụ càng cao thì quyền lực càng lớn, nhưng đôi khi mọi người chỉ sợ và phục tùng quyền lực mà nhà quản trị có chứ không phải là do tôn trọng và tín nhiệm bản thân nhà quản trị mà phục tùng theo. Muốn có uy tín thực sự thì nhà quản trị phải có sự tín nhiệm, phục tùng từ cấp dưới.
+Sự tín nhiệm, phục tùng của người khác đối với nhà quản trị. Cơ sở để có được sự tín nhiệm của mọi người là do chính phẩm chất nhân cách nhà quản trị được mọi người thừa nhận là phù hợp, tương xứng với chức vụ được giao. Đây là điều kiện chủ quan, vì nó là quá trình rèn luyện của nhà quản trị để hình thành phẩm chất, năng lực đáp ứng yêu cầu. 
+Đối với một nhà quản trị, cốt yếu để có được uy tín vẫn là sự tín nhiệm của mọi người dựa trên năng lực, phẩm chất của nhà quản trị đáp ứng được công việc. Chỉ khi nào nhà quản trị kết hợp hài hòa giữa hai yếu tố này thì mới có thể có được uy tín thực chất. Nếu như nhà quản trị chỉ có uy quyền mà không có được sự tín nhiệm của mọi người thì sẽ dễ dẫn đến uy tín giả. 
+Uy tín có tính cơ động. Cơ động nghĩa là linh hoạt, thay đổi. Với nhà quản trị: uy tín có thể tăng lên, giảm xuống hoặc mất đi tùy thuộc vào sự phấn đấu cố gắng của mỗi người.
+Uy tín phụ thuộc vào từng lĩnh vực cụ thể. Tùy vào phẩm chất, năng lực của bạn phù hợp với lĩnh vực nào, cách bạn phát huy nó như thế nào thì bạn có thể gây dựng được uy tín ở lĩnh vực đó.
+4.5.3. Vai trò 
+Uy tín của nhà quản trị là chiếc chìa khóa giúp nhà quản trị điều hành hiệu quả tập thể. Một nhà quản trị có uy tín thì tất cả nhân viên đều sẽ phục tùng và lắng nghe, đóng góp ý kiến cho mọi quyết định của nhà quản trị. Tuy nhiên nếu như nhà quản trị không có uy tín thì chẳng nhân viên nào muốn hợp tác và giúp đỡ nhà quản trị trong quá trình làm việc cũng như ra quyết định. 
+Uy tín nhà quản trị là sức mạnh tinh thần, là tấm gương cho nhân viên có động lực phấn đấu, làm việc. Nó ảnh hưởng tới bầu không khí tập thể.
+4.5.4. Phân loại 
+Thông thường người ta chia uy tín ra thành 2 loại: uy tín đích thực và uy tín giả danh. Uy tín đích thực thì chỉ có một, còn uy tín giả tạo (giả danh) thì có rất nhiều loại, trong bài viết này tôi chỉ bàn tới bảy loại uy tín giả danh mà trong thực tiễn quản lý, lãnh đạo, dư luận và cách nhận xét của quần chúng thường thấy:                               
+Uy tín thực: Uy tín thực là sự kết hợp một cách đặc biệt khách quan giữa những phẩm chất tư tưởng, chính trị, tâm lý đạo đức của người lãnh đạo, uy tín đích thực hình thành và phát triển thông qua hoạt động giao lưu của chủ thể và khách thể trong quản lý, lãnh đạo nhằm tích cực hoá quá trình đó.
+Uy giả tạo (giả danh): Như phần trên đã nói uy tín đích thực thì chỉ có một, còn uy tín giả tạo (giả danh) thì có rất nhiều loại, sau đây là bảy loại uy tín giả danh mang tính chất điển hình nhất
+4.6. Quyết định của nhà lãnh đạo
+4.6.1. Khái niệm 
+Quyết định quản lý là hành vi có tính chỉ thị của chủ thể quản lý để định hướng, tổ chức và kích thích mọi nguồn động lực trong hệ thống quản lý, chi phối sự vận động, phát triển của toàn bộ hệ thống quản lý nhằm thực hiện các mục tiêu đề ra. (Trần Ngọc Giao-Quản lý trường phổ thông)
+– Ý nghĩa của quyết định và việc ra quyết định quản lý: Nhà quản lý luôn luôn ra quyết định, và ra quyết định là một trong những hoạt động chủ yếu của nhà quản lý. Quyết định là phương tiện để tác động đến đối tượng quản lý (là sự thể hiện ý chí của người lãnh đạo trong hoạt động quản lý, điều hành, chỉ huy…), đồng thời là sản phẩm trí tuệ (của quá trình tư duy) có ảnh hưởng tích cực hoặc tiêu cực đến sự phát triển của XH.
+Sản phẩm của người lãnh đạo là các quyết định và việc tổ chức thực hiện quyết định. Vì vậy có thể nói các quyết định và quá trình đưa ra quyết định là nền tảng cho mọi quá trình quản lý. Năng lực tổ chức quản lý của người lãnh đạo, quản lý thể hiện ở việc ra quyết định và tổ chức thực hiện các quyết định.
+– Việc ra quyết định của người lãnh đạo có vai trò đặc biệt quan trọng. Hoạt động ra quyết định là họat động mang tính bản chất của người lãnh đạo. Một quyết định đúng sẽ mang lại hiệu quả kinh tế-chính trị-xã hội lớn lao, một quyết định sai lầm có khi gây ra tổn thất hàng nhiều tỉ đồng và còn để lại những hậu quả không tốt, thậm chí khôn lường về chính trị, xã hội.
+Đánh giá hiệu lực và hiệu quả của người lãnh đạo chủ yếu là xem người lãnh đạo đó ra quyết định đúng đến mức nào và tổ chức thực hiện quyết định thành công đến đâu. Người lãnh đạo giỏi là người biết ra quyết định kịp thời và tổ chức thực hiện quyết định hiệu quả.
+4.6.2. Các yếu tố ảnh hưởng đến quá trình ra quyết định
+- Diễn biên của tình huống quản lý và hoàn cảnh xảy ra: Hoàn cảnh gấp gáp quyết định phải khẩn trương. Hoàn cảnh phức tạp, khó khăn quyết định phải hết sức thận trọng.
+-    Khả năng nhận thức tình huống của người lãnh đạo:  Nhận thức tình huống không đầy đủ, phân tích không kỹ dễ dẫn đến quyết định sai lầm.
+-  Sự tác động tâm lý qua lại của những người cùng tham gia vào quá trình ra quyết định: Nếu những người cùng tham gia quá trinh ra quyết định nhất trí cao thì quyết định thường mang tính tích cực, ngược lại, họ thiếu nhất trí thì quyết định đôi khi mang tính dung hoà, thiếu tích cực.
+-    Đặc điểm tâm lý cá nhân của người ra quyết định: Khí chất, tính cách và năng lực của chủ thể có ảnh hưởng trực tiếp tới quá trình ra quyết định.
+4.6.3. Các phương pháp ra quyết định
+Ra quyết định cá nhân
+Hàng ngày chúng ta đưa ra rất nhiều quyết định, từ đơn giản đến phức tạp. Và có thể mỗi người đều cũng có cách thức riêng để quyết định, dù đó là những quyết định đơn giản, nhanh chóng trong cuộc sống thường nhật hay những quyết định phức tạp, lâu dài trong công việc.
+Trên thực tế, đôi khi trong việc ra quyết định, chúng ta buộc phải dùng đến những cảm tính của mình. Chẳng hạn trong tuyển chọn nhân lực, khi người quản lý phải lựa chọn một trong hai ứng cử viên đều đủ điều kiện. Khi đó người quản lý thường phải sử dụng “cảm tính” của mình. Sử dụng cảm tính có phải là biểu hiện của một nhà quản lý kém cỏi không? Điều đó có dẫn đến sai lầm không? Câu trả lời cho những câu hỏi này là “không”. Các nhà quản lý thường sử dụng trực giác của mình và điều này thực sự góp phần cải thiện việc ra quyết định cá nhân. 
+Các phương pháp ra quyết định trong nhóm
+Làm việc nhóm đã trở thành một phương thức hoạt động quen thuộc và phổ biến trong môi trường học tập và công sở hiện nay. Nhóm có duy trì và phát triển ổn định, bền vững, gắn kết hay không cũng như hoạt động của nhóm có đạt hiệu quả cao hay không, điều đó phụ thuộc phần lớn vào những quyết định mà nhóm đưa ra để các thành viên thực hiện. Vì vậy, việc thống nhất về cách thức ra quyết định trong nhóm là điều rất quan trọng.
+Các phương pháp ra quyết định quản trị
+Xét trên phương diện lý thuyết cũng như trong thực tế, người ta thấy rằng chất lượng, hiệu quả và hiệu lực của các quyết định phụ thuộc rất lớn vào phương pháp ra quyết định. Không thể có một quyết định tốt nếu như không sử dụng các phương pháp khoa học để tạo ra nó.
+Thông thường, mỗi nhà quản trị đều ưa thích một số phương pháp ra quyết định nào đó, nhưng nhìn chung, có hai nhóm phương pháp ra quyết định phổ biến sau: phương pháp cá nhân ra quyết định và phương pháp quyết định tập thể.
+Để lựa chọn được những phương pháp ra quyết định tốt nhất, nhà quản trị có thể thực hiện theo các bước trong quy trình sau:
+Bước 1: Xác định yêu cầu về việc sử dụng phương pháp ra quyết định.
+Bước 2: Xác định hoàn cảnh và các yếu tố ra quyết định.
+Bước 3: Phân tích mặt mạnh và yếu của từng phương pháp khi áp dụng.
+Bước 4: Lựa chọn phương pháp ra quyết định hợp lý.
+Việc đưa ra những quyết định tốt, được mọi người ủng hộ và thực thi là cả một nghệ thuật mà tất cả các nhà quản trị đều phải học. Tùy theo tình huống mà việc ra quyết định có thể dựa trên sự độc đoán hay trên sự đồng thuận của tất cả mọi người. Lúc nào cũng dựa trên sự độc đoán hay luôn bao biện là một cách ra quyết định cực đoan và nguy hiểm. Những người ra quyết định giỏi nhất là những người linh hoạt. Họ biết khi nào phải độc đoán, khi nào phải đi tìm tiếng nói chung của mọi người trong tổ chức và khi nào nên ở giũa hai cực này.
+4.6.4. Các giai đoạn của quá trình ra quyết định
+Quá trình ra quyết định là khoảng thời gian từ khi nhà quản trị nhận thức được vấn đề nảy sinh trong thực tiễn quản lý của mình đến khi đề ra được quyết định giải quyết vấn đề đó. Quá trình ra một quyết định quản lý trải qua các giai đoạn sau: 
+• Giai đoạn 1: Nhận thức được vấn đề Trong quá trính quản lý thường nảy sinh các vấn đề, những tình huống rất đa dạng đòi hỏi người lãnh đạo phải có quá trình quan sát phân tích mới có thể nhận ra được vấn đề đó một cách đúng đắn. Có thể căn cứ vào dư luận, thái độ của cán bộ, nhân viên, các đề xuất kiến nghị của các bộ phận trong đơn vị. Có thể đối chiếu kết quả thực hiện với các mục tiêu đề ra, cũng có khi vấn đề do cấp trên đưa xuống. Muốn nhận thức được vấn đề sâu sắc, người lãnh đạo phải có tri thức, kinh nghiệm cá nhân cần thiết và phải có tư duy khoa học.
+Giai đoạn 2: Thu thập thông tin Sau khi phát hiện được vấn đề, người lãnh đạo phải thu thập các thông tin để làm sáng tỏ các nguyên nhân khách quan và chủ quan của vấn đề, từ đó tìm ra các biện pháp giải quyết. Quá trình thu thập thông tin cần phải đảm bảo một số yêu cầu sau:
+o Cần phải đảm bảo tính thời gian, tức là thời gian tối đa để ra quyết định.
+o Đảm bảo tính hệ thống và toàn diện. Phải thu thập thông tin một cách hệ thống theo một trình tự nhất định, thông tin nhiều mặt, nhiều khía cạnh, nắm được vấn đề một cách đầy đủ để tìm được nguyên nhân đích thực của vấn đề.
+o Đảm bảo được tính tối ưu của thông tin. Thông tin phải đảm bảo cần và đủ để quyết định giải quyết một vấn đề nào đó.
+o Đảm bảo tính chính xác của thông tin: Thông tin thu thập cần phải được phân tích độ chính xác và tin cậy của nó.
+• Giai đoạn 3: Đề ra những phương án giải quyết Sau khi thu thập thông tin cần đề ra một số phương án giải quyết vấn đề và có thể gọi là các phương án giả định, cần có ít nhất 3 phương án cho một vấn đề cần giải quyết để tránh chủ quan sai lầm. Khi xây dựng các phương án cần dựa trên các tiêu chuẩn sau:
+o Xác định rõ ràng mục tiêu tối thiểu cần đạt được.
+o Xác định các tiêu chuẩn khác có liên quan (thời gian, tính hệ thống, tính tiết kiệm, các hậu quả cần loại trừ...).
+o Các tiêu chuẩn cần được lượng hóa để đánh giá mức độ quan trọng của từng tiêu chuẩn. Trong giai đoạn này, việc tham khảo ý kiến của các chuyên gia, ý kiến của các cá nhân và tập thể có liên quan là rất cần thiết.
+• Giai đoạn 4: Lựa chọn phương án tối ưu Từ các phương án giả định, nhà quản trị cần lựa chọn phương án tốt nhất. Nhà quản trị có thể so sánh các phương án khác nhau theo tiêu chuẩn đã định. Khi gặp các phương án tương đương nhau, nhà quản trị có thể sử dụng các tiêu chuẩn quan trọng kế tiếp để tiến hành so sánh đánh giá. Cần sử dụng các chuyên gia và các bộ phận cần thiết trong việc lựa chọn các phương án.
+• Giai đoạn 5: Ra quyết định Sau khi đã lựa chọn được một phương án tối ưu, nhà quản trị cần ban hành nó thành quyết định chính thức. Bất kỳ một quyết định nào, khi được ban hành đều phải đảm bảo các yêu cầu cơ bản sau:
+o Tính khách quan: Phản ánh đúng hoàn cảnh thực tế, không duy ý chí, chủ quan.
+o Tính khoa học: Đảm bảo quyết định phù hợp với các quy luật của tự nhiên, xã hội.
+o Tính thiết thực: Nội dung của quyết định sẽ mang lại hiệu quả thực tế và lợi ích cho mọi người, không viển vông, ảo tưởng.
+o Tính pháp lý: Tránh những vi phạm pháp luật hiện hành.
+o Tính quần chúng: Thể hiện được nguyện vọng của quần chúng, được quần chúng tham gia và thực hiện.
+Ngoài ra, quyết định phải có hình thức rõ ràng, dễ hiểu, không gây hiểu sai hoặc hiểu khác. Trong các giai đoạn trước, từ khâu phát hiện ra vấn đề cho đến việc đề ra các phương án giả định, ngoài suy nghĩ của bản thân, nhà quản trị còn dựa vào và phải dựa vào trí tuệ của tập thể hoặc của người khác. Nhưng đến giai đoạn này, người lãnh đạo phải cho ý kiến cá nhân sau cùng để ra quyết định chính thức. Tính do dự là trở ngại tâm lý lớn nhất khi ra quyết định, nó làm mất tính kịp thời của quyết định, vì vậy, phẩm chất quyết đoán là một trong những phẩm chất cơ bản của người lãnh đạo.
+
+
+      * CÂU HỎI VÀ TÌNH HUỐNG THẢO LUẬN CHƯƠNG 4
+      1. Trình bày những đặc điểm uy tín thật của nhà quản trị?
+      2. Mô tả những đặc điểm tính cách cần có của nhà quản trị?
+      3. Phân tích các giai đoạn của quá trình ra quyết định?
+
+
+________________
+
+
+TÀI LIỆU THAM KHẢO
+1. Thái Trí Dũng (2012), Tâm lý học quản trị kinh doanh (Tái bản lần V), NXB Lao động - Xã hội
+2. Vũ Dũng (2006). Giáo trình Tâm lý học quản lí. NXB Đại học Sư phạm. Hà Nội.
+3. Nguyễn Thị Thúy Dung (2015), Tâm lý học quản lý, lãnh đạo, NXB Giáo dục Việt Nam
+4. Trần Thị Minh Hằng (2011). Giáo trình tâm lý học quản lý. NXB Giáo dục Việt Nam
+5. Lê Thị Hoa (2009). Tâm lý học quản lý. NXB Đại học Quốc gia Tp.
+Hồ Chí Minh.

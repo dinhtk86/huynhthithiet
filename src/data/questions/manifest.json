@@ -1,0 +1,140 @@
+{
+  "totalQuestions": 1200,
+  "courses": [
+    {
+      "id": "tlhdc",
+      "name": "Tâm lý học đại cương",
+      "code": "MH-TLHDC",
+      "credits": 3,
+      "chaptersCount": 6,
+      "questionCount": 300,
+      "chapters": [
+        {
+          "id": 1,
+          "name": "Chương 1: Những vấn đề chung về tâm lý học",
+          "questions": 50
+        },
+        {
+          "id": 2,
+          "name": "Chương 2: Cơ sở tự nhiên và cơ sở xã hội của tâm lý",
+          "questions": 50
+        },
+        {
+          "id": 3,
+          "name": "Chương 3: Sự hình thành và phát triển tâm lý, ý thức",
+          "questions": 50
+        },
+        {
+          "id": 4,
+          "name": "Chương 4: Hoạt động nhận thức",
+          "questions": 50
+        },
+        {
+          "id": 5,
+          "name": "Chương 5: Tình cảm và ý chí",
+          "questions": 50
+        },
+        {
+          "id": 6,
+          "name": "Chương 6: Nhân cách và sự hình thành nhân cách",
+          "questions": 50
+        }
+      ]
+    },
+    {
+      "id": "tlhql",
+      "name": "Tâm lý học quản lý",
+      "code": "MH-TLHQL",
+      "credits": 3,
+      "chaptersCount": 4,
+      "questionCount": 300,
+      "chapters": [
+        {
+          "id": 1,
+          "name": "Chương 1: Tổng quan về tâm lý học quản lý",
+          "questions": 75
+        },
+        {
+          "id": 2,
+          "name": "Chương 2: Những hiện tượng tâm lý cá nhân",
+          "questions": 75
+        },
+        {
+          "id": 3,
+          "name": "Chương 3: Những hiện tượng tâm lý tập thể",
+          "questions": 75
+        },
+        {
+          "id": 4,
+          "name": "Chương 4: Tâm lý của nhà lãnh đạo",
+          "questions": 75
+        }
+      ]
+    },
+    {
+      "id": "tlkh",
+      "name": "Tâm lý khách hàng",
+      "code": "MH-TLKH",
+      "credits": 2,
+      "chaptersCount": 5,
+      "questionCount": 300,
+      "chapters": [
+        {
+          "id": 1,
+          "name": "Chương 1: Tổng quan tâm lý học khách hàng",
+          "questions": 60
+        },
+        {
+          "id": 2,
+          "name": "Chương 2: Động cơ mua hàng",
+          "questions": 60
+        },
+        {
+          "id": 3,
+          "name": "Chương 3: Cá tính, cảm xúc và lối sống của khách hàng",
+          "questions": 60
+        },
+        {
+          "id": 4,
+          "name": "Chương 4: Nhận thức của khách hàng",
+          "questions": 60
+        },
+        {
+          "id": 5,
+          "name": "Chương 5: Thái độ và sự thay đổi thái độ",
+          "questions": 60
+        }
+      ]
+    },
+    {
+      "id": "ddkd",
+      "name": "Đạo đức kinh doanh và văn hóa doanh nghiệp",
+      "code": "MH-DDKD",
+      "credits": 2,
+      "chaptersCount": 4,
+      "questionCount": 300,
+      "chapters": [
+        {
+          "id": 1,
+          "name": "Chương 1: Tổng quan về đạo đức trong kinh doanh",
+          "questions": 75
+        },
+        {
+          "id": 2,
+          "name": "Chương 2: Xây dựng đạo đức trong kinh doanh",
+          "questions": 75
+        },
+        {
+          "id": 3,
+          "name": "Chương 3: Tổng quan về văn hóa doanh nghiệp",
+          "questions": 75
+        },
+        {
+          "id": 4,
+          "name": "Chương 4: Xây dựng và phát triển văn hóa doanh nghiệp",
+          "questions": 75
+        }
+      ]
+    }
+  ]
+}

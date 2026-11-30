@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing & Coverage
+coverage/
+
+# Production build
+dist/
+
+# Environment files & Secrets (Strict security)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Cloudflare
+.wrangler/
+
+# Temporary downloaded files & inspection dumps
+gdrive_dump.html
+inspect_*.js
+parse_*.js
+check_*.js
+find_*.js
+summarize_*.js
+*.log
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
