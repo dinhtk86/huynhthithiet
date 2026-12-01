@@ -12,4 +12,4 @@ database_id = "3aa33855-80af-4c73-a836-3fdb24474e35"
 [vars]
 ENVIRONMENT = "production"
 APP_NAME = "Huynh Thi Thiet EdTech Portal"
-PROJECT_EMAIL = "dinhtk@kthcm.edu.vn"
+CONTACT_EMAIL = "thietht@kthcm.edu.vn"

@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function CourseIcon3D({ courseId, size = 64 }) {
   if (courseId === 'tlhdc') {
-    // 3D Mind & Neural Crystal
+    // 3D Mind and Neural Crystal
     return (
       <div
         className="relative flex items-center justify-center rounded-2xl bg-gradient-to-br from-[#8B5CF6] via-[#6633A6] to-[#32105F] p-3 text-white shadow-3d-md"
@@ -36,7 +36,7 @@ export default function CourseIcon3D({ courseId, size = 64 }) {
   }
 
   if (courseId === 'tlhql') {
-    // 3D Leadership Beacon & Network
+    // 3D Leadership Beacon and Network
     return (
       <div
         className="relative flex items-center justify-center rounded-2xl bg-gradient-to-br from-[#A77DF0] via-[#6633A6] to-[#32105F] p-3 text-white shadow-3d-md"
@@ -67,7 +67,7 @@ export default function CourseIcon3D({ courseId, size = 64 }) {
   }
 
   if (courseId === 'tlkh') {
-    // 3D Target Heart & Psychology Matrix
+    // 3D Target Heart and Psychology Matrix
     return (
       <div
         className="relative flex items-center justify-center rounded-2xl bg-gradient-to-br from-[#8B5CF6] via-[#7C3AED] to-[#32105F] p-3 text-white shadow-3d-md"
@@ -98,7 +98,7 @@ export default function CourseIcon3D({ courseId, size = 64 }) {
     );
   }
 
-  // ddkd: 3D Shield Balance & Culture Pillar
+  // ddkd: 3D Shield Balance and Culture Pillar
   return (
     <div
       className="relative flex items-center justify-center rounded-2xl bg-gradient-to-br from-[#8B5CF6] via-[#6633A6] to-[#32105F] p-3 text-white shadow-3d-md"
@@ -115,7 +115,7 @@ export default function CourseIcon3D({ courseId, size = 64 }) {
         <polygon points="50,14 82,24 82,56 50,86 18,56 18,24" fill="url(#shieldGrad)" />
         <polygon points="50,14 18,24 18,56 50,86" fill="#6633A6" opacity="0.85" />
         <polygon points="50,14 82,24 82,56 50,86" fill="#32105F" opacity="0.9" />
-        {/* Scales of Justice & Ethics */}
+        {/* Scales of Justice and Ethics */}
         <line x1="50" y1="28" x2="50" y2="68" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" />
         <line x1="32" y1="38" x2="68" y2="38" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" />
         {/* Scale Pans */}

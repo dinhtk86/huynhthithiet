@@ -1,5 +1,5 @@
 // Cloudflare Pages Function: /api/courses
-export async function onRequestGet({ env }) {
+export async function onRequestGet() {
   const courses = [
     {
       id: 'tlhdc',
@@ -7,7 +7,7 @@ export async function onRequestGet({ env }) {
       code: '010100120601',
       credits: 3,
       chaptersCount: 6,
-      questionCount: 300,
+      questionCount: 150,
       department: 'Khoa Quản trị - Kinh doanh'
     },
     {
@@ -16,7 +16,7 @@ export async function onRequestGet({ env }) {
       code: '0101000776',
       credits: 3,
       chaptersCount: 4,
-      questionCount: 300,
+      questionCount: 100,
       department: 'Khoa Quản trị - Kinh doanh'
     },
     {
@@ -25,7 +25,7 @@ export async function onRequestGet({ env }) {
       code: 'MH12',
       credits: 2,
       chaptersCount: 5,
-      questionCount: 300,
+      questionCount: 125,
       department: 'Khoa Quản trị - Kinh doanh'
     },
     {
@@ -34,7 +34,7 @@ export async function onRequestGet({ env }) {
       code: 'MH27',
       credits: 2,
       chaptersCount: 4,
-      questionCount: 300,
+      questionCount: 100,
       department: 'Khoa Quản trị - Kinh doanh'
     }
   ];

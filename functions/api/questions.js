@@ -1,5 +1,4 @@
 // Cloudflare Pages Function: /api/questions
-// Supports querying D1 if env.DB is bound, or returning static fallback
 export async function onRequestGet({ request, env }) {
   const url = new URL(request.url);
   const courseId = url.searchParams.get('courseId');
@@ -9,7 +8,7 @@ export async function onRequestGet({ request, env }) {
 
   if (env && env.DB) {
     try {
-      let query = 'SELECT * FROM questions WHERE status = "published"';
+      let query = 'SELECT * FROM questions WHERE status IN ("approved", "published")';
       const params = [];
 
       if (courseId) {
@@ -42,10 +41,9 @@ export async function onRequestGet({ request, env }) {
     }
   }
 
-  // Fallback response when DB binding is not active locally
   return new Response(JSON.stringify({
     success: true,
-    message: 'Cloudflare D1 DB binding is ready. Queries run directly via client dataset or D1 when deployed.',
+    message: 'Cloudflare D1 DB sẵn sàng cho các truy vấn câu hỏi đã duyệt.',
     filter: { courseId, chapterId, level, limit }
   }), {
     headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' }

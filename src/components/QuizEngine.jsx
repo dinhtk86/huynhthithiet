@@ -1,44 +1,211 @@
-import React, { useState, useEffect } from 'react';
-import { Clock, AlertCircle, Bookmark, CheckCircle, ChevronLeft, ChevronRight, Send, AlertTriangle } from 'lucide-react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
+import {
+  Clock,
+  AlertCircle,
+  Bookmark,
+  Send,
+  AlertTriangle,
+  ListChecks,
+  X,
+  CheckCircle2,
+  Circle
+} from 'lucide-react';
 
-export default function QuizEngine({ quizSession, onSubmitQuiz, onCancelQuiz }) {
-  const { questions, config, courseTitle } = quizSession;
+export default function QuizEngine({
+  quizSession,
+  onAnswersChange,
+  onSyncServerSession,
+  onSubmitQuiz
+}) {
+  const {
+    sessionId,
+    questions,
+    config,
+    courseTitle,
+    chapterTitle,
+    expiresAt,
+    serverOffsetMs = 0,
+    initialAnswers = {}
+  } = quizSession;
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [userAnswers, setUserAnswers] = useState({}); // { [questionId]: selectedOptionIndex }
-  const [flaggedQuestions, setFlaggedQuestions] = useState({}); // { [questionId]: boolean }
-  const [timeLeft, setTimeLeft] = useState(config.durationMinutes * 60);
+  const [userAnswers, setUserAnswers] = useState(initialAnswers);
+  const [flaggedQuestions, setFlaggedQuestions] = useState({});
   const [isSubmitConfirmOpen, setIsSubmitConfirmOpen] = useState(false);
+  const [isMobileMapOpen, setIsMobileMapOpen] = useState(false);
+  const [serverSyncWarning, setServerSyncWarning] = useState('');
 
-  // Timer countdown
+  const hasSubmittedRef = useRef(false);
+  const answersRef = useRef(userAnswers);
+  const offsetRef = useRef(serverOffsetMs);
+  const expiresAtRef = useRef(expiresAt);
+
   useEffect(() => {
-    if (config.durationMinutes <= 0) return; // Unlimited time
+    answersRef.current = userAnswers;
+  }, [userAnswers]);
 
-    const timer = setInterval(() => {
-      setTimeLeft((prev) => {
-        if (prev <= 1) {
-          clearInterval(timer);
-          handleAutoSubmit();
-          return 0;
-        }
-        return prev - 1;
+  useEffect(() => {
+    offsetRef.current = serverOffsetMs;
+  }, [serverOffsetMs]);
+
+  useEffect(() => {
+    expiresAtRef.current = expiresAt;
+  }, [expiresAt]);
+
+  const computeRemainingSeconds = useCallback(() => {
+    const authoritativeNow = Date.now() + offsetRef.current;
+    return Math.max(0, Math.ceil((expiresAtRef.current - authoritativeNow) / 1000));
+  }, []);
+
+  const [timeLeft, setTimeLeft] = useState(() => computeRemainingSeconds());
+
+  const triggerSubmit = useCallback(
+    (autoSubmitted = false) => {
+      if (hasSubmittedRef.current) return;
+      hasSubmittedRef.current = true;
+      setIsSubmitConfirmOpen(false);
+      setIsMobileMapOpen(false);
+
+      const totalDurationSec = config.durationMinutes * 60;
+      const remaining = computeRemainingSeconds();
+      const timeSpentSeconds = Math.min(totalDurationSec, Math.max(0, totalDurationSec - remaining));
+
+      onSubmitQuiz({
+        sessionId,
+        sessionConfig: config,
+        courseTitle,
+        chapterTitle,
+        questions,
+        userAnswers: { ...answersRef.current },
+        timeSpentSeconds,
+        autoSubmitted,
+        submittedAt: new Date().toISOString()
       });
-    }, 1000);
+    },
+    [sessionId, config, courseTitle, chapterTitle, questions, computeRemainingSeconds, onSubmitQuiz]
+  );
 
+  // Đồng bộ đồng hồ thực tế từ máy chủ khi tải lại trang, quay lại tab hoặc định kỳ
+  const syncWithServer = useCallback(async () => {
+    if (!sessionId || hasSubmittedRef.current) return;
+    try {
+      const resp = await fetch(`/api/quiz/session?id=${encodeURIComponent(sessionId)}`);
+      if (!resp.ok) return;
+      const data = await resp.json();
+      if (!data.success || !data.serverManaged) return;
+
+      const newOffset = data.serverNow - Date.now();
+      offsetRef.current = newOffset;
+      if (data.expiresAt) {
+        expiresAtRef.current = data.expiresAt;
+      }
+
+      if (onSyncServerSession) {
+        onSyncServerSession({
+          serverOffsetMs: newOffset,
+          expiresAt: data.expiresAt || expiresAtRef.current
+        });
+      }
+
+      const freshRemaining = Math.max(0, Number(data.remainingSeconds ?? computeRemainingSeconds()));
+      setTimeLeft(freshRemaining);
+      setServerSyncWarning('');
+
+      if (data.expired || data.status === 'expired' || data.status === 'submitted' || freshRemaining <= 0) {
+        triggerSubmit(true);
+      }
+    } catch {
+      setServerSyncWarning('Mất kết nối tạm thời, đồng hồ vẫn tiếp tục tính theo mốc hết hạn đã cấp từ máy chủ.');
+    }
+  }, [sessionId, computeRemainingSeconds, onSyncServerSession, triggerSubmit]);
+
+  // Bộ đếm dựa trên mốc expiresAt của máy chủ (không bị đặt lại khi tải lại trang hay chuyển tab)
+  useEffect(() => {
+    const tick = () => {
+      const rem = computeRemainingSeconds();
+      setTimeLeft(rem);
+      if (rem <= 0 && !hasSubmittedRef.current) {
+        triggerSubmit(true);
+      }
+    };
+
+    tick();
+    const timer = setInterval(tick, 1000);
     return () => clearInterval(timer);
-  }, [config.durationMinutes]);
+  }, [computeRemainingSeconds, triggerSubmit]);
 
-  const handleAutoSubmit = () => {
-    alert('Đã hết thời gian làm bài! Hệ thống đang tự động nộp bài và chấm điểm.');
-    doSubmit();
-  };
+  // Đồng bộ lại ngay với máy chủ khi mở trang, chuyển tab quay lại hoặc focus cửa sổ
+  useEffect(() => {
+    syncWithServer();
 
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible') {
+        const rem = computeRemainingSeconds();
+        setTimeLeft(rem);
+        if (rem <= 0) {
+          triggerSubmit(true);
+        } else {
+          syncWithServer();
+        }
+      }
+    };
+
+    const handleFocus = () => {
+      syncWithServer();
+    };
+
+    document.addEventListener('visibilitychange', handleVisibility);
+    window.addEventListener('focus', handleFocus);
+    const periodicSync = setInterval(syncWithServer, 30000);
+
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibility);
+      window.removeEventListener('focus', handleFocus);
+      clearInterval(periodicSync);
+    };
+  }, [syncWithServer, computeRemainingSeconds, triggerSubmit]);
+
+  // Lưu đáp án ngay vào localStorage và đồng bộ lên máy chủ (debounce)
+  const saveTimerRef = useRef(null);
   const handleSelectOption = (qId, optionIdx) => {
-    setUserAnswers((prev) => ({
-      ...prev,
+    if (hasSubmittedRef.current) return;
+    const updated = {
+      ...answersRef.current,
       [qId]: optionIdx
-    }));
+    };
+    setUserAnswers(updated);
+    answersRef.current = updated;
+
+    if (onAnswersChange) {
+      onAnswersChange(updated);
+    }
+
+    if (sessionId) {
+      if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
+      saveTimerRef.current = setTimeout(async () => {
+        try {
+          const resp = await fetch('/api/quiz/session', {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ sessionId, answers: updated })
+          });
+          if (resp.status === 409) {
+            const data = await resp.json().catch(() => ({}));
+            if (data.expired) {
+              triggerSubmit(true);
+            }
+          }
+        } catch {
+          // Đã lưu an toàn trên thiết bị, sẽ đồng bộ lại khi có mạng
+        }
+      }, 450);
+    }
   };
+
+  useEffect(() => {
+    return () => {
+      if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
+    };
+  }, []);
 
   const toggleFlag = (qId) => {
     setFlaggedQuestions((prev) => ({
@@ -47,233 +214,274 @@ export default function QuizEngine({ quizSession, onSubmitQuiz, onCancelQuiz }) 
     }));
   };
 
-  const doSubmit = () => {
-    // Calculate spent time
-    const timeSpentSeconds =
-      config.durationMinutes > 0 ? config.durationMinutes * 60 - timeLeft : 0;
-
-    onSubmitQuiz({
-      sessionConfig: config,
-      questions,
-      userAnswers,
-      timeSpentSeconds,
-      submittedAt: new Date().toISOString()
-    });
+  const scrollToQuestion = (index) => {
+    const el = document.getElementById(`exam-question-${index + 1}`);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    setIsMobileMapOpen(false);
   };
 
   const formatTime = (seconds) => {
-    if (config.durationMinutes <= 0) return 'Tự do';
     const m = Math.floor(seconds / 60);
     const s = seconds % 60;
     return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   };
 
-  const currentQ = questions[currentIndex];
   const answeredCount = Object.keys(userAnswers).length;
-  const progressPercent = Math.round((answeredCount / questions.length) * 100);
+  const unansweredCount = questions.length - answeredCount;
+  const isChapterMode = config.mode === 'chapter';
+  const isTimeLow = timeLeft <= 300;
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-8">
-      {/* Top Bar: Course Title, Progress, Timer */}
-      <div className="glass-purple p-5 rounded-3xl shadow-3d-md border border-purple-200/80 mb-6 flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-purple-100 text-purple-800 uppercase tracking-wider">
-            Đề Luyện Thi
-          </span>
-          <h2 className="text-xl font-heading font-black text-purple-950 mt-1">
-            {courseTitle}
-          </h2>
-          <div className="text-xs text-slate-500 mt-0.5">
-            Phạm vi: {config.chapterId === 'all' ? 'Toàn bộ chương trình môn học' : `Chương ${config.chapterId}`}
-          </div>
-        </div>
-
-        {/* Timer & Stats */}
-        <div className="flex items-center space-x-6">
-          {/* Progress */}
-          <div className="hidden sm:block text-right">
-            <div className="text-xs font-bold text-slate-600">
-              Tiến độ: <span className="text-purple-primary font-black">{answeredCount}/{questions.length}</span>
+    <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-8">
+      {/* Thanh trạng thái cố định khi cuộn */}
+      <div className="sticky top-20 z-30 glass-purple rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 shadow-3d-md border border-purple-200 mb-6">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-purple-primary text-white">
+                {isChapterMode ? 'Ôn tập theo chương · 20 câu' : 'Thi thử môn học · 40 câu'}
+              </span>
+              <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-purple-100 text-purple-900">
+                {isChapterMode ? '5 điểm/câu · Thang 100' : '2,5 điểm/câu · Thang 100'}
+              </span>
             </div>
-            <div className="w-32 h-2.5 bg-purple-100 rounded-full mt-1 overflow-hidden">
-              <div
-                className="h-full bg-gradient-to-r from-purple-primary to-purple-bright rounded-full transition-all duration-300"
-                style={{ width: `${progressPercent}%` }}
-              ></div>
-            </div>
+            <h1 className="text-lg sm:text-xl font-heading font-black text-purple-950 mt-1.5 truncate">
+              {courseTitle}
+            </h1>
+            <p className="text-xs sm:text-sm text-slate-600 truncate">
+              {isChapterMode ? chapterTitle || `Chương ${config.chapterId}` : 'Toàn bộ các chương trong đề cương môn học'}
+            </p>
           </div>
 
-          {/* Countdown Clock */}
-          <div
-            className={`flex items-center space-x-2 px-4 py-2.5 rounded-2xl border font-mono font-bold text-lg shadow-sm ${
-              timeLeft < 120 && config.durationMinutes > 0
-                ? 'bg-rose-50 border-rose-300 text-rose-600 animate-pulse'
-                : 'bg-purple-50 border-purple-200 text-purple-900'
-            }`}
-          >
-            <Clock className="w-5 h-5 text-purple-primary" />
-            <span>{formatTime(timeLeft)}</span>
-          </div>
-
-          {/* Submit Button */}
-          <button
-            onClick={() => setIsSubmitConfirmOpen(true)}
-            className="px-5 py-2.5 rounded-xl text-sm font-bold bg-purple-primary text-white btn-3d shadow-3d-sm flex items-center space-x-1.5"
-          >
-            <Send className="w-4 h-4" />
-            <span>Nộp bài</span>
-          </button>
-        </div>
-      </div>
-
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-        {/* Main Question Arena (Left 3 cols) */}
-        <div className="lg:col-span-3 space-y-6">
-          <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-3d-md border border-purple-100/90 relative">
-            {/* Question Header */}
-            <div className="flex items-center justify-between pb-4 border-b border-purple-100">
-              <div className="flex items-center space-x-2 flex-wrap gap-y-1">
-                <span className="text-sm font-black text-white bg-purple-primary px-3 py-1 rounded-xl">
-                  Câu {currentIndex + 1} / {questions.length}
-                </span>
-                <span className="text-xs font-bold text-purple-800 bg-purple-100 px-2.5 py-1 rounded-lg">
-                  {currentQ.level}
-                </span>
-                <span className="text-xs text-slate-500 font-medium">
-                  {currentQ.chapterTitle}
+          <div className="flex items-center justify-between md:justify-end gap-2.5 sm:gap-4 shrink-0">
+            {/* Trạng thái số câu đã chọn */}
+            <div className="text-left sm:text-right">
+              <div className="text-xs sm:text-sm font-bold text-slate-700">
+                Đã chọn:{' '}
+                <span className="text-purple-primary font-black">
+                  {answeredCount}/{questions.length}
                 </span>
               </div>
-
-              {/* Bookmark / Flag */}
-              <button
-                onClick={() => toggleFlag(currentQ.id)}
-                className={`p-2 rounded-xl text-xs font-bold flex items-center space-x-1 transition-all ${
-                  flaggedQuestions[currentQ.id]
-                    ? 'bg-amber-100 text-amber-800 ring-1 ring-amber-400'
-                    : 'text-slate-400 hover:text-amber-600 hover:bg-slate-100'
-                }`}
-                title="Đánh dấu câu hỏi cần xem lại"
-              >
-                <Bookmark className={`w-4 h-4 ${flaggedQuestions[currentQ.id] ? 'fill-amber-500 text-amber-500' : ''}`} />
-                <span className="hidden sm:inline">
-                  {flaggedQuestions[currentQ.id] ? 'Đã đánh dấu' : 'Xem lại sau'}
-                </span>
-              </button>
+              <div className="text-xs text-slate-500">Chưa chọn: {unansweredCount}</div>
             </div>
 
-            {/* Question Content */}
-            <div className="py-6">
-              <p className="text-lg sm:text-xl font-heading font-bold text-slate-800 leading-relaxed">
-                {currentQ.question}
-              </p>
+            {/* Đồng hồ đếm ngược máy chủ */}
+            <div
+              className={`flex items-center space-x-2 px-3.5 py-2.5 rounded-xl border font-mono font-bold text-base sm:text-lg min-h-[44px] ${
+                isTimeLow
+                  ? 'bg-rose-50 border-rose-300 text-rose-700'
+                  : 'bg-purple-50 border-purple-200 text-purple-950'
+              }`}
+              aria-live="polite"
+              aria-label="Thời gian làm bài còn lại"
+            >
+              <Clock className={`w-5 h-5 ${isTimeLow ? 'text-rose-600' : 'text-purple-primary'}`} />
+              <span data-testid="exam-timer">{formatTime(timeLeft)}</span>
             </div>
 
-            {/* 4 Choices */}
-            <div className="space-y-3.5">
-              {currentQ.options.map((opt, optIdx) => {
-                const isSelected = userAnswers[currentQ.id] === optIdx;
-                const optLetter = String.fromCharCode(65 + optIdx); // A, B, C, D
+            {/* Nút xem danh sách câu trên mobile */}
+            <button
+              type="button"
+              onClick={() => setIsMobileMapOpen(true)}
+              className="lg:hidden min-w-[44px] min-h-[44px] px-3 rounded-xl bg-purple-100 text-purple-900 font-bold text-xs flex items-center space-x-1 border border-purple-200"
+              aria-label="Mở bảng theo dõi câu hỏi"
+            >
+              <ListChecks className="w-4 h-4" />
+              <span className="hidden sm:inline">Bảng câu</span>
+            </button>
 
-                return (
-                  <button
-                    key={optIdx}
-                    type="button"
-                    onClick={() => handleSelectOption(currentQ.id, optIdx)}
-                    className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all flex items-start space-x-3.5 group min-h-[52px] ${
-                      isSelected
-                        ? 'bg-purple-100/90 border-purple-primary ring-2 ring-purple-300 shadow-3d-sm'
-                        : 'border-slate-200 hover:border-purple-300 hover:bg-purple-50/50 bg-white'
-                    }`}
-                  >
-                    <span
-                      className={`w-8 h-8 rounded-xl font-heading font-black text-sm flex items-center justify-center flex-shrink-0 transition-all ${
-                        isSelected
-                          ? 'bg-purple-primary text-white shadow-sm'
-                          : 'bg-purple-100 text-purple-800 group-hover:bg-purple-200'
-                      }`}
-                    >
-                      {optLetter}
-                    </span>
-                    <span className="text-base text-slate-800 leading-relaxed pt-0.5 font-medium">
-                      {opt}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Navigation buttons */}
-            <div className="flex items-center justify-between pt-8 mt-6 border-t border-purple-100">
-              <button
-                disabled={currentIndex === 0}
-                onClick={() => setCurrentIndex((prev) => Math.max(0, prev - 1))}
-                className="px-4 py-2.5 rounded-xl text-sm font-bold border border-purple-200 text-purple-900 hover:bg-purple-50 disabled:opacity-40 disabled:pointer-events-none flex items-center space-x-1"
-              >
-                <ChevronLeft className="w-4 h-4" />
-                <span>Câu trước</span>
-              </button>
-
-              <button
-                disabled={currentIndex === questions.length - 1}
-                onClick={() => setCurrentIndex((prev) => Math.min(questions.length - 1, prev + 1))}
-                className="px-5 py-2.5 rounded-xl text-sm font-bold bg-purple-primary text-white btn-3d shadow-3d-sm disabled:opacity-40 disabled:pointer-events-none flex items-center space-x-1"
-              >
-                <span>Câu tiếp theo</span>
-                <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
+            {/* Nút Nộp bài */}
+            <button
+              type="button"
+              onClick={() => setIsSubmitConfirmOpen(true)}
+              className="px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold bg-purple-primary text-white btn-3d shadow-3d-sm flex items-center space-x-1.5 min-h-[44px]"
+            >
+              <Send className="w-4 h-4" />
+              <span>Nộp bài</span>
+            </button>
           </div>
         </div>
 
-        {/* Matrix Navigator & Summary (Right 1 col) */}
-        <div className="lg:col-span-1 space-y-4">
-          <div className="bg-white rounded-3xl p-5 shadow-3d-md border border-purple-100 sticky top-28">
-            <h4 className="text-sm font-heading font-black text-purple-950 pb-3 border-b border-purple-100 flex items-center justify-between">
-              <span>Bảng Câu Hỏi</span>
+        {serverSyncWarning && (
+          <div className="mt-2.5 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
+            {serverSyncWarning}
+          </div>
+        )}
+      </div>
+
+      {/* Bố cục chính: Danh sách toàn bộ 20 hoặc 40 câu trên CÙNG MỘT TRANG + Bảng câu hỏi bên phải */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        {/* Cột câu hỏi: 1 cột dọc trên mobile, giữ nguyên cỡ chữ 16-18px */}
+        <div className="lg:col-span-9 space-y-5" data-testid="all-questions-list">
+          {questions.map((q, idx) => {
+            const selectedOption = userAnswers[q.id];
+            const isAnswered = selectedOption !== undefined;
+            const isFlagged = Boolean(flaggedQuestions[q.id]);
+
+            return (
+              <section
+                key={q.id}
+                id={`exam-question-${idx + 1}`}
+                data-testid={`exam-question-card-${idx + 1}`}
+                className={`bg-white rounded-3xl p-5 sm:p-7 shadow-3d-sm border-2 transition-colors scroll-mt-44 ${
+                  isAnswered ? 'border-purple-200' : 'border-slate-200/80'
+                }`}
+              >
+                {/* Tiêu đề câu hỏi */}
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-purple-100">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-sm font-black text-white bg-purple-primary px-3 py-1 rounded-xl">
+                      Câu {idx + 1} / {questions.length}
+                    </span>
+                    <span className="text-xs font-bold text-purple-900 bg-purple-100 px-2.5 py-1 rounded-lg">
+                      {q.level}
+                    </span>
+                    <span className="text-xs font-medium text-slate-600">
+                      {q.chapterTitle}
+                    </span>
+                  </div>
+
+                  <div className="flex items-center space-x-2">
+                    {isAnswered ? (
+                      <span className="inline-flex items-center space-x-1 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-lg">
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        <span>Đã chọn</span>
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center space-x-1 text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
+                        <Circle className="w-3.5 h-3.5" />
+                        <span>Chưa chọn</span>
+                      </span>
+                    )}
+
+                    <button
+                      type="button"
+                      onClick={() => toggleFlag(q.id)}
+                      className={`min-h-[36px] px-2.5 py-1 rounded-lg text-xs font-bold flex items-center space-x-1 transition-colors ${
+                        isFlagged
+                          ? 'bg-amber-100 text-amber-900 border border-amber-300'
+                          : 'text-slate-500 hover:bg-slate-100 border border-transparent'
+                      }`}
+                      title="Đánh dấu xem lại"
+                    >
+                      <Bookmark className={`w-3.5 h-3.5 ${isFlagged ? 'fill-amber-500 text-amber-600' : ''}`} />
+                      <span className="hidden sm:inline">{isFlagged ? 'Đã đánh dấu' : 'Đánh dấu'}</span>
+                    </button>
+                  </div>
+                </div>
+
+                {/* Nội dung câu hỏi: 16-18px, không thu nhỏ chữ trên mobile */}
+                <p className="text-base sm:text-[18px] font-heading font-bold text-slate-900 leading-[1.6] my-4">
+                  {q.question}
+                </p>
+
+                {/* 4 phương án A, B, C, D - 1 cột dọc rõ ràng */}
+                <div className="space-y-3" role="radiogroup" aria-label={`Phương án cho câu ${idx + 1}`}>
+                  {q.options.map((opt, optIdx) => {
+                    const isSelected = selectedOption === optIdx;
+                    const optLetter = String.fromCharCode(65 + optIdx);
+
+                    return (
+                      <button
+                        key={optIdx}
+                        type="button"
+                        role="radio"
+                        aria-checked={isSelected}
+                        onClick={() => handleSelectOption(q.id, optIdx)}
+                        className={`w-full text-left p-4 rounded-2xl border-2 transition-all flex items-start space-x-3.5 min-h-[52px] ${
+                          isSelected
+                            ? 'bg-purple-50 border-purple-primary ring-2 ring-purple-200 shadow-xs'
+                            : 'bg-white border-slate-200 hover:border-purple-300 hover:bg-purple-50/40'
+                        }`}
+                      >
+                        <span
+                          className={`w-8 h-8 rounded-xl font-heading font-black text-sm flex items-center justify-center shrink-0 mt-0.5 ${
+                            isSelected
+                              ? 'bg-purple-primary text-white'
+                              : 'bg-purple-100 text-purple-900'
+                          }`}
+                        >
+                          {optLetter}
+                        </span>
+                        <span className="text-base text-slate-900 leading-[1.6] font-medium">
+                          {opt}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </section>
+            );
+          })}
+
+          {/* Nút nộp bài cuối trang */}
+          <div className="bg-white rounded-3xl p-6 border border-purple-200 shadow-3d-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="text-sm text-slate-700">
+              Bạn đã chọn <strong className="text-purple-primary">{answeredCount}/{questions.length}</strong> câu hỏi.
+              {unansweredCount > 0 && (
+                <span className="text-amber-700 font-semibold"> Còn {unansweredCount} câu chưa chọn.</span>
+              )}
+            </div>
+            <button
+              type="button"
+              onClick={() => setIsSubmitConfirmOpen(true)}
+              className="w-full sm:w-auto px-8 py-3.5 rounded-2xl text-base font-bold bg-gradient-to-r from-purple-primary to-purple-royal text-white btn-3d shadow-3d-md flex items-center justify-center space-x-2 min-h-[48px]"
+            >
+              <Send className="w-5 h-5" />
+              <span>Nộp Bài và Chấm Điểm</span>
+            </button>
+          </div>
+        </div>
+
+        {/* Cột phải Desktop: Bảng trạng thái câu hỏi cố định */}
+        <aside className="hidden lg:block lg:col-span-3">
+          <div className="bg-white rounded-3xl p-5 shadow-3d-md border border-purple-100 sticky top-48 space-y-4">
+            <div className="flex items-center justify-between pb-3 border-b border-purple-100">
+              <h2 className="text-sm font-heading font-black text-purple-950">
+                Bảng Theo Dõi Câu Hỏi
+              </h2>
               <span className="text-xs font-bold text-purple-primary">
                 {answeredCount}/{questions.length}
               </span>
-            </h4>
+            </div>
 
-            {/* Legends */}
-            <div className="flex items-center justify-between text-[11px] py-2.5 text-slate-500 border-b border-purple-50">
+            <div className="flex items-center justify-between text-xs text-slate-600 pb-2 border-b border-purple-50">
               <span className="flex items-center space-x-1">
-                <span className="w-3 h-3 rounded-md bg-purple-primary inline-block"></span>
-                <span>Đã làm</span>
+                <span className="w-3 h-3 rounded bg-purple-primary inline-block"></span>
+                <span>Đã chọn</span>
               </span>
               <span className="flex items-center space-x-1">
-                <span className="w-3 h-3 rounded-md bg-amber-400 inline-block"></span>
-                <span>Xem lại</span>
+                <span className="w-3 h-3 rounded bg-amber-400 inline-block"></span>
+                <span>Đánh dấu</span>
               </span>
               <span className="flex items-center space-x-1">
-                <span className="w-3 h-3 rounded-md bg-slate-100 border border-slate-300 inline-block"></span>
-                <span>Chưa làm</span>
+                <span className="w-3 h-3 rounded bg-slate-100 border border-slate-300 inline-block"></span>
+                <span>Chưa chọn</span>
               </span>
             </div>
 
-            {/* Questions Grid */}
-            <div className="grid grid-cols-5 gap-2 max-h-[380px] overflow-y-auto py-3 pr-1">
+            <div className="grid grid-cols-5 gap-2 max-h-[420px] overflow-y-auto pr-1">
               {questions.map((q, idx) => {
                 const isAnswered = userAnswers[q.id] !== undefined;
                 const isFlagged = flaggedQuestions[q.id];
-                const isCurrent = idx === currentIndex;
 
-                let btnStyle = 'bg-slate-50 text-slate-700 border border-slate-200 hover:bg-purple-50';
+                let style = 'bg-slate-50 text-slate-700 border border-slate-200 hover:bg-purple-50';
                 if (isAnswered) {
-                  btnStyle = 'bg-purple-primary text-white border-purple-primary font-bold shadow-xs';
+                  style = 'bg-purple-primary text-white border-purple-primary font-bold';
                 }
                 if (isFlagged) {
-                  btnStyle = 'bg-amber-400 text-purple-950 font-bold border-amber-500';
-                }
-                if (isCurrent) {
-                  btnStyle += ' ring-2 ring-purple-bright ring-offset-2 scale-105';
+                  style = 'bg-amber-400 text-purple-950 border-amber-500 font-bold';
                 }
 
                 return (
                   <button
                     key={q.id}
-                    onClick={() => setCurrentIndex(idx)}
-                    className={`h-9 rounded-xl text-xs font-bold transition-all flex items-center justify-center ${btnStyle}`}
+                    type="button"
+                    onClick={() => scrollToQuestion(idx)}
+                    className={`h-10 rounded-xl text-xs font-bold transition-colors flex items-center justify-center ${style}`}
+                    aria-label={`Đi tới câu ${idx + 1}`}
                   >
                     {idx + 1}
                   </button>
@@ -281,55 +489,101 @@ export default function QuizEngine({ quizSession, onSubmitQuiz, onCancelQuiz }) 
               })}
             </div>
 
-            {/* Finish Button */}
-            <div className="pt-3 border-t border-purple-100">
+            <button
+              type="button"
+              onClick={() => setIsSubmitConfirmOpen(true)}
+              className="w-full py-3 rounded-xl text-sm font-bold bg-gradient-to-r from-purple-primary to-purple-royal text-white btn-3d shadow-3d-sm min-h-[44px]"
+            >
+              Nộp Bài Thi
+            </button>
+          </div>
+        </aside>
+      </div>
+
+      {/* Ngăn kéo bảng câu hỏi trên Mobile */}
+      {isMobileMapOpen && (
+        <div className="fixed inset-0 z-50 lg:hidden flex items-end bg-purple-950/50 backdrop-blur-xs">
+          <div className="w-full bg-white rounded-t-3xl p-5 max-h-[80vh] overflow-y-auto space-y-4 shadow-2xl">
+            <div className="flex items-center justify-between pb-3 border-b border-purple-100">
+              <h3 className="text-base font-heading font-black text-purple-950">
+                Danh Sách Câu Hỏi ({answeredCount}/{questions.length})
+              </h3>
               <button
-                onClick={() => setIsSubmitConfirmOpen(true)}
-                className="w-full py-3 rounded-xl text-sm font-bold bg-gradient-to-r from-purple-primary to-purple-royal text-white btn-3d shadow-3d-sm"
+                type="button"
+                onClick={() => setIsMobileMapOpen(false)}
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-slate-100 text-slate-700"
+                aria-label="Đóng danh sách câu hỏi"
               >
-                Nộp Bài Thi
+                <X className="w-5 h-5" />
               </button>
+            </div>
+
+            <div className="grid grid-cols-5 sm:grid-cols-8 gap-2">
+              {questions.map((q, idx) => {
+                const isAnswered = userAnswers[q.id] !== undefined;
+                const isFlagged = flaggedQuestions[q.id];
+                let style = 'bg-slate-50 text-slate-700 border border-slate-200';
+                if (isAnswered) style = 'bg-purple-primary text-white border-purple-primary';
+                if (isFlagged) style = 'bg-amber-400 text-purple-950 border-amber-500';
+
+                return (
+                  <button
+                    key={q.id}
+                    type="button"
+                    onClick={() => scrollToQuestion(idx)}
+                    className={`h-11 rounded-xl text-sm font-bold flex items-center justify-center ${style}`}
+                  >
+                    {idx + 1}
+                  </button>
+                );
+              })}
             </div>
           </div>
         </div>
-      </div>
+      )}
 
-      {/* Confirmation Modal before Submit */}
+      {/* Hộp thoại xác nhận nộp bài */}
       {isSubmitConfirmOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-purple-950/60 backdrop-blur-sm animate-fadeIn">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-purple-950/60 backdrop-blur-sm animate-fadeIn"
+          role="dialog"
+          aria-modal="true"
+        >
           <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-3d-lg border border-purple-200 text-center">
             <div className="w-14 h-14 rounded-2xl bg-purple-100 text-purple-primary mx-auto flex items-center justify-center mb-4">
               <AlertCircle className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-heading font-black text-purple-950">
-              Xác Nhận Nộp Bài?
+              Xác Nhận Nộp Bài
             </h3>
-            <p className="text-sm text-slate-600 mt-2">
-              Bạn đã hoàn thành <span className="font-bold text-purple-primary">{answeredCount}</span> trên tổng số{' '}
-              <span className="font-bold">{questions.length}</span> câu hỏi.
+            <p className="text-sm text-slate-700 mt-2">
+              Bạn đã chọn <strong className="text-purple-primary">{answeredCount}</strong> trên tổng số{' '}
+              <strong>{questions.length}</strong> câu hỏi.
             </p>
 
-            {answeredCount < questions.length && (
-              <div className="mt-3 p-3 bg-amber-50 border border-amber-200 rounded-xl text-xs text-amber-800 text-left flex items-start space-x-2">
-                <AlertTriangle className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
+            {unansweredCount > 0 && (
+              <div className="mt-3 p-3.5 bg-amber-50 border border-amber-200 rounded-xl text-xs sm:text-sm text-amber-900 text-left flex items-start space-x-2">
+                <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
                 <span>
-                  Lưu ý: Còn <span className="font-bold">{questions.length - answeredCount} câu</span> chưa được trả lời. Bạn có muốn nộp ngay không?
+                  Còn <strong>{unansweredCount} câu</strong> chưa trả lời. Bạn có muốn nộp bài ngay bây giờ không?
                 </span>
               </div>
             )}
 
             <div className="mt-6 flex space-x-3">
               <button
+                type="button"
                 onClick={() => setIsSubmitConfirmOpen(false)}
-                className="flex-1 py-2.5 rounded-xl border border-slate-300 font-bold text-slate-700 hover:bg-slate-100 transition-colors"
+                className="flex-1 py-3 rounded-xl border border-slate-300 font-bold text-slate-700 hover:bg-slate-100 transition-colors min-h-[44px]"
               >
-                Làm tiếp
+                Tiếp tục làm
               </button>
               <button
-                onClick={doSubmit}
-                className="flex-1 py-2.5 rounded-xl bg-purple-primary text-white font-bold btn-3d shadow-3d-sm transition-all"
+                type="button"
+                onClick={() => triggerSubmit(false)}
+                className="flex-1 py-3 rounded-xl bg-purple-primary text-white font-bold btn-3d shadow-3d-sm transition-all min-h-[44px]"
               >
-                Nộp ngay
+                Nộp bài ngay
               </button>
             </div>
           </div>

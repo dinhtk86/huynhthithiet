@@ -31,39 +31,39 @@ export const tlhdcTextbook = {
   chapters: [
     {
       id: 1,
-      title: 'Chương 1: NHỮNG VẤN ĐỀ CHUNG VỀ TÂM LÝ HỌC',
+      title: 'Chương 1: NHỮNG VẤN ĐỀ CHUNG VỀ TÂM LÝ HỌC',
       summary: 'Chương 1 trang bị bức tranh tổng quan về lịch sử hình thành tâm lý học, bản chất phản ánh hiện thực khách quan thông qua chủ thể, hệ thống phân loại các hiện tượng tâm lý (quá trình, trạng thái, thuộc tính) và các phương pháp nghiên cứu khoa học cơ bản.',
       keyTerms: [
         { term: 'Tâm lý', definition: 'Sự phản ánh hiện thực khách quan vào não người thông qua lăng kính chủ quan của chủ thể.' },
         { term: 'Tính chủ thể', definition: 'Cùng một tác động khách quan nhưng mỗi cá nhân tạo ra hình ảnh tâm lý mang sắc thái riêng biệt tùy theo vốn sống, nhu cầu và tình cảm.' },
         { term: 'Quá trình tâm lý', definition: 'Hiện tượng tâm lý diễn ra trong thời gian ngắn, có mở đầu, diễn biến và kết thúc xác định.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="ch1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#32105F"/>
-            <stop offset="100%" stopColor="#6633A6"/>
+            <stop offset="0%" stop-color="#32105F"/>
+            <stop offset="100%" stop-color="#6633A6"/>
           </linearGradient>
         </defs>
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
         <rect x="20" y="85" width="200" height="70" rx="12" fill="url(#ch1Grad)"/>
-        <text x="120" y="125" fill="#FFFFFF" fontSize="15" fontWeight="bold" textAnchor="middle">TÂM LÝ HỌC</text>
-        <path d="M220 120 L300 50 M220 120 L300 120 M220 120 L300 190" stroke="#8B5CF6" strokeWidth="2.5" fill="none"/>
-        <rect x="300" y="25" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#C4A7F5" strokeWidth="1.5"/>
-        <text x="410" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">1.1. Bản chất phản ánh</text>
-        <rect x="300" y="95" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#C4A7F5" strokeWidth="1.5"/>
-        <text x="410" y="125" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">1.2. Hiện tượng tâm lý</text>
-        <rect x="300" y="165" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#C4A7F5" strokeWidth="1.5"/>
-        <text x="410" y="195" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">1.3. Phương pháp nghiên cứu</text>
-        <path d="M520 50 L580 50 M520 120 L580 120 M520 190 L580 190" stroke="#8B5CF6" strokeWidth="2" strokeDasharray="4 4"/>
-        <text x="590" y="55" fill="#6633A6" fontSize="12">Tính chủ thể & Xã hội</text>
-        <text x="590" y="125" fill="#6633A6" fontSize="12">Quá trình - Trạng thái - Thuộc tính</text>
-        <text x="590" y="195" fill="#6633A6" fontSize="12">Quan sát, Thực nghiệm, Test</text>
+        <text x="120" y="125" fill="#FFFFFF" font-size="15" font-weight="bold" text-anchor="middle">TÂM LÝ HỌC</text>
+        <path d="M220 120 L300 50 M220 120 L300 120 M220 120 L300 190" stroke="#8B5CF6" stroke-width="2.5" fill="none"/>
+        <rect x="300" y="25" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#C4A7F5" stroke-width="1.5"/>
+        <text x="410" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">1.1. Bản chất phản ánh</text>
+        <rect x="300" y="95" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#C4A7F5" stroke-width="1.5"/>
+        <text x="410" y="125" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">1.2. Hiện tượng tâm lý</text>
+        <rect x="300" y="165" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#C4A7F5" stroke-width="1.5"/>
+        <text x="410" y="195" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">1.3. Phương pháp nghiên cứu</text>
+        <path d="M520 50 L580 50 M520 120 L580 120 M520 190 L580 190" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="4 4"/>
+        <text x="590" y="55" fill="#6633A6" font-size="12">Tính chủ thể và Xã hội</text>
+        <text x="590" y="125" fill="#6633A6" font-size="12">Quá trình - Trạng thái - Thuộc tính</text>
+        <text x="590" y="195" fill="#6633A6" font-size="12">Quan sát, Thực nghiệm, Test</text>
       </svg>`,
       sections: [
         {
           id: '1.1',
-          title: '1.1. Tâm lý học',
+          title: '1.1. Tâm lý học',
           content: `Tâm lý học (Psychology) là ngành khoa học nghiên cứu về các quy luật nảy sinh, hình thành, vận hành và phát triển của các hiện tượng tâm lý trong hoạt động đa dạng của con người. Về mặt lịch sử, thuật ngữ này bắt nguồn từ hai từ tiếng Hy Lạp: "Psyche" (tâm hồn, linh hồn) và "Logos" (học thuyết, khoa học).
 
 Theo chủ nghĩa duy vật biện chứng:
@@ -75,7 +75,7 @@ Theo chủ nghĩa duy vật biện chứng:
         },
         {
           id: '1.2',
-          title: '1.2. Những hiện tượng tâm lý người',
+          title: '1.2. Những hiện tượng tâm lý người',
           content: `Hiện tượng tâm lý con người vô cùng phong phú và đa dạng, được khoa học phân chia thành ba nhóm lớn dựa trên tính ổn định và thời gian tồn tại:
 
 1. Quá trình tâm lý (Psychological Processes):
@@ -94,7 +94,7 @@ Theo chủ nghĩa duy vật biện chứng:
         },
         {
           id: '1.3',
-          title: '1.3. Các phương pháp nghiên cứu tâm lý học',
+          title: '1.3. Các phương pháp nghiên cứu tâm lý học',
           content: `Để thu thập dữ liệu khách quan và chính xác về tâm lý con người, khoa học tâm lý sử dụng hệ thống các phương pháp nghiên cứu chặt chẽ:
 
 1. Phương pháp quan sát (Observation):
@@ -133,21 +133,21 @@ Theo chủ nghĩa duy vật biện chứng:
         { term: 'Hoạt động', definition: 'Mối quan hệ tác động qua lại giữa con người và thế giới xung quanh nhằm cải tạo thế giới và hoàn thiện chính bản thân con người.' },
         { term: 'Giao tiếp', definition: 'Sự tiếp xúc tâm lý giữa người với người nhằm trao đổi thông tin, cảm xúc và thiết lập quan hệ phối hợp hành động.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
         <rect x="280" y="20" width="240" height="50" rx="12" fill="#32105F"/>
-        <text x="400" y="52" fill="#FFFFFF" fontSize="15" fontWeight="bold" textAnchor="middle">CƠ SỞ CỦA TÂM LÝ</text>
-        <path d="M400 70 L250 110 M400 70 L550 110" stroke="#8B5CF6" strokeWidth="2.5"/>
-        <rect x="130" y="110" width="240" height="100" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="250" y="135" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">2.1. CƠ SỞ TỰ NHIÊN</text>
-        <text x="250" y="160" fill="#6633A6" fontSize="12" textAnchor="middle">• Não bộ & Hệ thần kinh</text>
-        <text x="250" y="180" fill="#6633A6" fontSize="12" textAnchor="middle">• Phản xạ có điều kiện (Pavlov)</text>
-        <text x="250" y="200" fill="#6633A6" fontSize="12" textAnchor="middle">• Định hình động lực</text>
-        <rect x="430" y="110" width="240" height="100" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="550" y="135" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">2.2. CƠ SỞ XÃ HỘI</text>
-        <text x="550" y="160" fill="#6633A6" fontSize="12" textAnchor="middle">• Hoạt động lao động</text>
-        <text x="550" y="180" fill="#6633A6" fontSize="12" textAnchor="middle">• Giao tiếp xã hội</text>
-        <text x="550" y="200" fill="#6633A6" fontSize="12" textAnchor="middle">• Nền văn hóa lịch sử</text>
+        <text x="400" y="52" fill="#FFFFFF" font-size="15" font-weight="bold" text-anchor="middle">CƠ SỞ CỦA TÂM LÝ</text>
+        <path d="M400 70 L250 110 M400 70 L550 110" stroke="#8B5CF6" stroke-width="2.5"/>
+        <rect x="130" y="110" width="240" height="100" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="250" y="135" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">2.1. CƠ SỞ TỰ NHIÊN</text>
+        <text x="250" y="160" fill="#6633A6" font-size="12" text-anchor="middle">• Não bộ và Hệ thần kinh</text>
+        <text x="250" y="180" fill="#6633A6" font-size="12" text-anchor="middle">• Phản xạ có điều kiện (Pavlov)</text>
+        <text x="250" y="200" fill="#6633A6" font-size="12" text-anchor="middle">• Định hình động lực</text>
+        <rect x="430" y="110" width="240" height="100" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="550" y="135" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">2.2. CƠ SỞ XÃ HỘI</text>
+        <text x="550" y="160" fill="#6633A6" font-size="12" text-anchor="middle">• Hoạt động lao động</text>
+        <text x="550" y="180" fill="#6633A6" font-size="12" text-anchor="middle">• Giao tiếp xã hội</text>
+        <text x="550" y="200" fill="#6633A6" font-size="12" text-anchor="middle">• Nền văn hóa lịch sử</text>
       </svg>`,
       sections: [
         {
@@ -200,28 +200,28 @@ Theo chủ nghĩa duy vật biện chứng:
         { term: 'Tự ý thức', definition: 'Mức độ phát triển của ý thức khi con người biến chính bản thân mình thành đối tượng nhận thức, tự đánh giá và tự điều chỉnh.' },
         { term: 'Vô thức', definition: 'Hiện tượng tâm lý diễn ra ngoài tầm kiểm soát của ý thức, bao gồm bản năng, trực giác, thói quen và các ức chế bị dồn nén.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="30" width="220" height="180" rx="12" fill="#FFFFFF" stroke="#C4A7F5" strokeWidth="2"/>
-        <text x="140" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">CÁC GIAI ĐOẠN TIẾN HÓA</text>
-        <text x="140" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">1. Thời kỳ cảm ứng</text>
-        <text x="140" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">2. Thời kỳ tri giác</text>
-        <text x="140" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">3. Thời kỳ tư duy bằng tay</text>
-        <text x="140" y="185" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">4. Ý thức con người</text>
-        <path d="M250 120 L300 120" stroke="#8B5CF6" strokeWidth="3" markerEnd="url(#arrow)"/>
-        <rect x="300" y="30" width="220" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="410" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">CẤU TRÚC Ý THỨC</text>
-        <text x="410" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• Mặt nhận thức (Tri thức)</text>
-        <text x="410" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• Mặt thái độ (Rung cảm)</text>
-        <text x="410" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• Mặt năng động (Ý chí)</text>
-        <text x="410" y="185" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">• Năng lực Tự ý thức</text>
-        <path d="M520 120 L570 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="570" y="30" width="200" height="180" rx="12" fill="#FFFFFF" stroke="#C4A7F5" strokeWidth="2"/>
-        <text x="670" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">HIỆN TƯỢNG VÔ THỨC</text>
-        <text x="670" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• Bản năng sinh vật</text>
-        <text x="670" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• Giấc mơ & Mộng du</text>
-        <text x="670" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• Thói quen tự động</text>
-        <text x="670" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• Lỡ lời (Freudian slip)</text>
+        <rect x="30" y="30" width="220" height="180" rx="12" fill="#FFFFFF" stroke="#C4A7F5" stroke-width="2"/>
+        <text x="140" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">CÁC GIAI ĐOẠN TIẾN HÓA</text>
+        <text x="140" y="95" fill="#6633A6" font-size="12" text-anchor="middle">1. Thời kỳ cảm ứng</text>
+        <text x="140" y="125" fill="#6633A6" font-size="12" text-anchor="middle">2. Thời kỳ tri giác</text>
+        <text x="140" y="155" fill="#6633A6" font-size="12" text-anchor="middle">3. Thời kỳ tư duy bằng tay</text>
+        <text x="140" y="185" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">4. Ý thức con người</text>
+        <path d="M250 120 L300 120" stroke="#8B5CF6" stroke-width="3" markerEnd="url(#arrow)"/>
+        <rect x="300" y="30" width="220" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="410" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">CẤU TRÚC Ý THỨC</text>
+        <text x="410" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• Mặt nhận thức (Tri thức)</text>
+        <text x="410" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• Mặt thái độ (Rung cảm)</text>
+        <text x="410" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• Mặt năng động (Ý chí)</text>
+        <text x="410" y="185" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">• Năng lực Tự ý thức</text>
+        <path d="M520 120 L570 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="570" y="30" width="200" height="180" rx="12" fill="#FFFFFF" stroke="#C4A7F5" stroke-width="2"/>
+        <text x="670" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">HIỆN TƯỢNG VÔ THỨC</text>
+        <text x="670" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• Bản năng sinh vật</text>
+        <text x="670" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• Giấc mơ và Mộng du</text>
+        <text x="670" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• Thói quen tự động</text>
+        <text x="670" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• Lỡ lời (Freudian slip)</text>
       </svg>`,
       sections: [
         {
@@ -266,43 +266,43 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
     },
     {
       id: 4,
-      title: 'Chương 4: HOẠT ĐỘNG NHẬN THỨC',
+      title: 'Chương 4: HOẠT ĐỘNG NHẬN THỨC',
       summary: 'Chương 4 là chương trọng tâm nghiên cứu hoạt động nhận thức của con người từ nhận thức cảm tính (cảm giác, tri giác) đến trí nhớ, nhận thức lý tính (tư duy, tưởng tượng) và vai trò của ngôn ngữ trong nhận thức.',
       keyTerms: [
         { term: 'Cảm giác', definition: 'Quá trình nhận thức phản ánh từng thuộc tính riêng lẻ bề ngoài của sự vật hiện tượng khi tác động trực tiếp vào giác quan.' },
         { term: 'Tri giác', definition: 'Quá trình nhận thức phản ánh sự vật hiện tượng một cách trọn vẹn theo một cấu trúc hoàn chỉnh.' },
         { term: 'Tư duy', definition: 'Quá trình nhận thức lý tính gián tiếp, trừu tượng và khái quát, phản ánh bản chất và những mối liên hệ có tính quy luật của hiện thực.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="20" y="20" width="160" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="100" y="50" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.1. CẢM TÍNH</text>
-        <text x="100" y="85" fill="#6633A6" fontSize="11" textAnchor="middle">• Cảm giác (Ngưỡng, thích ứng)</text>
-        <text x="100" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Tri giác (Trọn vẹn, lựa chọn)</text>
-        <text x="100" y="165" fill="#6633A6" fontSize="11" textAnchor="middle">• Ảo ảnh thị giác</text>
-        <path d="M180 120 L210 120" stroke="#8B5CF6" strokeWidth="2"/>
-        <rect x="210" y="20" width="160" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="290" y="50" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.2. TRÍ NHỚ</text>
-        <text x="290" y="85" fill="#6633A6" fontSize="11" textAnchor="middle">• Ghi nhớ (Có/Không chủ định)</text>
-        <text x="290" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Gìn giữ & Tái hiện</text>
-        <text x="290" y="165" fill="#6633A6" fontSize="11" textAnchor="middle">• Quy luật quên (Ebbinghaus)</text>
-        <path d="M370 120 L400 120" stroke="#8B5CF6" strokeWidth="2"/>
-        <rect x="400" y="20" width="180" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="490" y="50" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.3. LÝ TÍNH</text>
-        <text x="490" y="85" fill="#6633A6" fontSize="11" textAnchor="middle">• Tư duy (Trừu tượng, khái quát)</text>
-        <text x="490" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Thao tác tư duy</text>
-        <text x="490" y="165" fill="#6633A6" fontSize="11" textAnchor="middle">• Tưởng tượng sáng tạo</text>
-        <path d="M580 120 L610 120" stroke="#8B5CF6" strokeWidth="2"/>
-        <rect x="610" y="20" width="170" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="695" y="50" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.4. NGÔN NGỮ</text>
-        <text x="695" y="85" fill="#6633A6" fontSize="11" textAnchor="middle">• Vỏ vật chất của tư duy</text>
-        <text x="695" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Chức năng chỉ nghĩa</text>
-        <text x="695" y="165" fill="#6633A6" fontSize="11" textAnchor="middle">• Công cụ giao tiếp & tư duy</text>
+        <rect x="20" y="20" width="160" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="100" y="50" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.1. CẢM TÍNH</text>
+        <text x="100" y="85" fill="#6633A6" font-size="11" text-anchor="middle">• Cảm giác (Ngưỡng, thích ứng)</text>
+        <text x="100" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Tri giác (Trọn vẹn, lựa chọn)</text>
+        <text x="100" y="165" fill="#6633A6" font-size="11" text-anchor="middle">• Ảo ảnh thị giác</text>
+        <path d="M180 120 L210 120" stroke="#8B5CF6" stroke-width="2"/>
+        <rect x="210" y="20" width="160" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="290" y="50" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.2. TRÍ NHỚ</text>
+        <text x="290" y="85" fill="#6633A6" font-size="11" text-anchor="middle">• Ghi nhớ (Có/Không chủ định)</text>
+        <text x="290" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Gìn giữ và Tái hiện</text>
+        <text x="290" y="165" fill="#6633A6" font-size="11" text-anchor="middle">• Quy luật quên (Ebbinghaus)</text>
+        <path d="M370 120 L400 120" stroke="#8B5CF6" stroke-width="2"/>
+        <rect x="400" y="20" width="180" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="490" y="50" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.3. LÝ TÍNH</text>
+        <text x="490" y="85" fill="#6633A6" font-size="11" text-anchor="middle">• Tư duy (Trừu tượng, khái quát)</text>
+        <text x="490" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Thao tác tư duy</text>
+        <text x="490" y="165" fill="#6633A6" font-size="11" text-anchor="middle">• Tưởng tượng sáng tạo</text>
+        <path d="M580 120 L610 120" stroke="#8B5CF6" stroke-width="2"/>
+        <rect x="610" y="20" width="170" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="695" y="50" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.4. NGÔN NGỮ</text>
+        <text x="695" y="85" fill="#6633A6" font-size="11" text-anchor="middle">• Vỏ vật chất của tư duy</text>
+        <text x="695" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Chức năng chỉ nghĩa</text>
+        <text x="695" y="165" fill="#6633A6" font-size="11" text-anchor="middle">• Công cụ giao tiếp và tư duy</text>
       </svg>`,
       sections: [
         {
           id: '4.1',
-          title: '4.1. Nhận thức cảm tính',
+          title: '4.1. Nhận thức cảm tính',
           content: `Nhận thức cảm tính là giai đoạn đầu tiên của hoạt động nhận thức, phản ánh những thuộc tính bề ngoài của sự vật hiện tượng tác động trực tiếp vào các giác quan:
 
 1. Cảm giác (Sensation):
@@ -320,7 +320,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '4.2',
-          title: '4.2. Trí nhớ',
+          title: '4.2. Trí nhớ',
           content: `Trí nhớ là quá trình tâm lý ghi nhận, gìn giữ và tái hiện những kinh nghiệm đã qua trong não bộ:
 - Các quá trình cơ bản của trí nhớ:
   1. Ghi nhớ: Ghi nhận thông tin vào vỏ não (gồm ghi nhớ không chủ định và có chủ định; ghi nhớ máy móc và ghi nhớ ý nghĩa).
@@ -333,7 +333,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '4.3',
-          title: '4.3. Nhận thức lý tính',
+          title: '4.3. Nhận thức lý tính',
           content: `Nhận thức lý tính là mức độ nhận thức cao hơn, gián tiếp phản ánh bản chất bên trong và các mối liên hệ có tính quy luật của sự vật hiện tượng:
 
 1. Tư duy (Thinking):
@@ -348,7 +348,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '4.4',
-          title: '4.4. Ngôn ngữ và hoạt động nhận thức',
+          title: '4.4. Ngôn ngữ và hoạt động nhận thức',
           content: `Ngôn ngữ là hệ thống ký hiệu từ ngữ làm công cụ giao tiếp và phương tiện tư duy của con người:
 - Mối quan hệ mật thiết giữa ngôn ngữ và nhận thức:
   + Ngôn ngữ là cái vỏ vật chất của tư duy; không có ngôn ngữ thì tư duy không thể tồn tại và truyền đạt.
@@ -371,30 +371,30 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
     },
     {
       id: 5,
-      title: 'Chương 5: TÌNH CẢM VÀ Ý CHÍ',
+      title: 'Chương 5: TÌNH CẢM VÀ Ý CHÍ',
       summary: 'Chương 5 nghiên cứu đời sống tình cảm con người, các quy luật tình cảm (lây lan, thích ứng, di chuyển, pha trộn) và phẩm chất ý chí, hành động ý chí cùng sự hình thành kỹ xảo, thói quen.',
       keyTerms: [
         { term: 'Tình cảm', definition: 'Thái độ thể hiện sự rung cảm ổn định của con người đối với hiện thực khách quan, phản ánh mối quan hệ giữa hiện thực với nhu cầu của cá nhân.' },
         { term: 'Ý chí', definition: 'Năng lực tâm lý cho phép con người xác định mục đích, vượt qua trở ngại và nỗ lực thực hiện hành động đến cùng.' },
         { term: 'Kỹ xảo', definition: 'Hành động tự động hóa được hình thành do luyện tập có ý thức nhiều lần.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="50" y="20" width="320" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="210" y="50" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">5.1. ĐỜI SỐNG TÌNH CẢM</text>
-        <text x="210" y="80" fill="#6633A6" fontSize="11" textAnchor="middle">• Phân biệt Xúc cảm & Tình cảm</text>
-        <text x="210" y="110" fill="#6633A6" fontSize="11" textAnchor="middle">• Quy luật lây lan tình cảm</text>
-        <text x="210" y="140" fill="#6633A6" fontSize="11" textAnchor="middle">• Quy luật thích ứng & Di chuyển</text>
-        <text x="210" y="170" fill="#6633A6" fontSize="11" textAnchor="middle">• Quy luật tương phản & Pha trộn</text>
-        <text x="210" y="200" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">Ứng dụng: Quản trị cảm xúc EQ</text>
-        <path d="M370 120 L430 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="430" y="20" width="320" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="590" y="50" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">5.2 - 5.4. Ý CHÍ & HÀNH ĐỘNG</text>
-        <text x="590" y="80" fill="#6633A6" fontSize="11" textAnchor="middle">• Phẩm chất: Tính mục đích, độc lập</text>
-        <text x="590" y="110" fill="#6633A6" fontSize="11" textAnchor="middle">• Tính quyết đoán, kiên trì, tự chủ</text>
-        <text x="590" y="140" fill="#6633A6" fontSize="11" textAnchor="middle">• Cấu trúc hành động ý chí 3 giai đoạn</text>
-        <text x="590" y="170" fill="#6633A6" fontSize="11" textAnchor="middle">• Hành động tự động hóa: Kỹ xảo & Thói quen</text>
-        <text x="590" y="200" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">Rèn luyện: Kỷ luật tự thân</text>
+        <rect x="50" y="20" width="320" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="210" y="50" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">5.1. ĐỜI SỐNG TÌNH CẢM</text>
+        <text x="210" y="80" fill="#6633A6" font-size="11" text-anchor="middle">• Phân biệt Xúc cảm và Tình cảm</text>
+        <text x="210" y="110" fill="#6633A6" font-size="11" text-anchor="middle">• Quy luật lây lan tình cảm</text>
+        <text x="210" y="140" fill="#6633A6" font-size="11" text-anchor="middle">• Quy luật thích ứng và Di chuyển</text>
+        <text x="210" y="170" fill="#6633A6" font-size="11" text-anchor="middle">• Quy luật tương phản và Pha trộn</text>
+        <text x="210" y="200" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">Ứng dụng: Quản trị cảm xúc EQ</text>
+        <path d="M370 120 L430 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="430" y="20" width="320" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="590" y="50" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">5.2 - 5.4. Ý CHÍ và HÀNH ĐỘNG</text>
+        <text x="590" y="80" fill="#6633A6" font-size="11" text-anchor="middle">• Phẩm chất: Tính mục đích, độc lập</text>
+        <text x="590" y="110" fill="#6633A6" font-size="11" text-anchor="middle">• Tính quyết đoán, kiên trì, tự chủ</text>
+        <text x="590" y="140" fill="#6633A6" font-size="11" text-anchor="middle">• Cấu trúc hành động ý chí 3 giai đoạn</text>
+        <text x="590" y="170" fill="#6633A6" font-size="11" text-anchor="middle">• Hành động tự động hóa: Kỹ xảo và Thói quen</text>
+        <text x="590" y="200" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">Rèn luyện: Kỷ luật tự thân</text>
       </svg>`,
       sections: [
         {
@@ -415,7 +415,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '5.2',
-          title: '5.2. Ý chí',
+          title: '5.2. Ý chí',
           content: `Ý chí là mặt năng động của ý thức, thể hiện khả năng con người tự xác định mục đích và nỗ lực vượt qua khó khăn để thực hiện mục đích:
 - Ý chí phản ánh sức mạnh nội tâm của nhân cách, giúp con người tự làm chủ bản thân trước cám dỗ và gian khổ.
 - Các phẩm chất ý chí cơ bản:
@@ -429,7 +429,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '5.3',
-          title: '5.3. Hành động ý chí',
+          title: '5.3. Hành động ý chí',
           content: `Hành động ý chí là hành động có ý thức hướng đích, đòi hỏi nỗ lực khắc phục trở ngại để đạt mục đích:
 - Ba giai đoạn của hành động ý chí:
   1. Giai đoạn chuẩn bị: Nhận thức mục đích, hình thành động cơ, đấu tranh động cơ (lựa chọn phương án tối ưu) và ra quyết định hành động.
@@ -440,7 +440,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '5.4',
-          title: '5.4. Hành động tự động hóa',
+          title: '5.4. Hành động tự động hóa',
           content: `Hành động tự động hóa là hành động vốn có ý thức nhưng qua quá trình lặp lại nhiều lần đã trở nên thuần thục, ít tiêu tốn sự kiểm soát của ý thức:
 - Hai loại hành động tự động hóa:
   1. Kỹ xảo (Skill): Hình thành do luyện tập có ý thức, mang tính kỹ thuật, phụ thuộc vào mục đích và phương tiện (ví dụ: gõ bàn phím 10 ngón, lái xe ô tô).
@@ -462,35 +462,35 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
     },
     {
       id: 6,
-      title: 'Chương 6: NHÂN CÁCH VÀ SỰ HÌNH THÀNH NHÂN CÁCH',
+      title: 'Chương 6: NHÂN CÁCH VÀ SỰ HÌNH THÀNH NHÂN CÁCH',
       summary: 'Chương 6 tổng kết nhân cách con người với 4 thuộc tính cơ bản (xu hướng, tính cách, khí chất, năng lực), phân tích cơ sở thần kinh của 4 kiểu khí chất và vai trò của các yếu tố chi phối sự hình thành nhân cách.',
       keyTerms: [
         { term: 'Nhân cách', definition: 'Tổ hợp các thuộc tính tâm lý ổn định của cá nhân, quy định giá trị xã hội và hành vi của người đó trong cộng đồng.' },
         { term: 'Khí chất', definition: 'Thuộc tính tâm lý quy định tốc độ, cường độ và nhịp độ của các hoạt động tâm lý, dựa trên cơ sở sinh học thần kinh.' },
         { term: 'Năng lực', definition: 'Tổ hợp các thuộc tính tâm lý đáp ứng yêu cầu của một hoạt động nhất định và đảm bảo cho hoạt động đó đạt kết quả cao.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="20" width="350" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="205" y="48" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">CẤU TRÚC NHÂN CÁCH (4 THUỘC TÍNH)</text>
-        <text x="205" y="80" fill="#6633A6" fontSize="11" textAnchor="middle">1. Xu hướng (Nhu cầu, lý tưởng, niềm tin)</text>
-        <text x="205" y="110" fill="#6633A6" fontSize="11" textAnchor="middle">2. Tính cách (Hệ thống thái độ & hành vi)</text>
-        <text x="205" y="140" fill="#6633A6" fontSize="11" textAnchor="middle">3. Khí chất (Hăng hái, bình thản, nóng, ưu tư)</text>
-        <text x="205" y="170" fill="#6633A6" fontSize="11" textAnchor="middle">4. Năng lực (Năng khiếu, tài năng, thiên tài)</text>
-        <text x="205" y="200" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">Thống nhất hữu cơ giữa Đức và Tài</text>
-        <path d="M380 120 L420 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="420" y="20" width="350" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="595" y="48" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">YẾU TỐ HÌNH THÀNH NHÂN CÁCH</text>
-        <text x="595" y="80" fill="#6633A6" fontSize="11" textAnchor="middle">• Bẩm sinh - Di truyền: Tiền đề vật chất</text>
-        <text x="595" y="110" fill="#6633A6" fontSize="11" textAnchor="middle">• Môi trường tự nhiên & xã hội: Điều kiện tồn tại</text>
-        <text x="595" y="140" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Giáo dục: Giữ vai trò CHỦ ĐẠO</text>
-        <text x="595" y="170" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Hoạt động & Giao tiếp: Giữ vai trò QUYẾT ĐỊNH</text>
-        <text x="595" y="200" fill="#6633A6" fontSize="11" textAnchor="middle">Sự tự rèn luyện của chính chủ thể</text>
+        <rect x="30" y="20" width="350" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="205" y="48" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">CẤU TRÚC NHÂN CÁCH (4 THUỘC TÍNH)</text>
+        <text x="205" y="80" fill="#6633A6" font-size="11" text-anchor="middle">1. Xu hướng (Nhu cầu, lý tưởng, niềm tin)</text>
+        <text x="205" y="110" fill="#6633A6" font-size="11" text-anchor="middle">2. Tính cách (Hệ thống thái độ và hành vi)</text>
+        <text x="205" y="140" fill="#6633A6" font-size="11" text-anchor="middle">3. Khí chất (Hăng hái, bình thản, nóng, ưu tư)</text>
+        <text x="205" y="170" fill="#6633A6" font-size="11" text-anchor="middle">4. Năng lực (Năng khiếu, tài năng, thiên tài)</text>
+        <text x="205" y="200" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">Thống nhất hữu cơ giữa Đức và Tài</text>
+        <path d="M380 120 L420 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="420" y="20" width="350" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="595" y="48" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">YẾU TỐ HÌNH THÀNH NHÂN CÁCH</text>
+        <text x="595" y="80" fill="#6633A6" font-size="11" text-anchor="middle">• Bẩm sinh - Di truyền: Tiền đề vật chất</text>
+        <text x="595" y="110" fill="#6633A6" font-size="11" text-anchor="middle">• Môi trường tự nhiên và xã hội: Điều kiện tồn tại</text>
+        <text x="595" y="140" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Giáo dục: Giữ vai trò CHỦ ĐẠO</text>
+        <text x="595" y="170" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Hoạt động và Giao tiếp: Giữ vai trò QUYẾT ĐỊNH</text>
+        <text x="595" y="200" fill="#6633A6" font-size="11" text-anchor="middle">Sự tự rèn luyện của chính chủ thể</text>
       </svg>`,
       sections: [
         {
           id: '6.1',
-          title: '6.1. Nhân cách',
+          title: '6.1. Nhân cách',
           content: `Nhân cách là sự tổng hòa các phẩm chất xã hội của một con người cụ thể, thể hiện qua hành vi đạo đức và hiệu quả đóng góp cho xã hội:
 - Cấu trúc 4 thuộc tính cơ bản của nhân cách:
   1. Xu hướng nhân cách: Hệ thống các động lực định hướng hoạt động, gồm nhu cầu, hứng thú, lý tưởng sống, thế giới quan và niềm tin.
@@ -506,7 +506,7 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
         },
         {
           id: '6.2',
-          title: '6.2. Sự hình thành và phát triển nhân cách',
+          title: '6.2. Sự hình thành và phát triển nhân cách',
           content: `Sự hình thành và phát triển nhân cách là một quá trình phức tạp chịu sự tác động tương hỗ của 4 yếu tố:
 
 1. Yếu tố Bẩm sinh - Di truyền:
@@ -542,6 +542,6 @@ Sự hình thành tâm lý trong đời sống cá thể: Diễn ra liên tục 
     'Leontiev, A. N. (2019). Hoạt động, ý thức, nhân cách (Bản dịch tiếng Việt). NXB Chính trị Quốc gia Sự thật.',
     'Pavlov, I. P. (2018). Các bài giảng về hoạt động của các bán cầu đại não. NXB Y học.',
     'Vygotsky, L. S. (2021). Mind in Society: The Development of Higher Psychological Processes. Harvard University Press. https://doi.org/10.2307/j.ctvjf9vz4',
-    'Schultz, D. P., & Schultz, S. E. (2022). A History of Modern Psychology (11th ed.). Cengage Learning.'
+    'Schultz, D. P. và Schultz, S. E. (2022). A History of Modern Psychology (11th ed.). Cengage Learning.'
   ]
 };

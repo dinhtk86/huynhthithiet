@@ -74,7 +74,7 @@
   box-shadow: 0 4px 10px rgba(50, 16, 95, 0.06);
 }
 
-/* Print Styles for Digitized Textbooks & Materials */
+/* Print Styles for Digitized Textbooks and Materials */
 @media print {
   header, nav, footer, button {
     display: none !important;

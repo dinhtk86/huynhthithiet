@@ -6,7 +6,7 @@ export const tlhqlTextbook = {
   courseName: 'Tâm lý học quản lý',
   courseCode: '0101000776',
   credits: 3,
-  hours: '45 tiết (Lý thuyết, Thảo luận & Tình huống quản trị)',
+  hours: '45 tiết (Lý thuyết, Thảo luận và Tình huống quản trị)',
   department: 'Khoa Quản trị - Kinh doanh',
   instructor: 'ThS. Huỳnh Thị Thiệt',
   introduction: `Hoạt động quản trị là hoạt động có hướng đích tác động lên đối tượng bị quản trị mà sâu xa đó chính là con người. Giáo trình Tâm lý học quản lý trang bị cho sinh viên khối ngành Kinh tế và Quản trị kinh doanh các tri thức tâm lý nền tảng về tâm lý cá nhân người lao động, các hiện tượng tâm lý tập thể và phẩm chất, năng lực, nghệ thuật lãnh đạo của người quản lý trong thời kỳ hội nhập.`,
@@ -36,21 +36,21 @@ export const tlhqlTextbook = {
         { term: 'Tâm lý học quản trị', definition: 'Ngành khoa học ứng dụng nghiên cứu các hiện tượng và quy luật tâm lý của con người trong các mối quan hệ quản trị nhằm tối ưu hóa hiệu quả hoạt động của tổ chức.' },
         { term: 'Phương pháp tác động tâm lý', definition: 'Hệ thống các cách thức tác động có định hướng của nhà quản lý lên tâm tư, tình cảm, nhận thức của nhân viên nhằm khơi dậy động lực làm việc tích cực.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="200" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">1.1. TÂM LÝ CON NGƯỜI</text>
-        <text x="200" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.1.1. Khái niệm tâm lý</text>
-        <text x="200" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.1.2. Đặc điểm hiện tượng tâm lý</text>
-        <text x="200" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.1.3. Chức năng định hướng, điều khiển</text>
-        <text x="200" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.1.4. Bản chất phản ánh khách quan</text>
-        <path d="M370 120 L430 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="430" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="600" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">1.2. TÂM LÝ HỌC QUẢN TRỊ</text>
-        <text x="600" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.2.1. Khái niệm ngành khoa học</text>
-        <text x="600" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.2.2. Vai trò trong quản trị hiện đại</text>
-        <text x="600" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.2.3. Đối tượng & 1.2.4. Nhiệm vụ</text>
-        <text x="600" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• 1.2.5. Phương pháp nghiên cứu thực tiễn</text>
+        <rect x="30" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="200" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">1.1. TÂM LÝ CON NGƯỜI</text>
+        <text x="200" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• 1.1.1. Khái niệm tâm lý</text>
+        <text x="200" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• 1.1.2. Đặc điểm hiện tượng tâm lý</text>
+        <text x="200" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• 1.1.3. Chức năng định hướng, điều khiển</text>
+        <text x="200" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• 1.1.4. Bản chất phản ánh khách quan</text>
+        <path d="M370 120 L430 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="430" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="600" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">1.2. TÂM LÝ HỌC QUẢN TRỊ</text>
+        <text x="600" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• 1.2.1. Khái niệm ngành khoa học</text>
+        <text x="600" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• 1.2.2. Vai trò trong quản trị hiện đại</text>
+        <text x="600" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• 1.2.3. Đối tượng và 1.2.4. Nhiệm vụ</text>
+        <text x="600" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• 1.2.5. Phương pháp nghiên cứu thực tiễn</text>
       </svg>`,
       sections: [
         {
@@ -101,33 +101,33 @@ export const tlhqlTextbook = {
         { term: 'Đời sống tình cảm', definition: 'Hệ thống các rung cảm, thái độ yêu ghét của cá nhân đối với công việc, đồng nghiệp và tổ chức.' },
         { term: 'Nhân cách cá nhân', definition: 'Cấu trúc tổng hòa xu hướng, tính cách, khí chất và năng lực của người lao động.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="20" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="90" y="50" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">2.1. NHẬN THỨC</text>
-        <text x="90" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.1.1. Cảm tính</text>
-        <text x="90" y="125" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.1.2. Trí nhớ</text>
-        <text x="90" y="165" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.1.3. Lý tính</text>
-        <rect x="175" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="245" y="50" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">2.2. TÌNH CẢM</text>
-        <text x="245" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.2.1. Khái niệm</text>
-        <text x="245" y="125" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.2.2. Vai trò</text>
-        <text x="245" y="165" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.2.4. Quy luật</text>
-        <rect x="330" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="400" y="50" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">2.3. NHÂN CÁCH</text>
-        <text x="400" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.3.1. Khái niệm</text>
-        <text x="400" y="125" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.3.2. Đặc điểm</text>
-        <text x="400" y="165" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.3.3. Cấu trúc</text>
-        <rect x="485" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="555" y="50" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">2.4. Ý CHÍ</text>
-        <text x="555" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.4.1. Bản chất ý chí</text>
-        <text x="555" y="125" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.4.2. Hành động ý chí</text>
-        <text x="555" y="165" fill="#6633A6" fontSize="10" textAnchor="middle">• Phẩm chất vượt khó</text>
-        <rect x="640" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="710" y="50" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">2.5. NGÔN NGỮ</text>
-        <text x="710" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.5.1. Khái niệm</text>
-        <text x="710" y="125" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.5.2. Chức năng</text>
-        <text x="710" y="165" fill="#6633A6" fontSize="10" textAnchor="middle">• 2.5.3. Phân loại</text>
+        <rect x="20" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="90" y="50" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">2.1. NHẬN THỨC</text>
+        <text x="90" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• 2.1.1. Cảm tính</text>
+        <text x="90" y="125" fill="#6633A6" font-size="10" text-anchor="middle">• 2.1.2. Trí nhớ</text>
+        <text x="90" y="165" fill="#6633A6" font-size="10" text-anchor="middle">• 2.1.3. Lý tính</text>
+        <rect x="175" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="245" y="50" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">2.2. TÌNH CẢM</text>
+        <text x="245" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• 2.2.1. Khái niệm</text>
+        <text x="245" y="125" fill="#6633A6" font-size="10" text-anchor="middle">• 2.2.2. Vai trò</text>
+        <text x="245" y="165" fill="#6633A6" font-size="10" text-anchor="middle">• 2.2.4. Quy luật</text>
+        <rect x="330" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="400" y="50" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">2.3. NHÂN CÁCH</text>
+        <text x="400" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• 2.3.1. Khái niệm</text>
+        <text x="400" y="125" fill="#6633A6" font-size="10" text-anchor="middle">• 2.3.2. Đặc điểm</text>
+        <text x="400" y="165" fill="#6633A6" font-size="10" text-anchor="middle">• 2.3.3. Cấu trúc</text>
+        <rect x="485" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="555" y="50" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">2.4. Ý CHÍ</text>
+        <text x="555" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• 2.4.1. Bản chất ý chí</text>
+        <text x="555" y="125" fill="#6633A6" font-size="10" text-anchor="middle">• 2.4.2. Hành động ý chí</text>
+        <text x="555" y="165" fill="#6633A6" font-size="10" text-anchor="middle">• Phẩm chất vượt khó</text>
+        <rect x="640" y="20" width="140" height="200" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="710" y="50" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">2.5. NGÔN NGỮ</text>
+        <text x="710" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• 2.5.1. Khái niệm</text>
+        <text x="710" y="125" fill="#6633A6" font-size="10" text-anchor="middle">• 2.5.2. Chức năng</text>
+        <text x="710" y="165" fill="#6633A6" font-size="10" text-anchor="middle">• 2.5.3. Phân loại</text>
       </svg>`,
       sections: [
         {
@@ -175,11 +175,15 @@ export const tlhqlTextbook = {
         {
           id: '2.4',
           title: '2.4. Ý chí và hành động ý chí',
-          content: `2.4.1. Ý chí: Phẩm chất tâm lý cho phép người quản lý và nhân viên đặt ra mục tiêu thách thức và bền bỉ theo đuổi đến cùng.
+          content: `2.4.1. Ý chí: Là mặt năng động của ý thức, biểu hiện năng lực xác định mục tiêu rõ ràng, tự điều khiển hành vi và huy động nỗ lực tinh thần nhằm vượt qua khó khăn, trở ngại trong hoạt động quản trị.
+- Các phẩm chất cơ bản của ý chí người lao động và nhà quản lý:
+  + Tính mục đích: Biết gắn mục tiêu cá nhân với mục tiêu chiến lược của tổ chức.
+  + Tính độc lập và quyết đoán: Tự chủ trong phán đoán, dám chọn phương án tối ưu đúng thời điểm mà không dao động.
+  + Tính kiên trì và tự chủ: Duy trì cường độ nỗ lực bền bỉ, kiềm chế cảm xúc tiêu cực trước áp lực và cám dỗ.
 2.4.2. Hành động ý chí:
-- Giai đoạn chuẩn bị: Lập kế hoạch, cân nhắc phương án rủi ro và ra quyết định dứt khoát.
-- Giai đoạn thực hiện: Kiên trì vượt qua khó khăn, cám dỗ và trở ngại bên ngoài.
-- Giai đoạn đánh giá: Đúc rút kinh nghiệm để nâng cao bản lĩnh cá nhân.`,
+- Giai đoạn chuẩn bị: Xác định mục tiêu, đấu tranh động cơ, lập kế hoạch, cân nhắc phương án rủi ro và đưa ra quyết định hành động dứt khoát.
+- Giai đoạn thực hiện: Chuyển quyết định thành hành động thực tế, kiên trì khắc phục trở ngại khách quan (thiếu nguồn lực, biến động thị trường) và chủ quan (mệt mỏi, tâm lý ngại thay đổi).
+- Giai đoạn đánh giá: Đối chiếu kết quả với mục tiêu, đúc rút bài học kinh nghiệm để củng cố bản lĩnh nghề nghiệp.`,
           examples: 'Đội ngũ kỹ sư Vingroup làm việc ngày đêm trong giai đoạn phát triển dòng xe điện VinFast VF8 vượt qua vô số trở ngại kỹ thuật quốc tế là minh chứng cho sức mạnh hành động ý chí.',
           caseStudy: 'Trường hợp vượt khó của các doanh nghiệp du lịch lữ hành Saigontourist trong đại dịch Covid-19: Lãnh đạo và nhân viên đã thể hiện phẩm chất kiên trì, linh hoạt chuyển đổi mô hình kinh doanh để duy trì việc làm.'
         },
@@ -212,32 +216,32 @@ export const tlhqlTextbook = {
         { term: 'Bầu không khí tâm lý', definition: 'Trạng thái tâm lý tổng thể của tập thể, phản ánh mức độ hài lòng, sự hòa hợp và tinh thần đoàn kết giữa các thành viên.' },
         { term: 'Xung đột tập thể', definition: 'Sự đối kháng, bất đồng quan điểm, lợi ích hoặc giá trị giữa các cá nhân hay bộ phận trong tổ chức.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="140" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">3.1 & 3.2. TẬP THỂ</text>
-        <text x="140" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.1. Khái niệm tập thể</text>
-        <text x="140" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.3.1. GĐ Hình thành</text>
-        <text x="140" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.3.2. GĐ Phân hóa</text>
-        <text x="140" y="185" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.3.3. GĐ Phát triển trọn vẹn</text>
-        <path d="M250 120 L300 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="300" y="25" width="470" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="535" y="55" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">3.3. NĂM HIỆN TƯỢNG TÂM LÝ TẬP THỂ</text>
+        <rect x="30" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="140" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">3.1 và 3.2. TẬP THỂ</text>
+        <text x="140" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 3.1. Khái niệm tập thể</text>
+        <text x="140" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• 3.3.1. GĐ Hình thành</text>
+        <text x="140" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• 3.3.2. GĐ Phân hóa</text>
+        <text x="140" y="185" fill="#6633A6" font-size="11" text-anchor="middle">• 3.3.3. GĐ Phát triển trọn vẹn</text>
+        <path d="M250 120 L300 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="300" y="25" width="470" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="535" y="55" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">3.3. NĂM HIỆN TƯỢNG TÂM LÝ TẬP THỂ</text>
         <rect x="320" y="75" width="200" height="55" rx="8" fill="#F1EAFE"/>
-        <text x="420" y="95" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">3.3.1. Quan hệ thành viên</text>
-        <text x="420" y="115" fill="#6633A6" fontSize="10" textAnchor="middle">Chính thức & Phi chính thức</text>
+        <text x="420" y="95" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">3.3.1. Quan hệ thành viên</text>
+        <text x="420" y="115" fill="#6633A6" font-size="10" text-anchor="middle">Chính thức và Phi chính thức</text>
         <rect x="545" y="75" width="205" height="55" rx="8" fill="#F1EAFE"/>
-        <text x="647" y="95" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">3.3.2. Sự hòa hợp tâm lý</text>
-        <text x="647" y="115" fill="#6633A6" fontSize="10" textAnchor="middle">Tương thích khí chất, giá trị</text>
+        <text x="647" y="95" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">3.3.2. Sự hòa hợp tâm lý</text>
+        <text x="647" y="115" fill="#6633A6" font-size="10" text-anchor="middle">Tương thích khí chất, giá trị</text>
         <rect x="320" y="140" width="135" height="60" rx="8" fill="#F1EAFE"/>
-        <text x="387" y="162" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">3.3.3. Bầu không khí</text>
-        <text x="387" y="182" fill="#6633A6" fontSize="9" textAnchor="middle">Thuận lợi vs Ngột ngạt</text>
+        <text x="387" y="162" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">3.3.3. Bầu không khí</text>
+        <text x="387" y="182" fill="#6633A6" font-size="9" text-anchor="middle">Thuận lợi vs Ngột ngạt</text>
         <rect x="470" y="140" width="135" height="60" rx="8" fill="#F1EAFE"/>
-        <text x="537" y="162" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">3.3.4. Dư luận tập thể</text>
-        <text x="537" y="182" fill="#6633A6" fontSize="9" textAnchor="middle">Định hướng dư luận lành mạnh</text>
+        <text x="537" y="162" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">3.3.4. Dư luận tập thể</text>
+        <text x="537" y="182" fill="#6633A6" font-size="9" text-anchor="middle">Định hướng dư luận lành mạnh</text>
         <rect x="620" y="140" width="135" height="60" rx="8" fill="#F1EAFE"/>
-        <text x="687" y="162" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">3.3.5. Xung đột nhóm</text>
-        <text x="687" y="182" fill="#6633A6" fontSize="9" textAnchor="middle">Hóa giải theo Thomas-Kilmann</text>
+        <text x="687" y="162" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">3.3.5. Xung đột nhóm</text>
+        <text x="687" y="182" fill="#6633A6" font-size="9" text-anchor="middle">Hóa giải theo Thomas-Kilmann</text>
       </svg>`,
       sections: [
         {
@@ -256,9 +260,9 @@ export const tlhqlTextbook = {
           content: `Quá trình phát triển từ một nhóm mới tập hợp thành một tập thể vững mạnh trải qua 3 giai đoạn:
 3.3.1. Giai đoạn hình thành (Forming):
 - Các thành viên mới làm quen, còn giữ khoảng cách, thăm dò lẫn nhau và chờ đợi chỉ đạo từ cấp trên.
-3.3.2. Giai đoạn phân hóa (Storming - Xung đột & Định hình):
+3.3.2. Giai đoạn phân hóa (Storming - Xung đột và Định hình):
 - Xuất hiện sự va chạm về quan điểm cá nhân, cạnh tranh ngầm, phân chia các nhóm nhỏ không chính thức. Nếu lãnh đạo thiếu khéo léo, nhóm dễ rạn nứt.
-3.3.3. Giai đoạn hình thành trọn vẹn và phát triển (Norming & Performing):
+3.3.3. Giai đoạn hình thành trọn vẹn và phát triển (Norming và Performing):
 - Các thành viên thấu hiểu, thống nhất chuẩn mực, hợp tác nhịp nhàng, tin tưởng tuyệt đối và đạt hiệu suất công việc tối đa.`,
           examples: 'Khi thành lập một chi nhánh ngân hàng mới, trong 3 tháng đầu nhân viên thường dè dặt (giai đoạn 1), từ tháng thứ 4-6 xuất hiện tranh luận về cách chia chỉ tiêu (giai đoạn 2), và từ tháng thứ 7 trở đi bắt đầu phối hợp nhịp nhàng (giai đoạn 3).',
           caseStudy: 'Tập đoàn Unilever tổ chức các hoạt động Team Building định kỳ và chương trình Buddy Mentoring để giúp các nhóm dự án rút ngắn giai đoạn xung đột, nhanh chóng bước vào giai đoạn phát triển trọn vẹn.'
@@ -296,49 +300,53 @@ export const tlhqlTextbook = {
         { term: 'Uy tín lãnh đạo', definition: 'Sự tín nhiệm, kính trọng và thừa nhận tự nguyện của cấp dưới đối với năng lực và phẩm chất của người đứng đầu.' },
         { term: 'Phong cách lãnh đạo', definition: 'Hệ thống các phương thức, thói quen và cách thức ứng xử đặc trưng mà nhà lãnh đạo sử dụng để tác động lên cấp dưới.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="140" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.1 & 4.4. NHÂN CÁCH</text>
-        <text x="140" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.1. Khái niệm nhà lãnh đạo</text>
-        <text x="140" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.4. Nhân cách & Bản lĩnh</text>
-        <text x="140" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• Trí tuệ cảm xúc EQ</text>
-        <text x="140" y="185" fill="#6633A6" fontSize="11" textAnchor="middle">• Năng lực thích ứng linh hoạt</text>
-        <path d="M250 120 L290 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="290" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="405" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.2 & 4.3. NGHỆ THUẬT</text>
-        <text x="405" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.2.1. Ngôn ngữ truyền đạt</text>
-        <text x="405" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.2.2. Lắng nghe thấu cảm</text>
-        <text x="405" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.3.1. Khái niệm phong cách</text>
-        <text x="405" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Độc đoán - Dân chủ - Tự do</text>
-        <path d="M520 120 L560 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="560" y="25" width="210" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="665" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.5 & 4.6. QUYẾT ĐỊNH</text>
-        <text x="665" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.5. Uy tín thực chất</text>
-        <text x="665" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• Chống uy tín giả tạo</text>
-        <text x="665" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.6. Quá trình ra quyết định</text>
-        <text x="665" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Các bẫy tâm lý sai lầm</text>
+        <rect x="30" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="140" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.1 và 4.4. NHÂN CÁCH</text>
+        <text x="140" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 4.1. Khái niệm nhà lãnh đạo</text>
+        <text x="140" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• 4.4. Nhân cách và Bản lĩnh</text>
+        <text x="140" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• Trí tuệ cảm xúc EQ</text>
+        <text x="140" y="185" fill="#6633A6" font-size="11" text-anchor="middle">• Năng lực thích ứng linh hoạt</text>
+        <path d="M250 120 L290 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="290" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="405" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.2 và 4.3. NGHỆ THUẬT</text>
+        <text x="405" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 4.2.1. Ngôn ngữ truyền đạt</text>
+        <text x="405" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• 4.2.2. Lắng nghe thấu cảm</text>
+        <text x="405" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• 4.3.1. Khái niệm phong cách</text>
+        <text x="405" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Độc đoán - Dân chủ - Tự do</text>
+        <path d="M520 120 L560 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="560" y="25" width="210" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="665" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.5 và 4.6. QUYẾT ĐỊNH</text>
+        <text x="665" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 4.5. Uy tín thực chất</text>
+        <text x="665" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• Chống uy tín giả tạo</text>
+        <text x="665" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• 4.6. Quá trình ra quyết định</text>
+        <text x="665" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Các bẫy tâm lý sai lầm</text>
       </svg>`,
       sections: [
         {
           id: '4.1',
           title: '4.1. Khái niệm nhà lãnh đạo',
-          content: `Nhà lãnh đạo (Leader) là người đứng đầu có tầm nhìn chiến lược, khả năng dẫn dắt, tập hợp và truyền cảm hứng cho quần chúng nhằm thực hiện thắng lợi mục tiêu của tổ chức.
+          content: `Nhà lãnh đạo (Leader) là chủ thể quản trị có tầm nhìn chiến lược, năng lực tập hợp, gây ảnh hưởng và truyền cảm hứng để tập thể tự nguyện phối hợp thực hiện thắng lợi mục tiêu chung của tổ chức.
+- Bản chất của hoạt động lãnh đạo: Khác với quyền lực cưỡng chế thuần túy, lãnh đạo dựa trên sự dẫn dắt tinh thần, định hướng giá trị và khơi mở tiềm năng con người.
 - Phân biệt giữa "Lãnh đạo" (Leadership) và "Quản lý" (Management):
-  + Quản lý: Tập trung vào quy trình, kế hoạch, kiểm soát, tối ưu hóa hệ thống hiện có và duy trì sự ổn định.
-  + Lãnh đạo: Tập trung vào con người, tầm nhìn, đổi mới sáng tạo, truyền cảm hứng và dẫn dắt sự thay đổi.`,
+  + Quản lý: Tập trung vào lập kế hoạch ngắn hạn, phân bổ nguồn lực, kiểm soát quy trình, giảm thiểu sai lệch và duy trì trật tự ổn định của hệ thống hiện có.
+  + Lãnh đạo: Tập trung vào hoạch định tầm nhìn dài hạn, kiến tạo văn hóa, thúc đẩy đổi mới sáng tạo, gắn kết con người và dẫn dắt tổ chức vượt qua biến động.
+- Vai trò cốt lõi: Người định hướng chiến lược, người gắn kết tập thể, người đại diện giá trị và người phát triển đội ngũ kế cận.`,
           examples: 'Một giám đốc nhà máy kiểm soát định mức nguyên vật liệu chặt chẽ là người quản lý giỏi; người vạch ra tầm nhìn chuyển đổi toàn bộ nhà máy sang năng lượng tái tạo và truyền cảm hứng cho hàng ngàn công nhân cùng làm là nhà lãnh đạo xuất sắc.',
           caseStudy: 'Chủ tịch Tập đoàn FPT Trương Gia Bình nổi tiếng với khả năng lãnh đạo truyền cảm hứng, khơi dậy tinh thần xuất khẩu phần mềm Việt Nam ra toàn cầu từ những năm 2000 khi đất nước còn nhiều khó khăn.'
         },
         {
           id: '4.2',
           title: '4.2. Ngôn ngữ của nhà lãnh đạo',
-          content: `Ngôn ngữ là công cụ quyền lực tinh tế nhất của người lãnh đạo:
+          content: `Ngôn ngữ là công cụ điều hành trực tiếp và tinh tế nhất của người lãnh đạo trong giao tiếp quản trị:
 4.2.1. Truyền đạt:
-- Rõ ràng, ngắn gọn, khúc chiết, phù hợp với trình độ tiếp nhận của người nghe.
-- Sử dụng từ ngữ tích cực, truyền năng lượng và cảm xúc chân thành.
+- Nguyên tắc chính xác và mạch lạc: Thông điệp mục tiêu, phân công nhiệm vụ và thời hạn phải rõ ràng, tránh đa nghĩa gây hiểu nhầm.
+- Phù hợp đối tượng tiếp nhận: Điều chỉnh từ vựng, tốc độ và ví dụ minh họa tương thích với trình độ chuyên môn và tâm thế người nghe.
+- Kết hợp ngôn ngữ có lời và phi ngôn ngữ: Giọng điệu điềm tĩnh, ánh mắt trực diện và cử chỉ cởi mở giúp gia tăng độ tin cậy của thông điệp.
 4.2.2. Lắng nghe:
-- Lắng nghe thấu cảm (Empathetic Listening): Lắng nghe bằng cả đôi tai, khối óc và trái tim; không ngắt lời, quan sát ngôn ngữ cơ thể và đặt mình vào hoàn cảnh của cấp dưới để hiểu được tâm tư sâu kín.`,
+- Phân biệt nghe thụ động (chỉ tiếp nhận âm thanh bề mặt) với lắng nghe tích cực và lắng nghe thấu cảm (Empathetic Listening).
+- Kỹ thuật lắng nghe hiệu quả: Không ngắt lời khi nhân viên đang trình bày, quan sát tín hiệu cảm xúc, tóm lược xác nhận lại ý chính và phản hồi mang tính xây dựng.`,
           examples: 'Một giám đốc điều hành biết dành 70% thời gian cuộc họp để lắng nghe các trưởng nhóm trình bày và chỉ dùng 30% thời gian để tóm tắt, kết luận sẽ xây dựng được sự đồng thuận tuyệt đối.',
           caseStudy: 'Tại Tập đoàn Biti\'s, Tổng Giám đốc Vưu Lệ Quyên khởi xướng dự án "Happy Biti\'s", đưa kỹ năng lắng nghe sâu không phán xét vào chương trình đào tạo văn hóa cho toàn bộ cấp quản lý.'
         },
@@ -349,18 +357,23 @@ export const tlhqlTextbook = {
 4.3.2. Ba phong cách lãnh đạo kinh điển của Kurt Lewin:
 1. Phong cách độc đoán (Autocratic): Lãnh đạo tự quyết định mọi việc, chỉ giao mệnh lệnh và kiểm soát gắt gao. Phù hợp trong tình huống khẩn cấp, thời chiến hoặc khi nhân viên thiếu kỷ luật, năng lực yếu.
 2. Phong cách dân chủ (Democratic): Lắng nghe, thảo luận, khuyến khích cấp dưới đóng góp ý kiến trước khi ra quyết định. Phù hợp trong điều kiện bình thường, nhân viên có trình độ cao, cần phát huy sáng tạo.
-3. Phong cách tự do (Laissez-faire): Trao quyền tối đa cho cấp dưới tự chủ, lãnh đạo chỉ hỗ trợ nguồn lực. Phù hợp với các nhóm chuyên gia nghiên cứu khoa học, viện R&D, nghệ sĩ sáng tạo.
-- Mô hình lãnh đạo tình huống (Hersey & Blanchard): Nhà lãnh đạo giỏi không cố định ở một phong cách duy nhất mà linh hoạt biến đổi theo mức độ sẵn sàng về năng lực và động lực của nhân viên (Chỉ đạo -> Hướng dẫn -> Hỗ trợ -> Ủy quyền).`,
+3. Phong cách tự do (Laissez-faire): Trao quyền tối đa cho cấp dưới tự chủ, lãnh đạo chỉ hỗ trợ nguồn lực. Phù hợp với các nhóm chuyên gia nghiên cứu khoa học, viện nghiên cứu và phát triển, nghệ sĩ sáng tạo.
+- Mô hình lãnh đạo tình huống (Hersey và Blanchard): Nhà lãnh đạo giỏi không cố định ở một phong cách duy nhất mà linh hoạt biến đổi theo mức độ sẵn sàng về năng lực và động lực của nhân viên (Chỉ đạo -> Hướng dẫn -> Hỗ trợ -> Ủy quyền).`,
           examples: 'Khi nhà máy xảy ra hỏa hoạn, giám đốc phải dùng phong cách độc đoán để ra lệnh sơ tán lập tức; nhưng khi xây dựng chiến lược sản phẩm mới cho năm sau, người đó phải chuyển sang phong cách dân chủ để tập hợp trí tuệ.',
           caseStudy: 'Chủ tịch Tập đoàn Vingroup Phạm Nhật Vượng kết hợp nhuần nhuyễn phong cách quyết liệt, chuẩn chỉ tiến độ trong quản trị sản xuất với phong cách ủy quyền, thu hút nhân tài quốc tế cho các dự án xe điện và AI.'
         },
         {
           id: '4.4',
           title: '4.4. Nhân cách của nhà lãnh đạo',
-          content: `Nhân cách người lãnh đạo là nền tảng quyết định sức ảnh hưởng:
-- Phẩm chất đạo đức: Liêm chính, công tâm, dám chịu trách nhiệm cá nhân, không vụ lợi và có lòng nhân ái.
-- Phẩm chất trí tuệ: Tầm nhìn chiến lược, tư duy phân tích nhạy bén và tinh thần học tập suốt đời.
-- Trí tuệ cảm xúc (EQ theo Daniel Goleman): Tự nhận thức, tự điều chỉnh cảm xúc, động lực tự thân, sự thấu cảm và kỹ năng xã hội khéo léo.`,
+          content: `Nhân cách người lãnh đạo là tổng hòa phẩm chất đạo đức, năng lực trí tuệ và bản lĩnh tâm lý quyết định tầm ảnh hưởng lâu dài đối với tổ chức:
+- Phẩm chất đạo đức và chính trị - xã hội: Liêm chính, công tâm trong đánh giá thưởng phạt, dám nhận trách nhiệm trước sai sót, không vụ lợi và tôn trọng nhân phẩm người lao động.
+- Phẩm chất trí tuệ và năng lực tổ chức: Tầm nhìn chiến lược, tư duy hệ thống, khả năng phân tích nhạy bén trước biến động thị trường và tinh thần học tập suốt đời.
+- Trí tuệ cảm xúc (EQ theo mô hình 5 thành tố của Daniel Goleman):
+  + Tự nhận thức (Self-awareness): Hiểu rõ cảm xúc, điểm mạnh và giới hạn của bản thân.
+  + Tự điều chỉnh (Self-regulation): Kiềm chế nóng nảy, giữ bình tĩnh khi xử lý khủng hoảng.
+  + Động lực tự thân (Motivation): Bền bỉ theo đuổi chuẩn mực xuất sắc vì giá trị chung.
+  + Sự thấu cảm (Empathy): Đọc hiểu tâm tư, nhu cầu và góc nhìn của cấp dưới.
+  + Kỹ năng xã hội (Social skills): Xây dựng mạng lưới quan hệ tin cậy và hóa giải bất đồng khéo léo.`,
           examples: 'Nhà lãnh đạo dám đứng ra nhận trách nhiệm trước hội đồng quản trị về thất bại của một dự án thay vì đổ lỗi cho cấp dưới sẽ nhận được sự tôn trọng và lòng trung thành tuyệt đối của toàn thể nhân viên.',
           caseStudy: 'CEO Apple Tim Cook được ngưỡng mộ toàn cầu nhờ phẩm chất điềm tĩnh, liêm chính, tôn trọng quyền riêng tư người dùng và năng lực EQ bậc thầy trong điều hành chuỗi cung ứng toàn cầu.'
         },
@@ -398,18 +411,18 @@ export const tlhqlTextbook = {
       ],
       reviewQuestions: [
         '1. Phân biệt sự khác nhau giữa nhà quản lý và nhà lãnh đạo. Trình bày các phẩm chất tâm lý của nhà lãnh đạo hiện đại.',
-        '2. Phân tích 3 phong cách lãnh đạo của Kurt Lewin và mô hình lãnh đạo tình huống của Hersey & Blanchard.',
+        '2. Phân tích 3 phong cách lãnh đạo của Kurt Lewin và mô hình lãnh đạo tình huống của Hersey và Blanchard.',
         '3. Uy tín thực chất là gì? Phân biệt uy tín thực chất và uy tín giả tạo. Người lãnh đạo cần làm gì để xây dựng uy tín bền vững?'
       ],
       practicalExercise: 'Hãy đóng vai một giám đốc chi nhánh mới tiếp quản một đơn vị đang bị chia rẽ bè phái: Viết bài phát biểu nhậm chức 500 từ thể hiện nghệ thuật ngôn ngữ và phương pháp xây dựng uy tín ban đầu.'
     }
   ],
   references: [
-    'Hoàng Tú Uyên, Huỳnh Thị Thiệt, Trần Kim Đính, & Nguyễn Thị Trúc Phương. (2021). Giáo trình Tâm lý học quản lý. Trường Cao đẳng Kinh tế Thành phố Hồ Chí Minh.',
+    'Hoàng Tú Uyên, Huỳnh Thị Thiệt, Trần Kim Đính và Nguyễn Thị Trúc Phương. (2021). Giáo trình Tâm lý học quản lý. Trường Cao đẳng Kinh tế Thành phố Hồ Chí Minh.',
     'Nguyễn Hữu Lam. (2020). Hành vi tổ chức và quản trị con người. NXB Kinh tế TP.HCM.',
-    'Robbins, S. P., & Judge, T. A. (2022). Organizational Behavior (19th ed.). Pearson. https://doi.org/10.1080/00220671.2022.2030012',
+    'Robbins, S. P. và Judge, T. A. (2022). Organizational Behavior (19th ed.). Pearson. https://doi.org/10.1080/00220671.2022.2030012',
     'Goleman, D. (2020). Trí tuệ xúc cảm trong công việc (Bản dịch tiếng Việt). NXB Lao Động - Xã Hội.',
     'Northouse, P. G. (2021). Leadership: Theory and Practice (9th ed.). SAGE Publications.',
-    'Lewin, K., Lippitt, R., & White, R. K. (1939). Patterns of aggressive behavior in experimentally created "social climates". Journal of Social Psychology, 10(2), 271-299. https://doi.org/10.1080/00224545.1939.9713366'
+    'Lewin, K., Lippitt, R. và White, R. K. (1939). Patterns of aggressive behavior in experimentally created "social climates". Journal of Social Psychology, 10(2), 271-299. https://doi.org/10.1080/00224545.1939.9713366'
   ]
 };

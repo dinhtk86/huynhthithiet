@@ -6,7 +6,7 @@ export const ddkdTextbook = {
   courseName: 'Đạo đức kinh doanh và văn hóa doanh nghiệp',
   courseCode: 'MH27',
   credits: 2,
-  hours: '45 tiết (Lý thuyết, Thảo luận & Nghiên cứu tình huống)',
+  hours: '45 tiết (Lý thuyết, Thảo luận và Nghiên cứu tình huống)',
   department: 'Khoa Quản trị - Kinh doanh',
   instructor: 'ThS. Huỳnh Thị Thiệt',
   introduction: `Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập quốc tế, đạo đức kinh doanh và văn hóa doanh nghiệp là tài sản vô hình quý giá nhất, tạo nên bản sắc độc đáo và năng lực cạnh tranh bền vững cho mọi tổ chức. Học phần trang bị hệ thống tri thức chuẩn mực về đạo đức nghề nghiệp, trách nhiệm xã hội của doanh nghiệp (CSR), các cấp độ văn hóa tổ chức và phương pháp kiến tạo văn hóa học tập suốt đời.`,
@@ -36,35 +36,35 @@ export const ddkdTextbook = {
         { term: 'Đạo đức kinh doanh', definition: 'Tập hợp các nguyên tắc, chuẩn mực đạo đức chỉ dẫn và điều chỉnh hành vi của các chủ thể kinh doanh trong các mối quan hệ kinh tế và xã hội.' },
         { term: 'Trách nhiệm xã hội (CSR)', definition: 'Cam kết của doanh nghiệp đóng góp cho sự phát triển kinh tế bền vững, thông qua việc tuân thủ pháp luật, nâng cao chất lượng cuộc sống của người lao động và cộng đồng.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="20" y="25" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="105" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">1.1. ĐẠO ĐỨC</text>
-        <text x="105" y="90" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.1.1. Khái niệm</text>
-        <text x="105" y="125" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.1.2. Chức năng</text>
-        <text x="105" y="155" fill="#6633A6" fontSize="10" textAnchor="middle">• Chuẩn mực lương tâm</text>
-        <text x="105" y="185" fill="#6633A6" fontSize="10" textAnchor="middle">• Tự giác điều chỉnh</text>
-        <path d="M190 120 L220 120" stroke="#8B5CF6" strokeWidth="2"/>
-        <rect x="220" y="25" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="305" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">1.2. ĐẠO ĐỨC KD</text>
-        <text x="305" y="90" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.2.1. Khái niệm</text>
-        <text x="305" y="120" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.2.2. Vai trò sống còn</text>
-        <text x="305" y="150" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.2.3. Các chuẩn mực</text>
-        <text x="305" y="180" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">Trung thực, Công bằng</text>
-        <path d="M390 120 L420 120" stroke="#8B5CF6" strokeWidth="2"/>
-        <rect x="420" y="25" width="180" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="510" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">1.3. CSR (CARROLL)</text>
-        <text x="510" y="90" fill="#6633A6" fontSize="10" textAnchor="middle">• Nghĩa vụ Nhân văn</text>
-        <text x="510" y="120" fill="#6633A6" fontSize="10" textAnchor="middle">• Nghĩa vụ Đạo đức</text>
-        <text x="510" y="150" fill="#6633A6" fontSize="10" textAnchor="middle">• Nghĩa vụ Pháp lý</text>
-        <text x="510" y="180" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">• Nghĩa vụ Kinh tế (Đáy)</text>
-        <path d="M600 120 L630 120" stroke="#8B5CF6" strokeWidth="2"/>
-        <rect x="630" y="25" width="150" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="705" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">1.4. VẤN ĐỀ ĐĐ</text>
-        <text x="705" y="90" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.4.1. Khái niệm</text>
-        <text x="705" y="120" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.4.2. Nguồn gốc</text>
-        <text x="705" y="150" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.4.3. Nhận diện</text>
-        <text x="705" y="180" fill="#6633A6" fontSize="10" textAnchor="middle">• 1.4.4. Mức độ</text>
+        <rect x="20" y="25" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="105" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">1.1. ĐẠO ĐỨC</text>
+        <text x="105" y="90" fill="#6633A6" font-size="10" text-anchor="middle">• 1.1.1. Khái niệm</text>
+        <text x="105" y="125" fill="#6633A6" font-size="10" text-anchor="middle">• 1.1.2. Chức năng</text>
+        <text x="105" y="155" fill="#6633A6" font-size="10" text-anchor="middle">• Chuẩn mực lương tâm</text>
+        <text x="105" y="185" fill="#6633A6" font-size="10" text-anchor="middle">• Tự giác điều chỉnh</text>
+        <path d="M190 120 L220 120" stroke="#8B5CF6" stroke-width="2"/>
+        <rect x="220" y="25" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="305" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">1.2. ĐẠO ĐỨC KD</text>
+        <text x="305" y="90" fill="#6633A6" font-size="10" text-anchor="middle">• 1.2.1. Khái niệm</text>
+        <text x="305" y="120" fill="#6633A6" font-size="10" text-anchor="middle">• 1.2.2. Vai trò sống còn</text>
+        <text x="305" y="150" fill="#6633A6" font-size="10" text-anchor="middle">• 1.2.3. Các chuẩn mực</text>
+        <text x="305" y="180" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">Trung thực, Công bằng</text>
+        <path d="M390 120 L420 120" stroke="#8B5CF6" stroke-width="2"/>
+        <rect x="420" y="25" width="180" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="510" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">1.3. CSR (CARROLL)</text>
+        <text x="510" y="90" fill="#6633A6" font-size="10" text-anchor="middle">• Nghĩa vụ Nhân văn</text>
+        <text x="510" y="120" fill="#6633A6" font-size="10" text-anchor="middle">• Nghĩa vụ Đạo đức</text>
+        <text x="510" y="150" fill="#6633A6" font-size="10" text-anchor="middle">• Nghĩa vụ Pháp lý</text>
+        <text x="510" y="180" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">• Nghĩa vụ Kinh tế (Đáy)</text>
+        <path d="M600 120 L630 120" stroke="#8B5CF6" stroke-width="2"/>
+        <rect x="630" y="25" width="150" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="705" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">1.4. VẤN ĐỀ ĐĐ</text>
+        <text x="705" y="90" fill="#6633A6" font-size="10" text-anchor="middle">• 1.4.1. Khái niệm</text>
+        <text x="705" y="120" fill="#6633A6" font-size="10" text-anchor="middle">• 1.4.2. Nguồn gốc</text>
+        <text x="705" y="150" fill="#6633A6" font-size="10" text-anchor="middle">• 1.4.3. Nhận diện</text>
+        <text x="705" y="180" fill="#6633A6" font-size="10" text-anchor="middle">• 1.4.4. Mức độ</text>
       </svg>`,
       sections: [
         {
@@ -136,21 +136,21 @@ export const ddkdTextbook = {
         { term: 'Bộ Quy tắc ứng xử (Code of Conduct)', definition: 'Văn bản quy định các chuẩn mực hành vi, giá trị đạo đức và trách nhiệm mà mọi thành viên trong doanh nghiệp phải tuân thủ.' },
         { term: 'Đường dây nóng đạo đức (Whistleblowing)', definition: 'Cơ chế bảo mật cho phép nhân viên tố cáo các hành vi vi phạm đạo đức, gian lận mà không lo sợ bị trù dập, trả thù.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="200" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">2.1. CÁC KHÍA CẠNH ĐẠO ĐỨC</text>
-        <text x="200" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.1.1.1. Đạo đức trong Nhân sự (HRM)</text>
-        <text x="200" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.1.1.2. Đạo đức trong Marketing & PR</text>
-        <text x="200" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.1.1.3. Đạo đức Kế toán & Tài chính</text>
-        <text x="200" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.1.2. Quan hệ các bên liên quan</text>
-        <path d="M370 120 L430 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="430" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="600" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">2.3. XÂY DỰNG ĐẠO ĐỨC KD</text>
-        <text x="600" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.3.1. Thiết lập chương trình tuân thủ</text>
-        <text x="600" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.3.2. Bộ Quy tắc ứng xử (Code of Conduct)</text>
-        <text x="600" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.3.3. Hệ thống kiểm soát & Whistleblowing</text>
-        <text x="600" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• 2.3.4. Cải thiện liên tục (ESG)</text>
+        <rect x="30" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="200" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">2.1. CÁC KHÍA CẠNH ĐẠO ĐỨC</text>
+        <text x="200" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• 2.1.1.1. Đạo đức trong Nhân sự (HRM)</text>
+        <text x="200" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• 2.1.1.2. Đạo đức trong Marketing và PR</text>
+        <text x="200" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• 2.1.1.3. Đạo đức Kế toán và Tài chính</text>
+        <text x="200" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• 2.1.2. Quan hệ các bên liên quan</text>
+        <path d="M370 120 L430 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="430" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="600" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">2.3. XÂY DỰNG ĐẠO ĐỨC KD</text>
+        <text x="600" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• 2.3.1. Thiết lập chương trình tuân thủ</text>
+        <text x="600" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• 2.3.2. Bộ Quy tắc ứng xử (Code of Conduct)</text>
+        <text x="600" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• 2.3.3. Hệ thống kiểm soát và Whistleblowing</text>
+        <text x="600" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• 2.3.4. Cải thiện liên tục (ESG)</text>
       </svg>`,
       sections: [
         {
@@ -198,43 +198,50 @@ export const ddkdTextbook = {
     {
       id: 3,
       title: 'CHƯƠNG 3: TỔNG QUAN VỀ VĂN HÓA DOANH NGHIỆP',
-      summary: 'Chương 3 làm rõ khái niệm văn hóa và văn hóa doanh nghiệp, 3 cấp độ văn hóa theo Edgar Schein (biểu trưng hữu hình, giá trị tuyên bố, giả định ngầm hiểu) và các mô hình văn hóa tổ chức kinh điển (Cameron & Quinn).',
+      summary: 'Chương 3 làm rõ khái niệm văn hóa và văn hóa doanh nghiệp, 3 cấp độ văn hóa theo Edgar Schein (biểu trưng hữu hình, giá trị tuyên bố, giả định ngầm hiểu) và các mô hình văn hóa tổ chức kinh điển (Cameron và Quinn).',
       keyTerms: [
         { term: 'Văn hóa doanh nghiệp', definition: 'Hệ thống các giá trị, niềm tin, chuẩn mực hành vi và biểu trưng được chia sẻ bởi các thành viên trong tổ chức, định hình cách thức họ hành động và tương tác.' },
         { term: 'Ba cấp độ văn hóa Schein', definition: 'Mô hình phân tầng văn hóa gồm: Các biểu trưng trực quan hữu hình, Các giá trị được tuyên bố, và Các giả định căn bản ngầm hiểu.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="25" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="135" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">3.1. VĂN HÓA CHUNG</text>
-        <text x="135" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.1.1. Khái niệm văn hóa</text>
-        <text x="135" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.1.2. Yếu tố cấu thành</text>
-        <text x="135" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• 3.1.3. Đặc trưng văn hóa</text>
-        <text x="135" y="180" fill="#6633A6" fontSize="11" textAnchor="middle">• Tính kế thừa & biến đổi</text>
-        <path d="M245 120 L285 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="285" y="25" width="260" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="415" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">3.2. CẤP ĐỘ SCHEIN</text>
+        <rect x="25" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="135" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">3.1. VĂN HÓA CHUNG</text>
+        <text x="135" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 3.1.1. Khái niệm văn hóa</text>
+        <text x="135" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• 3.1.2. Yếu tố cấu thành</text>
+        <text x="135" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• 3.1.3. Đặc trưng văn hóa</text>
+        <text x="135" y="180" fill="#6633A6" font-size="11" text-anchor="middle">• Tính kế thừa và biến đổi</text>
+        <path d="M245 120 L285 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="285" y="25" width="260" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="415" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">3.2. CẤP ĐỘ SCHEIN</text>
         <rect x="305" y="75" width="220" height="35" rx="8" fill="#F1EAFE"/>
-        <text x="415" y="97" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">Cấp 1: Biểu trưng hữu hình (Artifacts)</text>
+        <text x="415" y="97" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">Cấp 1: Biểu trưng hữu hình (Artifacts)</text>
         <rect x="305" y="118" width="220" height="35" rx="8" fill="#F1EAFE"/>
-        <text x="415" y="140" fill="#6633A6" fontSize="10" fontWeight="bold" textAnchor="middle">Cấp 2: Giá trị tuyên bố (Espoused)</text>
+        <text x="415" y="140" fill="#6633A6" font-size="10" font-weight="bold" text-anchor="middle">Cấp 2: Giá trị tuyên bố (Espoused)</text>
         <rect x="305" y="160" width="220" height="35" rx="8" fill="#32105F"/>
-        <text x="415" y="182" fill="#FFFFFF" fontSize="10" fontWeight="bold" textAnchor="middle">Cấp 3: Giả định ngầm hiểu (Core)</text>
-        <path d="M545 120 L585 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="585" y="25" width="190" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="680" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">MÔ HÌNH CAMERON</text>
-        <text x="680" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• Văn hóa Gia đình (Clan)</text>
-        <text x="680" y="115" fill="#6633A6" fontSize="10" textAnchor="middle">• Văn hóa Đổi mới (Adhocracy)</text>
-        <text x="680" y="145" fill="#6633A6" fontSize="10" textAnchor="middle">• Văn hóa Thị trường (Market)</text>
-        <text x="680" y="175" fill="#6633A6" fontSize="10" textAnchor="middle">• Văn hóa Thứ bậc (Hierarchy)</text>
+        <text x="415" y="182" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle">Cấp 3: Giả định ngầm hiểu (Core)</text>
+        <path d="M545 120 L585 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="585" y="25" width="190" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="680" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">MÔ HÌNH CAMERON</text>
+        <text x="680" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• Văn hóa Gia đình (Clan)</text>
+        <text x="680" y="115" fill="#6633A6" font-size="10" text-anchor="middle">• Văn hóa Đổi mới (Adhocracy)</text>
+        <text x="680" y="145" fill="#6633A6" font-size="10" text-anchor="middle">• Văn hóa Thị trường (Market)</text>
+        <text x="680" y="175" fill="#6633A6" font-size="10" text-anchor="middle">• Văn hóa Thứ bậc (Hierarchy)</text>
       </svg>`,
       sections: [
         {
           id: '3.1',
           title: '3.1. Văn hóa',
-          content: `3.1.1. Khái niệm văn hóa: Văn hóa là tổng hòa những giá trị vật chất và tinh thần do loài người sáng tạo ra trong quá trình thực tiễn lịch sử - xã hội.
-3.1.2. Các yếu tố cấu thành văn hóa: Ngôn ngữ, tôn giáo - tín ngưỡng, giá trị và thái độ, phong tục tập quán, giáo dục và cấu trúc xã hội.
-3.1.3. Đặc trưng của văn hóa: Mang tính tập thể (được chia sẻ), tính kế thừa qua các thế hệ, tính học hỏi (không bẩm sinh) và tính biến đổi thích ứng với môi trường sống.`,
+          content: `3.1.1. Khái niệm văn hóa: Văn hóa là hệ thống hữu cơ các giá trị vật chất và tinh thần do con người sáng tạo và tích lũy qua quá trình thực tiễn lịch sử - xã hội, thể hiện bản sắc cộng đồng và định hướng lối sống của mỗi dân tộc.
+3.1.2. Các yếu tố cấu thành văn hóa:
+- Ngôn ngữ và hệ thống ký hiệu: Phương tiện truyền đạt tư tưởng, tri thức và cảm xúc giữa các thế hệ.
+- Giá trị, niềm tin và thái độ: Tiêu chuẩn phân biệt điều đáng trân trọng, đúng đắn và có ý nghĩa trong đời sống.
+- Tín ngưỡng, tôn giáo và phong tục tập quán: Nền tảng định hình chuẩn mực ứng xử, lễ nghi và thói quen tiêu dùng.
+- Giáo dục, thẩm mỹ và cấu trúc xã hội: Cơ chế truyền thụ tri thức và xác lập mối quan hệ giữa cá nhân với cộng đồng.
+3.1.3. Đặc trưng cơ bản của văn hóa:
+- Tính tập thể: Được chia sẻ rộng rãi trong cộng đồng, không phải hiện tượng riêng lẻ.
+- Tính học hỏi và kế thừa: Hình thành thông qua giáo dục, giao tiếp và truyền nối qua nhiều thế hệ.
+- Tính biến đổi và thích ứng: Liên tục tiếp biến trước sự thay đổi của kinh tế, công nghệ và hội nhập quốc tế.`,
           examples: 'Văn hóa trọng tình nghĩa và tinh thần "Tương thân tương ái" của dân tộc Việt Nam là cội nguồn cho các hoạt động thiện nguyện xã hội của các doanh nghiệp Việt mỗi khi xảy ra thiên tai bão lũ.',
           caseStudy: 'Tập đoàn ẩm thực Golden Gate khi nhượng quyền các món nướng Hàn Quốc và lẩu Nhật Bản vào Việt Nam đã khéo léo biến tấu nước chấm và phong cách phục vụ cho phù hợp với khẩu vị văn hóa người Việt.'
         },
@@ -247,7 +254,7 @@ export const ddkdTextbook = {
 - Cấp độ 1: Các cấu trúc hữu hình (Artifacts): Kiến trúc trụ sở, logo, đồng phục, khẩu hiệu (slogan), lễ hội, nghi thức chào cờ, giai thoại công ty. Dễ nhìn thấy nhưng khó suy ra ý nghĩa thực sự nếu chỉ nhìn bề ngoài.
 - Cấp độ 2: Các giá trị được tuyên bố (Espoused Values): Sứ mệnh, tầm nhìn, triết lý kinh doanh và các giá trị cốt lõi được lãnh đạo công bố trên website, tài liệu.
 - Cấp độ 3: Các giả định căn bản ngầm hiểu (Basic Underlying Assumptions): Những niềm tin, tiềm thức sâu kín được mặc nhiên thừa nhận là đúng (ví dụ: niềm tin cốt lõi rằng "Khách hàng luôn luôn đúng" hay "Đổi mới là sinh tử"). Đây là cấp độ sâu nhất và có sức mạnh chi phối bền vững nhất.
-3.2.4. Các dạng văn hóa doanh nghiệp theo mô hình Cameron & Quinn (Khung giá trị cạnh tranh):
+3.2.4. Các dạng văn hóa doanh nghiệp theo mô hình Cameron và Quinn (Khung giá trị cạnh tranh):
 1. Văn hóa Gia đình (Clan Culture): Thân thiện, coi nhân viên như người một nhà, đề cao sự gắn kết và tinh thần đồng đội.
 2. Văn hóa Sáng tạo / Đổi mới (Adhocracy Culture): Linh hoạt, tiên phong, chấp nhận rủi ro, khuyến khích thử nghiệm cái mới.
 3. Văn hóa Thị trường (Market Culture): Cạnh tranh khốc liệt, định hướng kết quả và chỉ tiêu doanh số.
@@ -259,7 +266,7 @@ export const ddkdTextbook = {
       reviewQuestions: [
         '1. Trình bày khái niệm và vai trò của văn hóa doanh nghiệp đối với lợi thế cạnh tranh bền vững.',
         '2. Phân tích 3 cấp độ văn hóa doanh nghiệp theo mô hình của Edgar Schein. Cấp độ nào là cốt lõi nhất?',
-        '3. Trình bày 4 dạng văn hóa doanh nghiệp theo mô hình Khung giá trị cạnh tranh của Cameron & Quinn.'
+        '3. Trình bày 4 dạng văn hóa doanh nghiệp theo mô hình Khung giá trị cạnh tranh của Cameron và Quinn.'
       ],
       practicalExercise: 'Hãy chọn một doanh nghiệp bạn biết (ví dụ: Thế Giới Di Động, Viettel, FPT) và nhận diện các biểu trưng văn hóa của họ theo 3 cấp độ của Edgar Schein: Hữu hình, Giá trị tuyên bố và Giả định ngầm hiểu.'
     },
@@ -272,36 +279,40 @@ export const ddkdTextbook = {
         { term: 'Quản lý bằng văn hóa', definition: 'Phương thức quản trị hiện đại, trong đó các giá trị văn hóa và chuẩn mực chung thay thế cho mệnh lệnh hành chính khô khan để dẫn dắt hành vi nhân viên.' },
         { term: 'Tổ chức học tập (Learning Organization)', definition: 'Mô hình tổ chức có khả năng liên tục học hỏi, thích ứng và chuyển đổi theo Peter Senge.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="25" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="135" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.1 & 4.2. XÂY DỰNG</text>
-        <text x="135" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.1. Bản sắc văn hóa riêng</text>
-        <text x="135" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.2.1. Quy trình các bước</text>
-        <text x="135" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.2.2. Phong cách lãnh đạo</text>
-        <text x="135" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Vai trò kiến trúc sư trưởng</text>
-        <path d="M245 120 L285 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="285" y="25" width="245" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="407" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.3. QUẢN LÝ BẰNG VHDN</text>
-        <text x="407" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.3.1. Khái niệm quản lý văn hóa</text>
-        <text x="407" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.3.2. Nội dung cơ bản</text>
-        <text x="407" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• 4.3.3. Tập hợp tài liệu văn hóa</text>
-        <text x="407" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Thay thế mệnh lệnh hành chính</text>
-        <path d="M530 120 L570 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="570" y="25" width="205" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="672" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.4. TÍCH HỢP & PHÁT TRIỂN</text>
-        <text x="672" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• Xây dựng chương trình tích hợp</text>
-        <text x="672" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• Tổ chức học tập (Peter Senge)</text>
-        <text x="672" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• Đổi mới văn hóa khi M&A</text>
-        <text x="672" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">• Thích ứng chuyển đổi số</text>
+        <rect x="25" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="135" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.1 và 4.2. XÂY DỰNG</text>
+        <text x="135" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 4.1. Bản sắc văn hóa riêng</text>
+        <text x="135" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• 4.2.1. Quy trình các bước</text>
+        <text x="135" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• 4.2.2. Phong cách lãnh đạo</text>
+        <text x="135" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Vai trò kiến trúc sư trưởng</text>
+        <path d="M245 120 L285 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="285" y="25" width="245" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="407" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.3. QUẢN LÝ BẰNG VHDN</text>
+        <text x="407" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 4.3.1. Khái niệm quản lý văn hóa</text>
+        <text x="407" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• 4.3.2. Nội dung cơ bản</text>
+        <text x="407" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• 4.3.3. Tập hợp tài liệu văn hóa</text>
+        <text x="407" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Thay thế mệnh lệnh hành chính</text>
+        <path d="M530 120 L570 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="570" y="25" width="205" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="672" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.4. TÍCH HỢP và PHÁT TRIỂN</text>
+        <text x="672" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• Xây dựng chương trình tích hợp</text>
+        <text x="672" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• Tổ chức học tập (Peter Senge)</text>
+        <text x="672" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• Đổi mới văn hóa khi sáp nhập và mua lại</text>
+        <text x="672" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">• Thích ứng chuyển đổi số</text>
       </svg>`,
       sections: [
         {
           id: '4.1',
           title: '4.1. Bản sắc văn hóa doanh nghiệp',
-          content: `Bản sắc văn hóa doanh nghiệp là tập hợp các giá trị độc đáo tạo nên dấu ấn riêng biệt không thể nhầm lẫn:
-- Yếu tố định hình bản sắc: Cá tính của người sáng lập, ngành nghề kinh doanh, truyền thống lịch sử công ty và nền văn hóa dân tộc.
-- Một bản sắc văn hóa mạnh giúp nhân viên tự hào về nơi mình làm việc và thu hút nhân tài xuất sắc.`,
+          content: `Bản sắc văn hóa doanh nghiệp là tập hợp các giá trị đặc thù, cốt lõi và ổn định tạo nên dấu ấn riêng biệt không thể sao chép của một tổ chức trên thị trường:
+- Bản chất của bản sắc văn hóa: Phản ánh "tính cách" tập thể, trả lời câu hỏi doanh nghiệp là ai, theo đuổi lý tưởng nào và giải quyết vấn đề theo nguyên tắc gì.
+- Các yếu tố định hình bản sắc:
+  + Tầm nhìn, triết lý và phong cách cá nhân của người sáng lập.
+  + Đặc thù ngành nghề kinh doanh, công nghệ và phân khúc khách hàng phục vụ.
+  + Truyền thống lịch sử, những cột mốc vượt khó và nền văn hóa dân tộc nơi doanh nghiệp hoạt động.
+- Vai trò chiến lược: Tạo niềm tự hào nội bộ, giảm tỷ lệ nghỉ việc, thu hút nhân tài phù hợp giá trị và giúp khách hàng nhận diện thương hiệu bền vững ngay cả khi sản phẩm thay đổi.`,
           examples: 'Bản sắc văn hóa của Tập đoàn TH Group gắn liền với triết lý "Trân quý Mẹ Thiên Nhiên" và lối sống xanh, nhân văn, thể hiện xuyên suốt từ nông trường bò sữa đến từng cửa hàng TH true mart.',
           caseStudy: 'Hãng xe mô tô Harley-Davidson xây dựng bản sắc văn hóa "Tinh thần tự do, nổi loạn và đam mê mạo hiểm", tạo nên cộng đồng HOG (Harley Owners Group) với hàng triệu thành viên trung thành xăm logo hãng lên cơ thể.'
         },
@@ -342,7 +353,7 @@ export const ddkdTextbook = {
   3. Xây dựng tầm nhìn chung (Shared Vision).
   4. Học tập nhóm (Team Learning).
   5. Tư duy hệ thống (Systems Thinking - Kỷ luật cốt lõi).
-- Thay đổi văn hóa khi sáp nhập và mua lại (M&A): Tôn trọng sự đa dạng, tránh áp đặt thô bạo và xây dựng các giá trị hòa hợp mới (Cultural integration).`,
+- Thay đổi văn hóa khi sáp nhập và mua lại: Tôn trọng sự đa dạng, tránh áp đặt thô bạo và xây dựng các giá trị hòa hợp mới (Cultural integration).`,
           examples: 'Tập đoàn Viettel định vị mình là một tổ chức học tập liên tục: Mỗi nhân viên được cấp tài khoản học trực tuyến toàn cầu và có chỉ tiêu hoàn thành số giờ đào tạo bắt buộc mỗi năm.',
           caseStudy: 'Khi Disney mua lại xưởng phim hoạt hình Pixar, CEO Bob Iger đã tôn trọng tuyệt đối văn hóa sáng tạo tự do độc đáo của Pixar thay vì áp đặt quy trình quản lý hành chính chặt chẽ của Disney, giúp cho ra đời hàng loạt kiệt tác hoạt hình đoạt giải Oscar.'
         }
@@ -358,9 +369,9 @@ export const ddkdTextbook = {
   references: [
     'Hoàng Tú Uyên (Chủ biên). (2021). Giáo trình Đạo đức kinh doanh và Văn hóa doanh nghiệp. Trường Cao đẳng Kinh tế Thành phố Hồ Chí Minh.',
     'Nguyễn Mạnh Quân. (2020). Đạo đức kinh doanh và Văn hóa doanh nghiệp (Tái bản lần thứ 4). NXB Đại học Kinh tế Quốc dân.',
-    'Schein, E. H., & Schein, P. A. (2019). Organizational Culture and Leadership (5th ed.). John Wiley & Sons.',
+    'Schein, E. H. và Schein, P. A. (2019). Organizational Culture and Leadership (5th ed.). John Wiley and Sons.',
     'Carroll, A. B. (2016). Carroll’s pyramid of CSR: taking another look. International Journal of Corporate Social Responsibility, 1(1), 1-8. https://doi.org/10.1186/s40991-016-0004-6',
-    'Cameron, K. S., & Quinn, R. E. (2019). Diagnosing and Changing Organizational Culture: Based on the Competing Values Framework (3rd ed.). Addison-Wesley.',
-    'Senge, P. M. (2020). The Fifth Discipline: The Art & Practice of The Learning Organization. Crown Publishing Group.'
+    'Cameron, K. S. và Quinn, R. E. (2019). Diagnosing and Changing Organizational Culture: Based on the Competing Values Framework (3rd ed.). Addison-Wesley.',
+    'Senge, P. M. (2020). The Fifth Discipline: The Art and Practice of The Learning Organization. Crown Publishing Group.'
   ]
 };

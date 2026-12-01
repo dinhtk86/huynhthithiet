@@ -1,229 +1,228 @@
 import React from 'react';
-import { ArrowRight, Sparkles, BookOpen, ShieldCheck, Users, HelpCircle, CheckCircle2, ChevronRight, Award, Lock, ExternalLink } from 'lucide-react';
+import { ArrowRight, Sparkles, BookOpen, ShieldCheck, CheckCircle2, Lock, Mail, Clock } from 'lucide-react';
 import Hero3DCanvas from '../components/Hero3DCanvas';
 import CourseIcon3D from '../components/CourseIcon3D';
-import { manifest } from '../data/questions';
+import { manifest, questionsByCourse, allQuestions } from '../data/questions';
+import { deduplicateQuestions, getApprovedChapterCount, getApprovedCourseCount } from '../utils/examGenerator';
 
 export default function HomePage({ onOpenQuizModal, onSelectCourse, onNavigate }) {
+  const totalApproved = deduplicateQuestions(allQuestions).length;
+
   const courseDetails = {
     tlhdc: {
-      tagline: 'Cơ sở nền tảng của nhận thức, ý thức và nhân cách con người',
-      badge: 'Cơ sở ngành · 3 Tín chỉ',
-      color: 'from-[#8B5CF6] to-[#6633A6]'
+      tagline: 'Cơ sở nền tảng của nhận thức, ý thức, tình cảm, ý chí và nhân cách con người.',
+      badge: '3 Tín chỉ'
     },
     tlhql: {
-      tagline: 'Tâm lý cá nhân, động lực nhóm và nghệ thuật lãnh đạo tổ chức',
-      badge: 'Chuyên ngành · 3 Tín chỉ',
-      color: 'from-[#A77DF0] to-[#50238C]'
+      tagline: 'Tâm lý cá nhân người lao động, tâm lý tập thể và nghệ thuật lãnh đạo trong tổ chức.',
+      badge: '3 Tín chỉ'
     },
     tlkh: {
-      tagline: 'Hành vi người tiêu dùng, động cơ mua sắm và nhận thức đa giác quan',
-      badge: 'Chuyên môn · 2 Tín chỉ',
-      color: 'from-[#8B5CF6] to-[#7C3AED]'
+      tagline: 'Hành vi mua sắm, động cơ, cá tính, nhận thức và chiến lược tác động thái độ khách hàng.',
+      badge: '2 Tín chỉ'
     },
     ddkd: {
-      tagline: 'Chuẩn mực đạo đức, trách nhiệm xã hội CSR và văn hóa tổ chức',
-      badge: 'Cốt lõi · 2 Tín chỉ',
-      color: 'from-[#6633A6] to-[#32105F]'
+      tagline: 'Chuẩn mực đạo đức kinh doanh, trách nhiệm xã hội CSR và kiến tạo văn hóa doanh nghiệp.',
+      badge: '2 Tín chỉ'
     }
   };
 
   return (
     <div className="space-y-16 pb-20 animate-fadeIn">
-      {/* 3D Hero Section */}
-      <section className="relative min-h-[580px] sm:min-h-[620px] bg-gradient-banner text-white overflow-hidden flex items-center">
-        {/* Interactive 3D Canvas */}
+      {/* Banner chính */}
+      <section className="relative min-h-[540px] sm:min-h-[580px] bg-gradient-banner text-white overflow-hidden flex items-center">
         <Hero3DCanvas />
 
-        {/* Floating gradient glow spheres */}
         <div className="absolute top-1/4 left-10 w-72 h-72 bg-purple-pastel/15 rounded-full blur-3xl pointer-events-none"></div>
         <div className="absolute bottom-10 right-10 w-96 h-96 bg-purple-bright/20 rounded-full blur-3xl pointer-events-none"></div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
           <div className="max-w-3xl space-y-6">
-            {/* Academic badge */}
-            <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-purple-300/30 text-purple-200 text-xs font-bold tracking-wide shadow-3d-sm">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-              <span>CỔNG KHẢO THÍ CHUẨN HÓA 1.200 CÂU HỎI TRẮC NGHIỆM</span>
+            <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-purple-300/30 text-purple-100 text-xs font-bold tracking-wide">
+              <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>HỆ THỐNG GIÁO TRÌNH SỐ HÓA VÀ TRẮC NGHIỆM CHUẨN HÓA</span>
             </div>
 
-            <h1 className="text-4xl sm:text-6xl font-heading font-black tracking-tight text-white leading-tight">
-              Hệ Thống Học Tập & Ôn Thi <br />
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-heading font-black tracking-tight text-white leading-tight">
+              Hệ Thống Học Tập và Ôn Thi <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-pastel via-white to-purple-200 text-glow">
                 Huỳnh Thị Thiệt
               </span>
             </h1>
 
-            <p className="text-base sm:text-lg text-purple-100/90 leading-relaxed font-normal">
-              Đồng hành cùng sinh viên Khoa Quản trị - Kinh doanh trong việc nghiên cứu học phần, tự rèn luyện và nâng cao năng lực tư duy qua ngân hàng câu hỏi học thuật phân loại chuẩn Bloom.
+            <p className="text-base sm:text-lg text-purple-100 leading-relaxed max-w-2xl">
+              Nền tảng học tập trực tuyến dành cho sinh viên 4 học phần chuyên ngành Quản trị kinh doanh: tra cứu giáo trình theo đề cương gốc, ôn tập 20 câu theo chương và thi thử 40 câu theo thang điểm 100.
             </p>
 
-            {/* CTAs */}
-            <div className="flex flex-wrap gap-4 pt-4">
+            {/* Nút hành động chính */}
+            <div className="flex flex-wrap gap-3.5 pt-2">
               <button
-                onClick={() => onOpenQuizModal('tlhdc')}
-                className="px-8 py-4 rounded-2xl text-base font-bold bg-white text-purple-royal hover:bg-purple-50 btn-3d shadow-3d-lg flex items-center space-x-2.5 transition-all group"
+                type="button"
+                onClick={() => onOpenQuizModal('tlhdc', 'chapter', 1)}
+                className="px-7 py-3.5 rounded-2xl text-base font-bold bg-white text-purple-royal hover:bg-purple-50 btn-3d shadow-3d-lg flex items-center space-x-2 transition-all min-h-[48px]"
               >
-                <Sparkles className="w-5 h-5 text-purple-primary group-hover:rotate-12 transition-transform" />
-                <span>Bắt Đầu Luyện Thi Ngay</span>
-                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                <Sparkles className="w-5 h-5 text-purple-primary" />
+                <span>Ôn Tập Theo Chương</span>
+                <ArrowRight className="w-4 h-4" />
               </button>
 
               <button
-                onClick={() => onNavigate('learning')}
-                className="px-6 py-4 rounded-2xl text-base font-semibold bg-purple-royal/40 hover:bg-purple-royal/70 text-white border border-purple-300/40 backdrop-blur-md transition-all flex items-center space-x-2"
+                type="button"
+                onClick={() => onOpenQuizModal('tlhdc', 'mock', null)}
+                className="px-6 py-3.5 rounded-2xl text-base font-bold bg-purple-bright/30 hover:bg-purple-bright/45 text-white border border-purple-200/50 backdrop-blur-md transition-all flex items-center space-x-2 min-h-[48px]"
               >
-                <BookOpen className="w-5 h-5 text-purple-300" />
-                <span>Xem Đề Cương 4 Môn</span>
+                <Clock className="w-5 h-5 text-purple-200" />
+                <span>Thi Thử 40 Câu (60 Phút)</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => onNavigate('learning')}
+                className="px-6 py-3.5 rounded-2xl text-base font-semibold bg-purple-royal/50 hover:bg-purple-royal/75 text-white border border-purple-300/40 backdrop-blur-md transition-all flex items-center space-x-2 min-h-[48px]"
+              >
+                <BookOpen className="w-5 h-5 text-purple-200" />
+                <span>Đọc Giáo Trình</span>
               </button>
             </div>
 
-            {/* Key trust indicators */}
-            <div className="pt-6 border-t border-purple-500/30 grid grid-cols-3 gap-4 text-xs text-purple-200">
+            <div className="pt-5 border-t border-purple-500/30 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm text-purple-100">
               <div className="flex items-center space-x-2">
-                <ShieldCheck className="w-4 h-4 text-emerald-400 flex-shrink-0" />
-                <span>100% Bảo mật điểm số</span>
+                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                <span>Hiển thị toàn bộ câu trên một trang</span>
               </div>
               <div className="flex items-center space-x-2">
-                <CheckCircle2 className="w-4 h-4 text-purple-300 flex-shrink-0" />
-                <span>300 câu/môn có giải thích</span>
+                <ShieldCheck className="w-4 h-4 text-purple-200 shrink-0" />
+                <span>Chấm điểm thang 100 có giải thích</span>
               </div>
               <div className="flex items-center space-x-2">
-                <Lock className="w-4 h-4 text-purple-300 flex-shrink-0" />
-                <span>Không công khai dữ liệu</span>
+                <Lock className="w-4 h-4 text-purple-200 shrink-0" />
+                <span>Lưu lịch sử riêng tư cá nhân</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Quantitative Stats Bar */}
+      {/* Thống kê thực tế */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-12 relative z-20">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-          <div className="bg-white p-6 rounded-3xl shadow-3d-md border border-purple-100/90 text-center card-3d">
+          <div className="bg-white p-5 sm:p-6 rounded-3xl shadow-3d-md border border-purple-100 text-center card-3d">
             <div className="text-3xl sm:text-4xl font-heading font-black text-purple-primary">
-              1.200
+              {totalApproved}
             </div>
-            <div className="text-xs sm:text-sm font-bold text-slate-700 mt-1">Câu hỏi trắc nghiệm</div>
-            <div className="text-[11px] text-slate-500 mt-0.5">Chuẩn hóa A-B-C-D kèm đáp án</div>
+            <div className="text-sm font-bold text-slate-800 mt-1">Câu hỏi đã duyệt</div>
+            <div className="text-xs text-slate-600 mt-0.5">Không trùng lặp, có giải thích</div>
           </div>
 
-          <div className="bg-white p-6 rounded-3xl shadow-3d-md border border-purple-100/90 text-center card-3d">
+          <div className="bg-white p-5 sm:p-6 rounded-3xl shadow-3d-md border border-purple-100 text-center card-3d">
             <div className="text-3xl sm:text-4xl font-heading font-black text-purple-primary">
               4
             </div>
-            <div className="text-xs sm:text-sm font-bold text-slate-700 mt-1">Môn học cốt lõi</div>
-            <div className="text-[11px] text-slate-500 mt-0.5">Khung đào tạo Cao đẳng & Đại học</div>
+            <div className="text-sm font-bold text-slate-800 mt-1">Môn học chuyên ngành</div>
+            <div className="text-xs text-slate-600 mt-0.5">19 chương theo đề cương gốc</div>
           </div>
 
-          <div className="bg-white p-6 rounded-3xl shadow-3d-md border border-purple-100/90 text-center card-3d">
+          <div className="bg-white p-5 sm:p-6 rounded-3xl shadow-3d-md border border-purple-100 text-center card-3d">
             <div className="text-3xl sm:text-4xl font-heading font-black text-purple-primary">
-              4 Mức
+              20 / 40
             </div>
-            <div className="text-xs sm:text-sm font-bold text-slate-700 mt-1">Nhận thức Bloom</div>
-            <div className="text-[11px] text-slate-500 mt-0.5">Biết · Hiểu · Vận dụng · Vận dụng cao</div>
+            <div className="text-sm font-bold text-slate-800 mt-1">Ôn tập và Thi thử</div>
+            <div className="text-xs text-slate-600 mt-0.5">45 phút theo chương · 60 phút thi thử</div>
           </div>
 
-          <div className="bg-white p-6 rounded-3xl shadow-3d-md border border-purple-100/90 text-center card-3d">
-            <div className="text-3xl sm:text-4xl font-heading font-black text-emerald-600">
-              100%
+          <div className="bg-white p-5 sm:p-6 rounded-3xl shadow-3d-md border border-purple-100 text-center card-3d">
+            <div className="text-3xl sm:text-4xl font-heading font-black text-emerald-700">
+              100
             </div>
-            <div className="text-xs sm:text-sm font-bold text-slate-700 mt-1">Riêng tư tuyệt đối</div>
-            <div className="text-[11px] text-slate-500 mt-0.5">Không bảng vàng, không lộ điểm</div>
+            <div className="text-sm font-bold text-slate-800 mt-1">Thang điểm chấm bài</div>
+            <div className="text-xs text-slate-600 mt-0.5">5 điểm/câu ôn tập · 2,5 điểm/câu thi thử</div>
           </div>
         </div>
       </section>
 
-      {/* 4 Interactive Course Hub Cards */}
+      {/* 4 Môn học */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center max-w-2xl mx-auto space-y-3">
+        <div className="text-center max-w-2xl mx-auto space-y-2.5">
           <span className="text-xs font-bold text-purple-primary bg-purple-100 px-3 py-1 rounded-full uppercase tracking-wider">
             Chương Trình Đào Tạo
           </span>
           <h2 className="text-3xl sm:text-4xl font-heading font-black text-purple-950">
             Bốn Môn Học Chuyên Ngành
           </h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Học liệu được xây dựng bài bản theo đúng đề cương chi tiết của giảng viên Huỳnh Thị Thiệt, liên kết trực tiếp với tài liệu học thuật và giáo trình chuẩn mực.
+          <p className="text-base text-slate-600 leading-relaxed">
+            Giáo trình và ngân hàng câu hỏi bám sát đề cương chi tiết từng chương của giảng viên Huỳnh Thị Thiệt.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {manifest.courses.map((course) => {
             const meta = courseDetails[course.id] || {};
+            const courseQuestions = questionsByCourse[course.id] || [];
+            const approvedTotal = getApprovedCourseCount(courseQuestions);
 
             return (
               <div
                 key={course.id}
-                className="bg-white rounded-3xl p-7 shadow-3d-md border border-purple-100/90 card-3d flex flex-col justify-between relative overflow-hidden group"
+                className="bg-white rounded-3xl p-6 sm:p-7 shadow-3d-md border border-purple-100 card-3d flex flex-col justify-between"
               >
                 <div className="space-y-4">
-                  {/* Card top row */}
-                  <div className="flex items-start justify-between">
-                    <CourseIcon3D courseId={course.id} size={64} />
-                    <span className="text-xs font-bold px-3 py-1 rounded-full bg-purple-50 text-purple-800 border border-purple-200">
-                      {meta.badge}
+                  <div className="flex items-start justify-between gap-3">
+                    <CourseIcon3D courseId={course.id} size={60} />
+                    <span className="text-xs font-bold px-3 py-1 rounded-full bg-purple-50 text-purple-900 border border-purple-200">
+                      {meta.badge} · {course.chaptersCount} chương
                     </span>
                   </div>
 
-                  {/* Title & Tagline */}
                   <div>
-                    <h3 className="text-2xl font-heading font-black text-purple-950 group-hover:text-purple-primary transition-colors">
+                    <h3 className="text-xl sm:text-2xl font-heading font-black text-purple-950">
                       {course.name}
                     </h3>
-                    <p className="text-xs font-medium text-purple-700 mt-1">
-                      Mã học phần: {course.code}
+                    <p className="text-xs font-semibold text-purple-700 mt-1">
+                      Mã học phần: {course.code} · {approvedTotal} câu đã duyệt
                     </p>
-                    <p className="text-sm text-slate-600 mt-2 leading-relaxed">
+                    <p className="text-sm sm:text-base text-slate-700 mt-2 leading-relaxed">
                       {meta.tagline}
                     </p>
                   </div>
 
-                  {/* Chapters Preview Bar */}
-                  <div className="pt-2">
-                    <div className="text-xs font-bold text-slate-700 mb-2 flex items-center justify-between">
-                      <span>Cấu trúc nội dung đề cương:</span>
-                      <span className="text-purple-primary font-black">
-                        {course.chaptersCount} Chương · 300 Câu hỏi
-                      </span>
-                    </div>
-                    <div className="space-y-1.5">
-                      {course.chapters.slice(0, 3).map((ch) => (
+                  <div className="pt-1 space-y-1.5">
+                    {course.chapters.slice(0, 3).map((ch) => {
+                      const chApproved = getApprovedChapterCount(courseQuestions, ch.id);
+                      return (
                         <div
                           key={ch.id}
-                          className="text-xs text-slate-600 py-1 px-2.5 rounded-lg bg-slate-50 flex items-center justify-between"
+                          className="text-xs sm:text-sm text-slate-700 py-1.5 px-3 rounded-xl bg-slate-50 flex items-center justify-between gap-2"
                         >
-                          <span className="truncate pr-2">{ch.name}</span>
-                          <span className="font-semibold text-purple-700 flex-shrink-0">
-                            {ch.questions} câu
-                          </span>
+                          <span className="truncate">{ch.name}</span>
+                          <span className="font-bold text-purple-800 shrink-0">{chApproved} câu</span>
                         </div>
-                      ))}
-                      {course.chapters.length > 3 && (
-                        <div className="text-[11px] text-purple-600 font-semibold pl-2 italic">
-                          + {course.chapters.length - 3} chương chuyên sâu tiếp theo...
-                        </div>
-                      )}
-                    </div>
+                      );
+                    })}
+                    {course.chapters.length > 3 && (
+                      <div className="text-xs text-purple-700 font-semibold pl-2">
+                        Còn {course.chapters.length - 3} chương khác trong đề cương
+                      </div>
+                    )}
                   </div>
                 </div>
 
-                {/* Card Actions */}
-                <div className="pt-6 mt-6 border-t border-purple-100/80 flex items-center space-x-3">
+                <div className="pt-5 mt-5 border-t border-purple-100 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   <button
+                    type="button"
                     onClick={() => onSelectCourse(course.id)}
-                    className="flex-1 py-3 rounded-xl text-xs font-bold bg-purple-50 hover:bg-purple-100 text-purple-900 border border-purple-200 transition-colors flex items-center justify-center space-x-1.5"
+                    className="py-3 px-4 rounded-xl text-sm font-bold bg-purple-50 hover:bg-purple-100 text-purple-950 border border-purple-200 transition-colors flex items-center justify-center space-x-1.5 min-h-[44px]"
                   >
                     <BookOpen className="w-4 h-4 text-purple-primary" />
-                    <span>Đọc Giáo Trình Số Hóa</span>
+                    <span>Đọc Giáo Trình</span>
                   </button>
 
                   <button
-                    onClick={() => onOpenQuizModal(course.id)}
-                    className="flex-1 py-3 rounded-xl text-xs font-bold bg-gradient-to-r from-purple-primary to-purple-royal hover:from-purple-bright hover:to-purple-primary text-white btn-3d shadow-3d-sm flex items-center justify-center space-x-1.5"
+                    type="button"
+                    onClick={() => onOpenQuizModal(course.id, 'mock', null)}
+                    className="py-3 px-4 rounded-xl text-sm font-bold bg-gradient-to-r from-purple-primary to-purple-royal text-white btn-3d shadow-3d-sm flex items-center justify-center space-x-1.5 min-h-[44px]"
                   >
                     <Sparkles className="w-4 h-4" />
-                    <span>Luyện Trắc Nghiệm</span>
+                    <span>Ôn Tập và Thi Thử</span>
                   </button>
                 </div>
               </div>
@@ -232,55 +231,44 @@ export default function HomePage({ onOpenQuizModal, onSelectCourse, onNavigate }
         </div>
       </section>
 
-      {/* Pedagogical Quality & Security Principles */}
+      {/* Nguyên tắc vận hành và Liên hệ hỗ trợ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-card rounded-3xl p-8 sm:p-12 border border-purple-200 shadow-3d-md space-y-8">
-          <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="text-xs font-bold text-purple-primary bg-purple-100 px-3 py-1 rounded-full uppercase tracking-wider">
-              Cam Kết Chuẩn Mực
-            </span>
-            <h2 className="text-3xl font-heading font-black text-purple-950">
-              Định Hướng Khảo Thí EdTech Tiến Bộ
-            </h2>
-            <p className="text-sm text-slate-600">
-              Hệ thống được thiết kế dựa trên các nguyên tắc sư phạm hiện đại, tôn trọng trải nghiệm cá nhân hóa của người học.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-white border border-purple-100 shadow-sm space-y-3">
-              <div className="w-12 h-12 rounded-xl bg-purple-100 text-purple-primary flex items-center justify-center">
-                <Lock className="w-6 h-6" />
+        <div className="bg-gradient-card rounded-3xl p-6 sm:p-10 border border-purple-200 shadow-3d-md space-y-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="p-5 rounded-2xl bg-white border border-purple-100 space-y-2.5">
+              <div className="w-11 h-11 rounded-xl bg-purple-100 text-purple-primary flex items-center justify-center">
+                <Lock className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-purple-950">
-                100% Bảo Mật & Riêng Tư
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Tuyệt đối không hiển thị danh sách sinh viên, không bảng vàng ganh đua, không công khai điểm của người khác. Mỗi cá nhân có không gian tự do để học hỏi từ sai lầm mà không bị áp lực thành tích.
+              <h3 className="text-base font-bold text-purple-950">Bảo Mật và Riêng Tư</h3>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Không hiển thị danh sách sinh viên, bảng xếp hạng hoặc điểm của người khác. Lịch sử làm bài chỉ lưu trên thiết bị cá nhân.
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-white border border-purple-100 shadow-sm space-y-3">
-              <div className="w-12 h-12 rounded-xl bg-purple-100 text-purple-primary flex items-center justify-center">
-                <ShieldCheck className="w-6 h-6" />
+            <div className="p-5 rounded-2xl bg-white border border-purple-100 space-y-2.5">
+              <div className="w-11 h-11 rounded-xl bg-purple-100 text-purple-primary flex items-center justify-center">
+                <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-purple-950">
-                Học Thuật Chuẩn Xác & Trích Dẫn
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Tất cả câu hỏi đều có giải thích cặn kẽ và trích dẫn chuẩn mực đến từng chương của giáo trình. Không sử dụng câu hỏi giả mạo hoặc câu hỏi ngoài đề cương để làm đầy số lượng.
+              <h3 className="text-base font-bold text-purple-950">Kiểm Duyệt Học Thuật</h3>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Chỉ sử dụng câu hỏi đã duyệt thuộc đúng chương mục trong đề cương, có giải thích và trích dẫn sau khi nộp bài.
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-white border border-purple-100 shadow-sm space-y-3">
-              <div className="w-12 h-12 rounded-xl bg-purple-100 text-purple-primary flex items-center justify-center">
-                <Sparkles className="w-6 h-6" />
+            <div className="p-5 rounded-2xl bg-white border border-purple-100 space-y-2.5">
+              <div className="w-11 h-11 rounded-xl bg-purple-100 text-purple-primary flex items-center justify-center">
+                <Mail className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-purple-950">
-                Rèn Luyện Tư Duy Đa Tầng
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Câu hỏi được cân đối khoa học theo 4 tầng nhận thức Bloom: Nhận biết, Thông hiểu, Vận dụng và Vận dụng cao (tình huống thực tiễn quản trị kinh doanh).
+              <h3 className="text-base font-bold text-purple-950">Liên Hệ Giảng Viên</h3>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Cần trao đổi về học liệu hoặc phản hồi câu hỏi, vui lòng gửi thư tới{' '}
+                <a
+                  href="mailto:thietht@kthcm.edu.vn"
+                  className="font-bold text-purple-primary hover:underline"
+                >
+                  thietht@kthcm.edu.vn
+                </a>
+                .
               </p>
             </div>
           </div>

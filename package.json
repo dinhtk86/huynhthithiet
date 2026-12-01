@@ -1,7 +1,7 @@
 {
   "name": "huynhthithiet",
   "version": "1.0.0",
-  "description": "Website giáo dục & khảo thí trắc nghiệm EdTech Huỳnh Thị Thiệt",
+  "description": "Website giáo dục và khảo thí trắc nghiệm Huỳnh Thị Thiệt",
   "type": "module",
   "scripts": {
     "dev": "vite",

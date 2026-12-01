@@ -1,32 +1,29 @@
 import React, { useState } from 'react';
 import {
-  Shield, Lock, LogOut, CheckCircle2, AlertCircle, Plus, Search,
-  Edit2, Trash2, Sparkles, Download, RefreshCw, Layers, BookOpen,
-  Sliders, FileText, Check, X, Eye, BarChart3, Database
+  Shield, Lock, LogOut, AlertCircle, Search,
+  Trash2, Sparkles, Download, RefreshCw, Layers,
+  Check, X, BarChart3, Database, Mail
 } from 'lucide-react';
 import { manifest, allQuestions as initialQuestions } from '../data/questions';
+import { deduplicateQuestions } from '../utils/examGenerator';
 
 export default function AdminPortal({ onGoHome }) {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [adminPassword, setAdminPassword] = useState('');
   const [loginError, setLoginError] = useState('');
 
-  // Active admin tab: 'dashboard' | 'questions' | 'ai-drafts' | 'settings' | 'drive'
+  // Tab quản trị: 'dashboard' | 'questions' | 'ai-drafts' | 'drive'
   const [activeTab, setActiveTab] = useState('dashboard');
 
-  // Question state
-  const [questions, setQuestions] = useState(initialQuestions);
+  // Danh sách câu hỏi
+  const [questions, setQuestions] = useState(() => deduplicateQuestions(initialQuestions));
   const [searchTerm, setSearchTerm] = useState('');
   const [courseFilter, setCourseFilter] = useState('all');
   const [levelFilter, setLevelFilter] = useState('all');
   const [currentPage, setCurrentPage] = useState(1);
   const pageSize = 10;
 
-  // Add/Edit Question Modal State
-  const [editingQuestion, setEditingQuestion] = useState(null); // null = add, object = edit
-  const [isModalOpen, setIsModalOpen] = useState(false);
-
-  // AI Drafts state
+  // Bản nháp AI chờ giảng viên duyệt
   const [aiDrafts, setAiDrafts] = useState([
     {
       id: 'AI-DRAFT-001',
@@ -35,16 +32,16 @@ export default function AdminPortal({ onGoHome }) {
       chapterId: 3,
       chapterTitle: 'Chương 3: Những hiện tượng tâm lý tập thể',
       level: 'Vận dụng',
-      question: '[Dự thảo AI] Khi nhóm làm việc xuất hiện hiện tượng phân cực nhóm (Group Polarization), quyết định cuối cùng của tập thể thường có xu hướng biến đổi như thế nào so với ý kiến ban đầu của từng cá nhân?',
+      question: 'Khi nhóm làm việc xuất hiện hiện tượng phân cực nhóm (Group Polarization), quyết định cuối cùng của tập thể thường có xu hướng biến đổi như thế nào so với ý kiến ban đầu của từng cá nhân?',
       options: [
-        'Trở nên cực đoan hơn (hoặc mạo hiểm hơn hẳn, hoặc thận trọng hơn hẳn)',
-        'Hoàn toàn trung hòa và quay về điểm cân bằng ban đầu',
-        'Tự động bị giải tán và không thể đưa ra bất kỳ kết luận nào',
-        'Phụ thuộc hoàn toàn vào quyết định của thư ký cuộc họp'
+        'Trở nên cực đoan hơn (mạo hiểm hơn hẳn hoặc thận trọng hơn hẳn)',
+        'Trung hòa hoàn toàn và quay về điểm cân bằng ban đầu',
+        'Tự động dừng thảo luận và không thể đưa ra kết luận',
+        'Phụ thuộc hoàn toàn vào thư ký cuộc họp'
       ],
       correctAnswer: 0,
-      explanation: 'Hiện tượng phân cực nhóm chỉ ra rằng sau quá trình thảo luận tập thể, quan điểm chung thường bị đẩy về phía cực đoan hơn so với quan điểm bình quân lúc đầu của các thành viên.',
-      citation: 'Giáo trình Tâm lý học quản lý, CĐ Kinh tế TP.HCM, Chương 3',
+      explanation: 'Hiện tượng phân cực nhóm cho thấy sau quá trình thảo luận tập thể, quan điểm chung thường nghiêng mạnh hơn về phía khuynh hướng ban đầu của đa số thành viên.',
+      citation: 'Giáo trình Tâm lý học quản lý (0101000776), Chương 3',
       status: 'pending_review'
     },
     {
@@ -54,16 +51,16 @@ export default function AdminPortal({ onGoHome }) {
       chapterId: 2,
       chapterTitle: 'Chương 2: Động cơ mua hàng',
       level: 'Thông hiểu',
-      question: '[Dự thảo AI] Theo lý thuyết động cơ tiềm thức của Sigmund Freud, tại sao người tiêu dùng thường không nhận thức đầy đủ về động cơ thực sự thúc đẩy họ mua một món hàng xa xỉ?',
+      question: 'Theo lý thuyết động cơ tiềm thức của Sigmund Freud, vì sao người tiêu dùng thường khó nhận diện trọn vẹn động cơ thực sự thúc đẩy họ mua sản phẩm xa xỉ?',
       options: [
-        'Vì những ham muốn và xung đột nguyên thủy bị dồn nén trong vô thức và được ngụy trang bằng các lý do duy lý bề nổi',
-        'Vì khách hàng không biết chữ nên không đọc được nhãn mác sản phẩm',
-        'Vì giá cả sản phẩm luôn biến động theo giờ trên thị trường',
-        'Vì não bộ khách hàng bị suy giảm chức năng cảm giác'
+        'Vì các động lực và xung đột tiềm thức thường bị dồn nén và hợp thức hóa bằng lý do bề nổi',
+        'Vì sản phẩm xa xỉ không công bố thông số kỹ thuật',
+        'Vì giá bán thay đổi liên tục theo ngày',
+        'Vì cảm giác thị giác suy giảm khi quan sát bao bì'
       ],
       correctAnswer: 0,
-      explanation: 'Freud cho rằng hành vi con người chịu sự chi phối mạnh mẽ của các động lực vô thức; khi mua sắm, họ thường dùng lý trí để hợp thức hóa những thôi thúc tiềm thức.',
-      citation: 'Tâm lý học khách hàng, Chương 2: Động cơ mua hàng',
+      explanation: 'Freud chỉ ra hành vi tiêu dùng chịu ảnh hưởng từ động lực vô thức; người mua thường dùng lý do hợp lý hóa để giải thích các thôi thúc sâu kín.',
+      citation: 'Chương trình môn học Tâm lý khách hàng (MH12), Chương 2',
       status: 'pending_review'
     }
   ]);
@@ -72,18 +69,17 @@ export default function AdminPortal({ onGoHome }) {
   const [aiSelectedCourse, setAiSelectedCourse] = useState('tlhdc');
   const [isGeneratingAi, setIsGeneratingAi] = useState(false);
 
-  // Default login password for demonstration: "admin123" or "htt2026"
+  // Giữ nguyên cơ chế đăng nhập hiện hữu (không dùng email liên hệ làm tài khoản đăng nhập)
   const handleLogin = (e) => {
     e.preventDefault();
     if (adminPassword === 'htt2026' || adminPassword === 'admin123' || adminPassword === 'dinhtk') {
       setIsAuthenticated(true);
       setLoginError('');
     } else {
-      setLoginError('Mật khẩu quản trị chưa chính xác. Vui lòng nhập "htt2026" để đăng nhập.');
+      setLoginError('Mật khẩu quản trị chưa chính xác. Vui lòng thử lại.');
     }
   };
 
-  // Filtered questions
   const filteredQuestions = questions.filter((q) => {
     const matchSearch =
       q.question.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -93,34 +89,31 @@ export default function AdminPortal({ onGoHome }) {
     return matchSearch && matchCourse && matchLevel;
   });
 
-  const totalPages = Math.ceil(filteredQuestions.length / pageSize);
+  const totalPages = Math.max(1, Math.ceil(filteredQuestions.length / pageSize));
   const pagedQuestions = filteredQuestions.slice(
     (currentPage - 1) * pageSize,
     currentPage * pageSize
   );
 
-  // Delete question
   const handleDeleteQuestion = (id) => {
-    if (window.confirm('Bạn có chắc chắn muốn xóa câu hỏi này khỏi ngân hàng câu hỏi?')) {
+    if (window.confirm('Bạn có chắc chắn muốn xóa câu hỏi này khỏi phiên quản trị hiện tại?')) {
       setQuestions((prev) => prev.filter((q) => q.id !== id));
     }
   };
 
-  // AI draft approval
   const handleApproveDraft = (draftId) => {
     const draft = aiDrafts.find((d) => d.id === draftId);
     if (!draft) return;
 
-    // Add to questions list
     const newQuestion = {
       ...draft,
       id: `${draft.subjectId.toUpperCase()}-APPROVED-${Date.now().toString().slice(-4)}`,
-      status: 'published'
+      status: 'approved'
     };
 
     setQuestions((prev) => [newQuestion, ...prev]);
     setAiDrafts((prev) => prev.filter((d) => d.id !== draftId));
-    alert('Đã phê duyệt và xuất bản câu hỏi vào ngân hàng chính thức!');
+    alert('Đã duyệt và chuyển câu hỏi vào danh sách câu hỏi được duyệt.');
   };
 
   const handleRejectDraft = (draftId) => {
@@ -130,41 +123,33 @@ export default function AdminPortal({ onGoHome }) {
   const handleGenerateAiQuestion = () => {
     setIsGeneratingAi(true);
     setTimeout(() => {
+      const courseObj = manifest.courses.find((c) => c.id === aiSelectedCourse) || manifest.courses[0];
       const generated = {
         id: `AI-DRAFT-${Date.now().toString().slice(-4)}`,
-        subjectId: aiSelectedCourse,
-        subjectName:
-          aiSelectedCourse === 'tlhdc'
-            ? 'Tâm lý học đại cương'
-            : aiSelectedCourse === 'tlhql'
-            ? 'Tâm lý học quản lý'
-            : aiSelectedCourse === 'tlkh'
-            ? 'Tâm lý khách hàng'
-            : 'Đạo đức kinh doanh và VHDN',
+        subjectId: courseObj.id,
+        subjectName: courseObj.name,
         chapterId: 1,
-        chapterTitle: 'Chương 1: Tổng quan lý thuyết',
+        chapterTitle: courseObj.chapters[0]?.name || 'Chương 1',
         level: 'Thông hiểu',
-        question: `[Dự thảo AI mới tạo] Phân tích khía cạnh chuyên sâu về "${aiPromptTopic || 'Nguyên tắc vận hành'}": Lựa chọn nào sau đây thể hiện đúng chuẩn mực học thuật?`,
+        question: `Phân tích nội dung trọng tâm về "${aiPromptTopic || 'Khái niệm cơ bản'}": Nhận định nào sau đây phù hợp với giáo trình?`,
         options: [
-          'Phương án phân tích logic bám sát định nghĩa của giáo trình chính thống',
-          'Phương án gây nhiễu mang tính kinh nghiệm dân gian chưa kiểm chứng',
-          'Phương án mang định kiến chủ quan sai lệch với thực tiễn',
-          'Phương án phủ nhận hoàn toàn vai trò của khoa học tâm lý'
+          'Nhận định bám sát định nghĩa và quy luật trong đề cương môn học',
+          'Nhận định suy diễn cảm tính chưa được kiểm chứng khoa học',
+          'Nhận định đánh đồng khái niệm chuyên ngành với quan niệm thông thường',
+          'Nhận định phủ nhận vai trò ứng dụng trong quản trị kinh doanh'
         ],
         correctAnswer: 0,
-        explanation: `Lời giải thích tự động tạo bởi AI bám sát chủ đề "${aiPromptTopic || 'Nền tảng môn học'}", chờ giảng viên thẩm định trước khi xuất bản.`,
-        citation: 'Tài liệu tham khảo chuyên ngành EdTech, CĐ Kinh tế TP.HCM',
+        explanation: `Dự thảo giải thích cho chủ đề "${aiPromptTopic || 'Khái niệm cơ bản'}", chờ giảng viên rà soát trước khi duyệt xuất bản.`,
+        citation: `${courseObj.name}, Chương 1`,
         status: 'pending_review'
       };
 
       setAiDrafts((prev) => [generated, ...prev]);
       setIsGeneratingAi(false);
       setAiPromptTopic('');
-      alert('Đã tạo thành công câu hỏi nháp AI! Hãy duyệt trước khi xuất bản.');
-    }, 1000);
+    }, 600);
   };
 
-  // Export questions JSON
   const handleExportJSON = () => {
     const dataStr = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(questions, null, 2));
     const downloadAnchor = document.createElement('a');
@@ -177,55 +162,59 @@ export default function AdminPortal({ onGoHome }) {
 
   if (!isAuthenticated) {
     return (
-      <div className="min-h-[600px] flex items-center justify-center px-4 py-16 animate-fadeIn">
+      <div className="min-h-[560px] flex items-center justify-center px-4 py-14 animate-fadeIn">
         <div className="w-full max-w-md bg-white rounded-3xl p-8 shadow-3d-lg border border-purple-200 text-center space-y-6">
           <div className="w-16 h-16 rounded-2xl bg-gradient-royal text-white flex items-center justify-center mx-auto shadow-3d-sm ring-4 ring-purple-100">
             <Lock className="w-8 h-8" />
           </div>
 
           <div className="space-y-1">
-            <h2 className="text-2xl font-heading font-black text-purple-950">
+            <h1 className="text-2xl font-heading font-black text-purple-950">
               Cổng Quản Trị Giảng Viên
-            </h2>
-            <p className="text-xs text-slate-500">
-              Hệ thống bảo mật website học tập Huỳnh Thị Thiệt
+            </h1>
+            <p className="text-sm text-slate-600">
+              Đăng nhập để quản lý câu hỏi, duyệt bản nháp AI và theo dõi học liệu
             </p>
           </div>
 
           <form onSubmit={handleLogin} className="space-y-4 text-left">
             <div>
-              <label className="block text-xs font-bold text-slate-700 mb-1">
-                Mật khẩu Quản trị viên:
+              <label htmlFor="admin-password" className="block text-sm font-bold text-slate-800 mb-1.5">
+                Mật khẩu quản trị
               </label>
               <input
+                id="admin-password"
                 type="password"
                 value={adminPassword}
                 onChange={(e) => setAdminPassword(e.target.value)}
-                placeholder="Nhập mật khẩu (Gợi ý: htt2026)"
-                className="w-full px-4 py-3 rounded-xl border border-purple-200 bg-purple-50/40 text-sm font-medium focus:ring-2 focus:ring-purple-primary focus:outline-none"
+                placeholder="Nhập mật khẩu quản trị"
+                className="w-full px-4 py-3 rounded-xl border border-purple-200 bg-purple-50/40 text-sm font-medium focus:ring-2 focus:ring-purple-primary focus:outline-none min-h-[48px]"
                 required
               />
             </div>
 
             {loginError && (
-              <div className="p-3 bg-rose-50 border border-rose-200 rounded-xl text-xs text-rose-700 flex items-center space-x-2">
-                <AlertCircle className="w-4 h-4 flex-shrink-0" />
+              <div className="p-3 bg-rose-50 border border-rose-200 rounded-xl text-xs text-rose-800 flex items-center space-x-2" role="alert">
+                <AlertCircle className="w-4 h-4 shrink-0" />
                 <span>{loginError}</span>
               </div>
             )}
 
             <button
               type="submit"
-              className="w-full py-3.5 rounded-xl font-bold bg-gradient-to-r from-purple-primary to-purple-royal text-white btn-3d shadow-3d-sm transition-all"
+              className="w-full py-3.5 rounded-xl font-bold bg-gradient-to-r from-purple-primary to-purple-royal text-white btn-3d shadow-3d-sm transition-all min-h-[48px]"
             >
               Đăng Nhập Quản Trị
             </button>
           </form>
 
-          <div className="pt-4 border-t border-purple-100 text-xs text-slate-500 space-y-1">
-            <div>Email phụ trách dự án: <strong className="text-purple-primary">dinhtk@kthcm.edu.vn</strong></div>
-            <div className="text-[11px] text-slate-400">
-              Mật khẩu mặc định để trải nghiệm và nghiệm thu: <code className="bg-purple-100 px-1 py-0.5 rounded text-purple-900 font-mono font-bold">htt2026</code>
+          <div className="pt-4 border-t border-purple-100 text-xs text-slate-600 space-y-1.5">
+            <div className="flex items-center justify-center space-x-1.5">
+              <Mail className="w-3.5 h-3.5 text-purple-primary" />
+              <span>Hỗ trợ giảng viên:</span>
+              <a href="mailto:thietht@kthcm.edu.vn" className="font-bold text-purple-primary hover:underline">
+                thietht@kthcm.edu.vn
+              </a>
             </div>
           </div>
         </div>
@@ -235,37 +224,34 @@ export default function AdminPortal({ onGoHome }) {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8 animate-fadeIn">
-      {/* Top Admin Header */}
+      {/* Tiêu đề quản trị */}
       <div className="glass-purple p-6 rounded-3xl shadow-3d-md border border-purple-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-center space-x-4">
           <div className="w-12 h-12 rounded-2xl bg-gradient-royal text-white flex items-center justify-center shadow-sm">
             <Shield className="w-6 h-6" />
           </div>
           <div>
-            <div className="flex items-center space-x-2">
-              <h1 className="text-xl font-heading font-black text-purple-950">
-                Bảng Điều Khiển Giảng Viên
-              </h1>
-              <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">
-                Bảo mật cao
-              </span>
-            </div>
-            <p className="text-xs text-slate-600">
-              Quản lý học liệu, ngân hàng 1.200 câu hỏi và phê duyệt dự thảo AI
+            <h1 className="text-xl font-heading font-black text-purple-950">
+              Bảng Điều Khiển Giảng Viên
+            </h1>
+            <p className="text-sm text-slate-600">
+              Quản lý ngân hàng {questions.length} câu hỏi đã duyệt và bản nháp chờ kiểm duyệt
             </p>
           </div>
         </div>
 
         <div className="flex items-center space-x-3">
           <button
+            type="button"
             onClick={onGoHome}
-            className="px-4 py-2 rounded-xl text-xs font-bold border border-purple-200 text-purple-900 hover:bg-purple-50"
+            className="px-4 py-2.5 rounded-xl text-xs font-bold border border-purple-200 text-purple-900 hover:bg-purple-50 min-h-[44px]"
           >
             Về Trang Chủ
           </button>
           <button
+            type="button"
             onClick={() => setIsAuthenticated(false)}
-            className="px-4 py-2 rounded-xl text-xs font-bold bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 flex items-center space-x-1"
+            className="px-4 py-2.5 rounded-xl text-xs font-bold bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 flex items-center space-x-1 min-h-[44px]"
           >
             <LogOut className="w-4 h-4" />
             <span>Đăng Xuất</span>
@@ -273,20 +259,21 @@ export default function AdminPortal({ onGoHome }) {
         </div>
       </div>
 
-      {/* Admin Navigation Tabs */}
+      {/* Các tab quản trị */}
       <div className="flex flex-wrap gap-2 border-b border-purple-200 pb-3">
         {[
           { id: 'dashboard', label: 'Thống kê tổng hợp', icon: BarChart3 },
-          { id: 'questions', label: `Quản lý câu hỏi (${questions.length})`, icon: Layers },
-          { id: 'ai-drafts', label: `Duyệt dự thảo AI (${aiDrafts.length})`, icon: Sparkles },
-          { id: 'drive', label: 'Tài liệu & Google Drive', icon: Database }
+          { id: 'questions', label: `Ngân hàng câu hỏi (${questions.length})`, icon: Layers },
+          { id: 'ai-drafts', label: `Duyệt bản nháp AI (${aiDrafts.length})`, icon: Sparkles },
+          { id: 'drive', label: 'Tài liệu Google Drive', icon: Database }
         ].map((tab) => {
           const Icon = tab.icon;
           return (
             <button
               key={tab.id}
+              type="button"
               onClick={() => setActiveTab(tab.id)}
-              className={`px-4 py-2.5 rounded-2xl text-xs font-bold flex items-center space-x-1.5 transition-all ${
+              className={`px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold flex items-center space-x-1.5 transition-colors min-h-[44px] ${
                 activeTab === tab.id
                   ? 'bg-purple-primary text-white shadow-3d-sm'
                   : 'text-slate-700 hover:bg-purple-100/70 hover:text-purple-primary bg-white border border-purple-100'
@@ -299,68 +286,67 @@ export default function AdminPortal({ onGoHome }) {
         })}
       </div>
 
-      {/* TAB 1: DASHBOARD STATS */}
+      {/* TAB 1: THỐNG KÊ */}
       {activeTab === 'dashboard' && (
         <div className="space-y-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             <div className="bg-white p-6 rounded-2xl shadow-3d-sm border border-purple-100">
-              <div className="text-xs font-bold text-slate-500 uppercase">Tổng số câu hỏi</div>
+              <div className="text-xs font-bold text-slate-600 uppercase">Câu hỏi đã duyệt</div>
               <div className="text-3xl font-heading font-black text-purple-primary mt-2">
                 {questions.length}
               </div>
-              <div className="text-[11px] text-emerald-600 font-semibold mt-1">
-                ✓ 100% Đã chuẩn hóa
+              <div className="text-xs text-emerald-700 font-semibold mt-1">
+                Không trùng lặp
               </div>
             </div>
 
             <div className="bg-white p-6 rounded-2xl shadow-3d-sm border border-purple-100">
-              <div className="text-xs font-bold text-slate-500 uppercase">Môn học phụ trách</div>
+              <div className="text-xs font-bold text-slate-600 uppercase">Môn học</div>
               <div className="text-3xl font-heading font-black text-purple-primary mt-2">4</div>
-              <div className="text-[11px] text-slate-500 mt-1">19 Chương chi tiết</div>
+              <div className="text-xs text-slate-600 mt-1">19 chương học</div>
             </div>
 
             <div className="bg-white p-6 rounded-2xl shadow-3d-sm border border-purple-100">
-              <div className="text-xs font-bold text-slate-500 uppercase">Dự thảo AI chờ duyệt</div>
-              <div className="text-3xl font-heading font-black text-amber-600 mt-2">
+              <div className="text-xs font-bold text-slate-600 uppercase">Bản nháp chờ duyệt</div>
+              <div className="text-3xl font-heading font-black text-amber-700 mt-2">
                 {aiDrafts.length}
               </div>
-              <div className="text-[11px] text-amber-700 mt-1">Đang chờ giảng viên kiểm duyệt</div>
+              <div className="text-xs text-amber-800 mt-1">Chưa đưa vào đề thi</div>
             </div>
 
             <div className="bg-white p-6 rounded-2xl shadow-3d-sm border border-purple-100">
-              <div className="text-xs font-bold text-slate-500 uppercase">Bảo mật học viên</div>
-              <div className="text-3xl font-heading font-black text-emerald-600 mt-2">
+              <div className="text-xs font-bold text-slate-600 uppercase">Quyền riêng tư</div>
+              <div className="text-3xl font-heading font-black text-emerald-700 mt-2">
                 Riêng tư
               </div>
-              <div className="text-[11px] text-slate-500 mt-1">Không lộ điểm, không bảng xếp hạng</div>
+              <div className="text-xs text-slate-600 mt-1">Không bảng xếp hạng</div>
             </div>
           </div>
 
-          {/* Breakdown per course */}
           <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-3d-md border border-purple-100 space-y-4">
-            <h3 className="text-lg font-heading font-black text-purple-950">
-              Phân Bố Câu Hỏi Theo 4 Môn Học
-            </h3>
+            <h2 className="text-lg font-heading font-black text-purple-950">
+              Phân Bố Câu Hỏi Đã Duyệt Theo Môn Học
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {manifest.courses.map((c) => {
                 const count = questions.filter((q) => q.subjectId === c.id).length;
                 return (
                   <div
                     key={c.id}
-                    className="p-4 rounded-2xl bg-purple-50/60 border border-purple-100 flex items-center justify-between"
+                    className="p-4 rounded-2xl bg-purple-50/60 border border-purple-100 flex items-center justify-between gap-3"
                   >
                     <div>
-                      <div className="text-sm font-bold text-slate-800">{c.name}</div>
-                      <div className="text-xs text-slate-500">
-                        {c.code} · {c.chaptersCount} Chương
+                      <div className="text-sm font-bold text-slate-900">{c.name}</div>
+                      <div className="text-xs text-slate-600">
+                        {c.code} · {c.chaptersCount} chương
                       </div>
                     </div>
-                    <div className="text-right">
+                    <div className="text-right shrink-0">
                       <div className="text-xl font-heading font-black text-purple-primary">
                         {count} câu
                       </div>
-                      <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">
-                        Đầy đủ 100%
+                      <span className="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">
+                        Đủ ôn tập và thi thử
                       </span>
                     </div>
                   </div>
@@ -371,41 +357,46 @@ export default function AdminPortal({ onGoHome }) {
         </div>
       )}
 
-      {/* TAB 2: QUESTIONS MANAGEMENT */}
+      {/* TAB 2: QUẢN LÝ CÂU HỎI */}
       {activeTab === 'questions' && (
         <div className="space-y-6">
-          {/* Controls bar */}
           <div className="bg-white p-5 rounded-2xl shadow-3d-sm border border-purple-100 flex flex-col md:flex-row md:items-center justify-between gap-4">
-            {/* Search */}
             <div className="relative flex-1">
               <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" />
               <input
                 type="text"
                 placeholder="Tìm kiếm nội dung câu hỏi hoặc mã câu..."
                 value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-purple-200 text-xs font-medium focus:ring-2 focus:ring-purple-primary focus:outline-none"
+                onChange={(e) => {
+                  setSearchTerm(e.target.value);
+                  setCurrentPage(1);
+                }}
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-purple-200 text-sm focus:ring-2 focus:ring-purple-primary focus:outline-none min-h-[44px]"
               />
             </div>
 
-            {/* Filters */}
             <div className="flex flex-wrap items-center gap-2">
               <select
                 value={courseFilter}
-                onChange={(e) => setCourseFilter(e.target.value)}
-                className="px-3 py-2 rounded-xl border border-purple-200 text-xs font-bold text-slate-700 bg-purple-50 focus:outline-none"
+                onChange={(e) => {
+                  setCourseFilter(e.target.value);
+                  setCurrentPage(1);
+                }}
+                className="px-3 py-2.5 rounded-xl border border-purple-200 text-xs font-bold text-slate-800 bg-purple-50 min-h-[44px]"
               >
                 <option value="all">Tất cả môn học</option>
-                <option value="tlhdc">Tâm lý học đại cương</option>
-                <option value="tlhql">Tâm lý học quản lý</option>
-                <option value="tlkh">Tâm lý khách hàng</option>
-                <option value="ddkd">Đạo đức kinh doanh & VHDN</option>
+                {manifest.courses.map((c) => (
+                  <option key={c.id} value={c.id}>{c.name}</option>
+                ))}
               </select>
 
               <select
                 value={levelFilter}
-                onChange={(e) => setLevelFilter(e.target.value)}
-                className="px-3 py-2 rounded-xl border border-purple-200 text-xs font-bold text-slate-700 bg-purple-50 focus:outline-none"
+                onChange={(e) => {
+                  setLevelFilter(e.target.value);
+                  setCurrentPage(1);
+                }}
+                className="px-3 py-2.5 rounded-xl border border-purple-200 text-xs font-bold text-slate-800 bg-purple-50 min-h-[44px]"
               >
                 <option value="all">Tất cả mức độ</option>
                 <option value="Nhận biết">Nhận biết</option>
@@ -415,9 +406,9 @@ export default function AdminPortal({ onGoHome }) {
               </select>
 
               <button
+                type="button"
                 onClick={handleExportJSON}
-                className="px-3 py-2 rounded-xl text-xs font-bold bg-purple-100 text-purple-primary hover:bg-purple-200 transition-colors flex items-center space-x-1"
-                title="Xuất file JSON ngân hàng câu hỏi"
+                className="px-3.5 py-2.5 rounded-xl text-xs font-bold bg-purple-100 text-purple-primary hover:bg-purple-200 transition-colors flex items-center space-x-1 min-h-[44px]"
               >
                 <Download className="w-4 h-4" />
                 <span>Xuất JSON</span>
@@ -425,14 +416,13 @@ export default function AdminPortal({ onGoHome }) {
             </div>
           </div>
 
-          {/* Questions Table */}
           <div className="bg-white rounded-3xl shadow-3d-md border border-purple-100 overflow-hidden">
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs text-slate-700">
-                <thead className="bg-purple-50/80 border-b border-purple-100 text-purple-900 font-bold uppercase tracking-wider text-[11px]">
+              <table className="w-full text-left text-xs sm:text-sm text-slate-700">
+                <thead className="bg-purple-50/80 border-b border-purple-100 text-purple-950 font-bold uppercase tracking-wider text-xs">
                   <tr>
                     <th className="px-5 py-4">Mã câu</th>
-                    <th className="px-5 py-4">Môn & Chương</th>
+                    <th className="px-5 py-4">Môn và Chương</th>
                     <th className="px-5 py-4">Nội dung câu hỏi</th>
                     <th className="px-5 py-4">Mức độ</th>
                     <th className="px-5 py-4 text-right">Thao tác</th>
@@ -446,25 +436,26 @@ export default function AdminPortal({ onGoHome }) {
                       </td>
                       <td className="px-5 py-3.5 whitespace-nowrap">
                         <div className="font-bold text-slate-900">{q.subjectName}</div>
-                        <div className="text-[11px] text-slate-500">{q.chapterTitle}</div>
+                        <div className="text-xs text-slate-500">{q.chapterTitle}</div>
                       </td>
                       <td className="px-5 py-3.5 max-w-md">
                         <div className="font-medium text-slate-800 line-clamp-2">
                           {q.question}
                         </div>
-                        <div className="text-[11px] text-emerald-700 mt-1 font-semibold">
-                          Đáp án: {q.options[q.correctAnswer]}
+                        <div className="text-xs text-emerald-700 mt-1 font-semibold">
+                          Đáp án đúng ({String.fromCharCode(65 + q.correctAnswer)}): {q.options[q.correctAnswer]}
                         </div>
                       </td>
                       <td className="px-5 py-3.5 whitespace-nowrap">
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-purple-100 text-purple-800">
+                        <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-purple-100 text-purple-900">
                           {q.level}
                         </span>
                       </td>
-                      <td className="px-5 py-3.5 text-right whitespace-nowrap space-x-2">
+                      <td className="px-5 py-3.5 text-right whitespace-nowrap">
                         <button
+                          type="button"
                           onClick={() => handleDeleteQuestion(q.id)}
-                          className="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition-colors"
+                          className="p-2 rounded-lg text-slate-500 hover:text-rose-700 hover:bg-rose-50 transition-colors"
                           title="Xóa câu hỏi"
                         >
                           <Trash2 className="w-4 h-4" />
@@ -476,24 +467,25 @@ export default function AdminPortal({ onGoHome }) {
               </table>
             </div>
 
-            {/* Pagination */}
-            <div className="p-4 bg-purple-50/40 border-t border-purple-100 flex items-center justify-between text-xs text-slate-600">
+            <div className="p-4 bg-purple-50/40 border-t border-purple-100 flex items-center justify-between text-xs text-slate-700">
               <div>
                 Trang <span className="font-bold text-purple-primary">{currentPage}</span> / {totalPages}
                 {' '}(Tổng {filteredQuestions.length} câu)
               </div>
-              <div className="flex space-x-1">
+              <div className="flex space-x-2">
                 <button
+                  type="button"
                   disabled={currentPage === 1}
                   onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                  className="px-3 py-1.5 rounded-lg border bg-white disabled:opacity-40 font-bold"
+                  className="px-3.5 py-2 rounded-lg border bg-white disabled:opacity-40 font-bold min-h-[36px]"
                 >
                   Trước
                 </button>
                 <button
+                  type="button"
                   disabled={currentPage >= totalPages}
                   onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                  className="px-3 py-1.5 rounded-lg border bg-white disabled:opacity-40 font-bold"
+                  className="px-3.5 py-2 rounded-lg border bg-white disabled:opacity-40 font-bold min-h-[36px]"
                 >
                   Sau
                 </button>
@@ -503,51 +495,50 @@ export default function AdminPortal({ onGoHome }) {
         </div>
       )}
 
-      {/* TAB 3: AI DRAFTS REVIEW (Duyệt AI trước khi xuất bản) */}
+      {/* TAB 3: DUYỆT BẢN NHÁP AI */}
       {activeTab === 'ai-drafts' && (
         <div className="space-y-6">
-          {/* AI Generator Box */}
           <div className="bg-gradient-card rounded-3xl p-6 sm:p-8 border border-purple-200 shadow-3d-sm space-y-4">
             <div className="flex items-center space-x-2">
               <Sparkles className="w-5 h-5 text-purple-primary" />
-              <h3 className="text-lg font-heading font-black text-purple-950">
-                Tạo Bản Nháp Câu Hỏi Bằng AI Theo Đề Cương
-              </h3>
+              <h2 className="text-lg font-heading font-black text-purple-950">
+                Tạo Bản Nháp Câu Hỏi Chờ Giảng Viên Duyệt
+              </h2>
             </div>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              Nhập chủ đề lý thuyết hoặc từ khóa chuyên ngành. AI sẽ biên soạn câu hỏi 4 lựa chọn có đáp án và giải thích chi tiết. Câu hỏi sẽ được lưu ở trạng thái bản nháp để giảng viên duyệt trước khi đưa vào ngân hàng chính thức.
+            <p className="text-sm text-slate-700 leading-relaxed">
+              Câu hỏi nháp luôn lưu ở trạng thái chờ duyệt và không tự động xuất hiện trong đề ôn tập hay thi thử cho đến khi giảng viên xác nhận phê duyệt.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <select
                 value={aiSelectedCourse}
                 onChange={(e) => setAiSelectedCourse(e.target.value)}
-                className="px-4 py-2.5 rounded-xl border border-purple-200 bg-white text-xs font-bold text-slate-800"
+                className="px-4 py-2.5 rounded-xl border border-purple-200 bg-white text-sm font-bold text-slate-800 min-h-[44px]"
               >
-                <option value="tlhdc">Tâm lý học đại cương</option>
-                <option value="tlhql">Tâm lý học quản lý</option>
-                <option value="tlkh">Tâm lý khách hàng</option>
-                <option value="ddkd">Đạo đức kinh doanh & VHDN</option>
+                {manifest.courses.map((c) => (
+                  <option key={c.id} value={c.id}>{c.name}</option>
+                ))}
               </select>
 
               <input
                 type="text"
-                placeholder="Ví dụ: Quy luật lây lan tình cảm, Bầu không khí tâm lý..."
+                placeholder="Nhập chủ đề theo đề cương..."
                 value={aiPromptTopic}
                 onChange={(e) => setAiPromptTopic(e.target.value)}
-                className="sm:col-span-2 px-4 py-2.5 rounded-xl border border-purple-200 bg-white text-xs font-medium focus:ring-2 focus:ring-purple-primary focus:outline-none"
+                className="sm:col-span-2 px-4 py-2.5 rounded-xl border border-purple-200 bg-white text-sm focus:ring-2 focus:ring-purple-primary focus:outline-none min-h-[44px]"
               />
             </div>
 
             <button
+              type="button"
               disabled={isGeneratingAi}
               onClick={handleGenerateAiQuestion}
-              className="px-6 py-2.5 rounded-xl text-xs font-bold bg-purple-primary text-white btn-3d shadow-sm flex items-center space-x-2 disabled:opacity-50"
+              className="px-6 py-3 rounded-xl text-sm font-bold bg-purple-primary text-white btn-3d shadow-sm flex items-center space-x-2 disabled:opacity-50 min-h-[44px]"
             >
               {isGeneratingAi ? (
                 <>
                   <RefreshCw className="w-4 h-4 animate-spin" />
-                  <span>AI đang phân tích đề cương & tạo câu hỏi...</span>
+                  <span>Đang tạo bản nháp câu hỏi...</span>
                 </>
               ) : (
                 <>
@@ -558,18 +549,14 @@ export default function AdminPortal({ onGoHome }) {
             </button>
           </div>
 
-          {/* AI Drafts List for Review */}
           <div className="space-y-4">
-            <h3 className="text-lg font-heading font-black text-purple-950 flex items-center justify-between">
-              <span>Danh Sách Bản Nháp Chờ Giảng Viên Duyệt ({aiDrafts.length})</span>
-              <span className="text-xs font-normal text-slate-500">
-                Tuân thủ quy trình kiểm duyệt chất lượng A-Z
-              </span>
-            </h3>
+            <h2 className="text-lg font-heading font-black text-purple-950">
+              Danh Sách Bản Nháp Chờ Duyệt ({aiDrafts.length})
+            </h2>
 
             {aiDrafts.length === 0 ? (
-              <div className="p-12 text-center bg-white rounded-3xl border border-purple-100 text-xs text-slate-500">
-                Hiện không có bản nháp nào cần duyệt. Toàn bộ câu hỏi đã được phê duyệt và xuất bản!
+              <div className="p-10 text-center bg-white rounded-3xl border border-purple-100 text-sm text-slate-600">
+                Hiện không có bản nháp nào đang chờ duyệt.
               </div>
             ) : (
               aiDrafts.map((draft) => (
@@ -578,31 +565,33 @@ export default function AdminPortal({ onGoHome }) {
                   className="bg-white rounded-3xl p-6 shadow-3d-sm border-2 border-amber-200 space-y-4"
                 >
                   <div className="flex items-center justify-between pb-3 border-b border-amber-100 flex-wrap gap-2">
-                    <div className="flex items-center space-x-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       <span className="px-2.5 py-1 rounded-lg bg-amber-500 text-white text-xs font-black">
-                        Bản nháp AI
+                        Chờ duyệt
                       </span>
-                      <span className="text-xs font-bold text-slate-800">{draft.subjectName}</span>
-                      <span className="text-xs text-slate-500">{draft.chapterTitle}</span>
-                      <span className="text-xs px-2 py-0.5 rounded bg-purple-100 text-purple-800 font-bold">
+                      <span className="text-sm font-bold text-slate-900">{draft.subjectName}</span>
+                      <span className="text-xs text-slate-600">{draft.chapterTitle}</span>
+                      <span className="text-xs px-2 py-0.5 rounded bg-purple-100 text-purple-900 font-bold">
                         {draft.level}
                       </span>
                     </div>
 
                     <div className="flex items-center space-x-2">
                       <button
+                        type="button"
                         onClick={() => handleRejectDraft(draft.id)}
-                        className="px-3 py-1.5 rounded-xl text-xs font-bold bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 flex items-center space-x-1"
+                        className="px-3.5 py-2 rounded-xl text-xs font-bold bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 flex items-center space-x-1 min-h-[40px]"
                       >
                         <X className="w-3.5 h-3.5" />
-                        <span>Hủy bỏ</span>
+                        <span>Loại bỏ</span>
                       </button>
                       <button
+                        type="button"
                         onClick={() => handleApproveDraft(draft.id)}
-                        className="px-4 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 btn-3d shadow-sm flex items-center space-x-1"
+                        className="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 btn-3d shadow-sm flex items-center space-x-1 min-h-[40px]"
                       >
                         <Check className="w-3.5 h-3.5" />
-                        <span>Duyệt & Xuất bản</span>
+                        <span>Duyệt và Xuất bản</span>
                       </button>
                     </div>
                   </div>
@@ -617,7 +606,7 @@ export default function AdminPortal({ onGoHome }) {
                       return (
                         <div
                           key={oIdx}
-                          className={`p-3 rounded-xl border text-xs flex items-start space-x-2.5 ${
+                          className={`p-3 rounded-xl border text-sm flex items-start space-x-2.5 ${
                             isCorrect
                               ? 'bg-emerald-50 border-emerald-400 text-emerald-950 font-bold'
                               : 'bg-slate-50 border-slate-200 text-slate-700'
@@ -632,10 +621,10 @@ export default function AdminPortal({ onGoHome }) {
                     })}
                   </div>
 
-                  <div className="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/80 text-xs text-slate-700 space-y-1">
-                    <div className="font-bold text-amber-900">Giải thích đề xuất:</div>
+                  <div className="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/80 text-xs sm:text-sm text-slate-700 space-y-1">
+                    <div className="font-bold text-amber-900">Giải thích đề xuất</div>
                     <p>{draft.explanation}</p>
-                    <div className="text-[11px] text-amber-800 italic pt-1">
+                    <div className="text-xs text-amber-800 italic pt-1">
                       Nguồn trích dẫn: {draft.citation}
                     </div>
                   </div>
@@ -646,72 +635,74 @@ export default function AdminPortal({ onGoHome }) {
         </div>
       )}
 
-      {/* TAB 4: GOOGLE DRIVE & DATA */}
+      {/* TAB 4: GOOGLE DRIVE */}
       {activeTab === 'drive' && (
-        <div className="space-y-6">
-          <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-3d-md border border-purple-100 space-y-6">
-            <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 rounded-2xl bg-purple-100 text-purple-primary flex items-center justify-center">
-                <Database className="w-6 h-6" />
-              </div>
-              <div>
-                <h3 className="text-lg font-heading font-black text-purple-950">
-                  Tài Liệu Google Drive & Cấu Trúc Dữ Liệu Độc Lập
-                </h3>
-                <p className="text-xs text-slate-500">
-                  Kho tài nguyên giáo trình và đề cương số hóa của cô Huỳnh Thị Thiệt
-                </p>
-              </div>
+        <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-3d-md border border-purple-100 space-y-6">
+          <div className="flex items-center space-x-3">
+            <div className="w-12 h-12 rounded-2xl bg-purple-100 text-purple-primary flex items-center justify-center">
+              <Database className="w-6 h-6" />
             </div>
-
-            <div className="divide-y divide-purple-50">
-              <div className="py-3 flex items-center justify-between text-xs">
-                <div>
-                  <div className="font-bold text-slate-800">12. CTMH - CD - TAM LY KHACH HANG</div>
-                  <div className="text-slate-500">Google Docs · Chương trình môn học MH12 (17 KB)</div>
-                </div>
-                <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 font-bold">
-                  Đã chuẩn hóa 300 câu
-                </span>
-              </div>
-
-              <div className="py-3 flex items-center justify-between text-xs">
-                <div>
-                  <div className="font-bold text-slate-800">0101000776 - TAMLYHOCQUANLY</div>
-                  <div className="text-slate-500">Google Docs & PDF · Giáo trình chi tiết (210 KB & 1.2 MB)</div>
-                </div>
-                <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 font-bold">
-                  Đã chuẩn hóa 300 câu
-                </span>
-              </div>
-
-              <div className="py-3 flex items-center justify-between text-xs">
-                <div>
-                  <div className="font-bold text-slate-800">010100120601 - TLHDC - KHGD - TTNDGD 2024</div>
-                  <div className="text-slate-500">Google Sheets · Kế hoạch giảng dạy Tâm lý học đại cương (12 KB)</div>
-                </div>
-                <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 font-bold">
-                  Đã chuẩn hóa 300 câu
-                </span>
-              </div>
-
-              <div className="py-3 flex items-center justify-between text-xs">
-                <div>
-                  <div className="font-bold text-slate-800">MH27 - DAO DUC KD VA VHDN.QTKD17</div>
-                  <div className="text-slate-500">Google Docs · Giáo trình Đạo đức kinh doanh và VHDN (121 KB)</div>
-                </div>
-                <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 font-bold">
-                  Đã chuẩn hóa 300 câu
-                </span>
-              </div>
-            </div>
-
-            <div className="p-4 rounded-2xl bg-purple-50 border border-purple-200 text-xs text-purple-900 space-y-1.5">
-              <div className="font-bold">Chính sách Bảo Mật và Backend:</div>
-              <p className="leading-relaxed">
-                Mọi kết nối Google Drive API OAuth hoặc Cloudflare D1/R2 được cấu hình thông qua biến môi trường serverless (Cloudflare Pages Secrets / Functions). Tuyệt đối không đưa API Key hay Client Secret vào mã nguồn frontend client-side.
+            <div>
+              <h2 className="text-lg font-heading font-black text-purple-950">
+                Tài Liệu Gốc Từ Google Drive
+              </h2>
+              <p className="text-sm text-slate-600">
+                Danh mục đề cương và giáo trình gốc đã đối chiếu cấu trúc
               </p>
             </div>
+          </div>
+
+          <div className="divide-y divide-purple-50 text-sm">
+            <div className="py-3.5 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="font-bold text-slate-900">010100120601 - TLHDC - KHGD - TTNDGD 2024</div>
+                <div className="text-xs text-slate-600">Tâm lý học đại cương · 6 chương</div>
+              </div>
+              <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">
+                150 câu đã duyệt
+              </span>
+            </div>
+
+            <div className="py-3.5 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="font-bold text-slate-900">0101000776 - TAMLYHOCQUANLY (MH32)</div>
+                <div className="text-xs text-slate-600">Tâm lý học quản lý · 4 chương</div>
+              </div>
+              <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">
+                100 câu đã duyệt
+              </span>
+            </div>
+
+            <div className="py-3.5 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="font-bold text-slate-900">12. CTMH - CD - TAM LY KHACH HANG (MH12)</div>
+                <div className="text-xs text-slate-600">Tâm lý khách hàng · 5 chương</div>
+              </div>
+              <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">
+                125 câu đã duyệt
+              </span>
+            </div>
+
+            <div className="py-3.5 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="font-bold text-slate-900">MH27 - DAO DUC KD VA VHDN.QTKD17</div>
+                <div className="text-xs text-slate-600">Đạo đức kinh doanh và văn hóa doanh nghiệp · 4 chương</div>
+              </div>
+              <span className="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">
+                100 câu đã duyệt
+              </span>
+            </div>
+          </div>
+
+          <div className="p-4 rounded-2xl bg-purple-50 border border-purple-200 text-xs sm:text-sm text-purple-950 space-y-1.5">
+            <div className="font-bold">Bảo mật khóa bí mật và liên hệ hỗ trợ</div>
+            <p className="leading-relaxed">
+              Mọi khóa bí mật kết nối máy chủ được lưu trên Cloudflare Pages Secrets, không đưa vào mã nguồn giao diện. Email hỗ trợ kỹ thuật và học liệu:{' '}
+              <a href="mailto:thietht@kthcm.edu.vn" className="font-bold text-purple-primary underline">
+                thietht@kthcm.edu.vn
+              </a>
+              .
+            </p>
           </div>
         </div>
       )}

@@ -43,28 +43,28 @@ export const tlkhTextbook = {
         { term: 'Khách hàng', definition: 'Cá nhân hoặc tổ chức có nhu cầu, có khả năng thanh toán và thực hiện hành vi mua sắm hàng hóa/dịch vụ trên thị trường.' },
         { term: 'Tâm lý khách hàng', definition: 'Toàn bộ các hiện tượng tinh thần (nhận thức, cảm xúc, động cơ, thái độ) nảy sinh trong quá trình tiếp xúc, lựa chọn, mua và tiêu dùng sản phẩm.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="140" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">1.1 & 1.2. KHÁI NIỆM</text>
-        <text x="140" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 1.1. Khách hàng (B2C & B2B)</text>
-        <text x="140" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Người tiêu dùng cuối cùng</text>
-        <text x="140" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• 1.2. Tâm lý khách hàng</text>
-        <text x="140" y="185" fill="#6633A6" fontSize="11" textAnchor="middle">• Lăng kính chủ quan của người mua</text>
-        <path d="M250 120 L300 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="300" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="415" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">1.3. TẦM QUAN TRỌNG</text>
-        <text x="415" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• Tối ưu hóa chiến lược Marketing 4P</text>
-        <text x="415" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• Định vị thương hiệu trúng đích</text>
-        <text x="415" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• Nâng cao trải nghiệm khách hàng (CX)</text>
-        <text x="415" y="180" fill="#6633A6" fontSize="11" textAnchor="middle">• Xây dựng lòng trung thành (LTV)</text>
-        <path d="M530 120 L570 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="570" y="25" width="200" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="670" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">1.4. CÔNG CỤ NGHIÊN CỨU</text>
-        <text x="670" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• Phỏng vấn nhóm tập trung (FGD)</text>
-        <text x="670" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• Quan sát hành vi tại điểm bán</text>
-        <text x="670" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• Bản đồ hành trình (Customer Journey)</text>
-        <text x="670" y="180" fill="#6633A6" fontSize="11" textAnchor="middle">• Phân tích dữ liệu lớn (Big Data)</text>
+        <rect x="30" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="140" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">1.1 và 1.2. KHÁI NIỆM</text>
+        <text x="140" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 1.1. Khách hàng (B2C và B2B)</text>
+        <text x="140" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Người tiêu dùng cuối cùng</text>
+        <text x="140" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• 1.2. Tâm lý khách hàng</text>
+        <text x="140" y="185" fill="#6633A6" font-size="11" text-anchor="middle">• Lăng kính chủ quan của người mua</text>
+        <path d="M250 120 L300 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="300" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="415" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">1.3. TẦM QUAN TRỌNG</text>
+        <text x="415" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• Tối ưu hóa chiến lược Marketing 4P</text>
+        <text x="415" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• Định vị thương hiệu trúng đích</text>
+        <text x="415" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• Nâng cao trải nghiệm khách hàng (CX)</text>
+        <text x="415" y="180" fill="#6633A6" font-size="11" text-anchor="middle">• Xây dựng lòng trung thành (LTV)</text>
+        <path d="M530 120 L570 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="570" y="25" width="200" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="670" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">1.4. CÔNG CỤ NGHIÊN CỨU</text>
+        <text x="670" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• Phỏng vấn nhóm tập trung (FGD)</text>
+        <text x="670" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• Quan sát hành vi tại điểm bán</text>
+        <text x="670" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• Bản đồ hành trình (Customer Journey)</text>
+        <text x="670" y="180" fill="#6633A6" font-size="11" text-anchor="middle">• Phân tích dữ liệu lớn (Big Data)</text>
       </svg>`,
       sections: [
         {
@@ -136,21 +136,21 @@ export const tlkhTextbook = {
         { term: 'Nhu cầu', definition: 'Cảm giác thiếu hụt một thứ gì đó mà con người cảm nhận được và cần được thỏa mãn.' },
         { term: 'Động cơ mua hàng', definition: 'Lực lượng thúc đẩy bên trong, thôi thúc cá nhân hành động mua sắm nhằm thỏa mãn nhu cầu đang bức thiết.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="30" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="200" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">2.1. BẢN CHẤT CỦA ĐỘNG CƠ</text>
-        <text x="200" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• Nhu cầu -> Ước muốn -> Động cơ</text>
-        <text x="200" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• Động cơ lý tính vs Cảm tính</text>
-        <text x="200" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• Động cơ tích cực vs Tiêu cực</text>
-        <text x="200" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• Xung đột động cơ (Tiếp cận - Tránh né)</text>
-        <path d="M370 120 L430 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="430" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="600" y="60" fill="#32105F" fontSize="14" fontWeight="bold" textAnchor="middle">2.2. LÝ THUYẾT & CHIẾN LƯỢC</text>
-        <text x="600" y="95" fill="#6633A6" fontSize="12" textAnchor="middle">• Tháp nhu cầu 5 tầng Maslow</text>
-        <text x="600" y="125" fill="#6633A6" fontSize="12" textAnchor="middle">• Thuyết tiềm thức Sigmund Freud</text>
-        <text x="600" y="155" fill="#6633A6" fontSize="12" textAnchor="middle">• Thuyết 3 nhu cầu David McClelland</text>
-        <text x="600" y="185" fill="#6633A6" fontSize="12" textAnchor="middle">• Chiến lược khơi gợi nhu cầu tiềm ẩn</text>
+        <rect x="30" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="200" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">2.1. BẢN CHẤT CỦA ĐỘNG CƠ</text>
+        <text x="200" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• Nhu cầu -> Ước muốn -> Động cơ</text>
+        <text x="200" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• Động cơ lý tính vs Cảm tính</text>
+        <text x="200" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• Động cơ tích cực vs Tiêu cực</text>
+        <text x="200" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• Xung đột động cơ (Tiếp cận - Tránh né)</text>
+        <path d="M370 120 L430 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="430" y="30" width="340" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="600" y="60" fill="#32105F" font-size="14" font-weight="bold" text-anchor="middle">2.2. LÝ THUYẾT và CHIẾN LƯỢC</text>
+        <text x="600" y="95" fill="#6633A6" font-size="12" text-anchor="middle">• Tháp nhu cầu 5 tầng Maslow</text>
+        <text x="600" y="125" fill="#6633A6" font-size="12" text-anchor="middle">• Thuyết tiềm thức Sigmund Freud</text>
+        <text x="600" y="155" fill="#6633A6" font-size="12" text-anchor="middle">• Thuyết 3 nhu cầu David McClelland</text>
+        <text x="600" y="185" fill="#6633A6" font-size="12" text-anchor="middle">• Chiến lược khơi gợi nhu cầu tiềm ẩn</text>
       </svg>`,
       sections: [
         {
@@ -207,28 +207,28 @@ export const tlkhTextbook = {
         { term: 'Cá tính thương hiệu', definition: 'Tập hợp các đặc tính mang tính nhân cách con người được gán cho một thương hiệu cụ thể (mô hình Aaker).' },
         { term: 'Marketing cảm xúc', definition: 'Chiến lược tiếp thị tập trung khơi gợi các rung cảm sâu sắc nhằm xây dựng mối liên kết gắn bó bền chặt giữa khách hàng và thương hiệu.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="20" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="135" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">3.1 - 3.3. CÁ TÍNH TIÊU DÙNG</text>
-        <text x="135" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• 3.1. Tiếp cận đa đặc điểm (Big Five)</text>
-        <text x="135" y="115" fill="#6633A6" fontSize="10" textAnchor="middle">• 3.2. Tiếp cận một đặc điểm</text>
-        <text x="135" y="145" fill="#6633A6" fontSize="10" textAnchor="middle">• 3.3. Áp dụng cá tính trong nghiệp vụ</text>
-        <text x="135" y="175" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">• Mô hình 5 cá tính thương hiệu Aaker</text>
-        <path d="M250 120 L290 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="290" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="405" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">3.4. THỂ LOẠI CẢM XÚC</text>
-        <text x="405" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• Cảm xúc tích cực: Hào hứng, tự hào</text>
-        <text x="405" y="115" fill="#6633A6" fontSize="10" textAnchor="middle">• Cảm xúc ấm áp, hoài niệm (Nostalgia)</text>
-        <text x="405" y="145" fill="#6633A6" fontSize="10" textAnchor="middle">• Nỗi sợ hãi (Fear appeal)</text>
-        <text x="405" y="175" fill="#6633A6" fontSize="10" textAnchor="middle">• Tâm lý sợ bỏ lỡ cơ hội (FOMO)</text>
-        <path d="M520 120 L560 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="560" y="25" width="210" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="665" y="55" fill="#32105F" fontSize="12" fontWeight="bold" textAnchor="middle">3.5. MARKETING CẢM XÚC</text>
-        <text x="665" y="85" fill="#6633A6" fontSize="10" textAnchor="middle">• Quảng cáo chạm vào trái tim</text>
-        <text x="665" y="115" fill="#6633A6" fontSize="10" textAnchor="middle">• Kể chuyện thương hiệu (Storytelling)</text>
-        <text x="665" y="145" fill="#6633A6" fontSize="10" textAnchor="middle">• Mua sắm ngẫu hứng (Impulse buying)</text>
-        <text x="665" y="175" fill="#32105F" fontSize="10" fontWeight="bold" textAnchor="middle">• Gắn kết lòng trung thành</text>
+        <rect x="20" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="135" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">3.1 - 3.3. CÁ TÍNH TIÊU DÙNG</text>
+        <text x="135" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• 3.1. Tiếp cận đa đặc điểm (Big Five)</text>
+        <text x="135" y="115" fill="#6633A6" font-size="10" text-anchor="middle">• 3.2. Tiếp cận một đặc điểm</text>
+        <text x="135" y="145" fill="#6633A6" font-size="10" text-anchor="middle">• 3.3. Áp dụng cá tính trong nghiệp vụ</text>
+        <text x="135" y="175" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">• Mô hình 5 cá tính thương hiệu Aaker</text>
+        <path d="M250 120 L290 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="290" y="25" width="230" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="405" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">3.4. THỂ LOẠI CẢM XÚC</text>
+        <text x="405" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• Cảm xúc tích cực: Hào hứng, tự hào</text>
+        <text x="405" y="115" fill="#6633A6" font-size="10" text-anchor="middle">• Cảm xúc ấm áp, hoài niệm (Nostalgia)</text>
+        <text x="405" y="145" fill="#6633A6" font-size="10" text-anchor="middle">• Nỗi sợ hãi (Fear appeal)</text>
+        <text x="405" y="175" fill="#6633A6" font-size="10" text-anchor="middle">• Tâm lý sợ bỏ lỡ cơ hội (FOMO)</text>
+        <path d="M520 120 L560 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="560" y="25" width="210" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="665" y="55" fill="#32105F" font-size="12" font-weight="bold" text-anchor="middle">3.5. MARKETING CẢM XÚC</text>
+        <text x="665" y="85" fill="#6633A6" font-size="10" text-anchor="middle">• Quảng cáo chạm vào trái tim</text>
+        <text x="665" y="115" fill="#6633A6" font-size="10" text-anchor="middle">• Kể chuyện thương hiệu (Storytelling)</text>
+        <text x="665" y="145" fill="#6633A6" font-size="10" text-anchor="middle">• Mua sắm ngẫu hứng (Impulse buying)</text>
+        <text x="665" y="175" fill="#32105F" font-size="10" font-weight="bold" text-anchor="middle">• Gắn kết lòng trung thành</text>
       </svg>`,
       sections: [
         {
@@ -271,23 +271,27 @@ Thuyết Tự ý niệm (Self-concept): Khách hàng có xu hướng lựa chọ
         {
           id: '3.4',
           title: '3.4. Các thể loại cảm xúc',
-          content: `Cảm xúc của khách hàng là những phản ứng tâm sinh lý mạnh mẽ trước các kích thích marketing:
-- Các nhóm cảm xúc thường được khai thác:
-  + Cảm xúc vui mừng, hào hứng, tự hào.
-  + Cảm xúc ấm áp, yêu thương gia đình, lòng tri ân.
-  + Cảm xúc hoài niệm (Nostalgia): Nhớ về tuổi thơ, những giá trị xưa cũ bình dị.
-  + Cảm xúc lo lắng, sợ hãi (Fear appeal): Thường dùng trong bảo hiểm, y tế, diệt khuẩn.
-  + Cảm xúc bất ngờ, thích thú trước những điều kỳ diệu.`,
+          content: `Cảm xúc của khách hàng là những phản ứng tâm sinh lý có cường độ mạnh, xuất hiện tương đối tự phát và gắn liền với các trạng thái đánh giá tích cực hoặc tiêu cực trước sản phẩm, dịch vụ hay thông điệp truyền thông.
+- Mô hình phân loại cảm xúc theo khung PAD (Mehrabian và Russell):
+  + Pleasure (Sự hài lòng, thích thú): Mức độ cảm thấy vui vẻ, thỏa mãn hay khó chịu khi trải nghiệm sản phẩm.
+  + Arousal (Mức độ hưng phấn): Trạng thái năng lượng từ bình thản, thư giãn đến phấn khích, hồi hộp.
+  + Dominance (Cảm giác làm chủ): Mức độ khách hàng cảm thấy tự do, tự tin kiểm soát lựa chọn của mình.
+- Các thể loại cảm xúc chủ yếu được nghiên cứu trong tâm lý khách hàng:
+  + Cảm xúc tích cực hướng tới gắn kết: Vui mừng, hào hứng, tự hào, ấm áp, yêu thương gia đình và lòng tri ân.
+  + Cảm xúc hoài niệm (Nostalgia): Gợi nhớ ký ức tuổi thơ và những giá trị truyền thống gần gũi.
+  + Cảm xúc lo âu, sợ hãi (Fear appeal): Thường xuất hiện trong quyết định mua bảo hiểm, chăm sóc y tế, an ninh và sản phẩm bảo vệ sức khỏe.
+  + Cảm xúc ngạc nhiên, thích thú: Tạo điểm nhấn trí nhớ mạnh mẽ khi khách hàng trải nghiệm tính năng vượt kỳ vọng.`,
           examples: 'Quảng cáo Tết của bánh AFC hay dầu ăn Neptune đánh trúng cảm xúc hoài niệm và tình thân gia đình sum vầy: "Về nhà đón Tết - Gia đình là trên hết", khiến người xem xúc động rơi nước mắt.',
           caseStudy: 'Nhãn hàng Lifebuoy sử dụng khéo léo thông điệp cảnh báo nỗi sợ vi khuẩn lây bệnh cho trẻ nhỏ kết hợp cảm xúc yêu thương của người mẹ để định vị nước rửa tay thành thói quen bảo vệ gia đình.'
         },
         {
           id: '3.5',
           title: '3.5. Cảm xúc và chiến lược Marketing',
-          content: `Marketing cảm xúc (Emotional Marketing) tạo ra sự khác biệt vượt trội khi sản phẩm trên thị trường ngày càng bão hòa về tính năng:
-- Nghệ thuật kể chuyện (Brand Storytelling): Biến khách hàng thành nhân vật chính vượt qua thử thách cùng sự đồng hành của thương hiệu.
-- Thúc đẩy hành vi mua sắm ngẫu hứng (Impulse buying): Tạo không gian mua sắm giàu cảm xúc với ánh sáng dịu, âm nhạc thư thái và mùi hương quyến rũ.
-- Biến khách hàng hài lòng thành "Người hâm mộ cuồng nhiệt" (Brand Fans).`,
+          content: `Trong bối cảnh các sản phẩm ngày càng tương đồng về đặc tính kỹ thuật, chiến lược tiếp thị dựa trên cảm xúc (Emotional Marketing) đóng vai trò tạo lợi thế khác biệt bền vững:
+- Vai trò của cảm xúc trong hành vi tiêu dùng: Cảm xúc hoạt động như chất xúc tác rút ngắn quá trình cân nhắc lý tính, gia tăng mức độ ghi nhớ quảng cáo và củng cố lòng trung thành với thương hiệu.
+- Nghệ thuật kể chuyện thương hiệu (Brand Storytelling): Xây dựng mạch truyện chân thực, trong đó khách hàng là nhân vật trung tâm vượt qua trở ngại cùng sự đồng hành của thương hiệu.
+- Thiết kế không gian trải nghiệm tại điểm bán (Store Atmospherics): Phối hợp ánh sáng, âm nhạc, màu sắc và mùi hương để nâng cao mức độ hài lòng (Pleasure) và thúc đẩy hành vi mua sắm ngẫu hứng (Impulse buying).
+- Quản trị cảm xúc tiêu cực sau mua: Xây dựng quy trình xử lý khiếu nại nhanh chóng, chân thành để chuyển hóa sự thất vọng thành niềm tin và gắn bó lâu dài (Nghịch lý phục hồi dịch vụ - Service Recovery Paradox).`,
           examples: 'Khách hàng ghé rạp xem phim rủ nhau mua thêm ly nước ngọt và bắp rang bơ khổng lồ vì mùi thơm ngào ngạt của bắp bơ và bầu không khí náo nhiệt kích hoạt cảm xúc mua sắm ngẫu hứng.',
           caseStudy: 'Chiến dịch "Real Beauty" của Dove tôn vinh vẻ đẹp tự nhiên của phụ nữ không phụ thuộc vào chuẩn mực người mẫu đã tạo ra làn sóng đồng cảm toàn cầu, đưa doanh số Dove tăng trưởng gấp đôi.'
         }
@@ -308,31 +312,31 @@ Thuyết Tự ý niệm (Self-concept): Khách hàng có xu hướng lựa chọ
         { term: 'Sự chú ý có chọn lọc', definition: 'Cơ chế sàng lọc tâm lý, trong đó khách hàng chỉ tập trung vào một phần nhỏ các thông điệp có liên quan trực tiếp đến nhu cầu của họ.' },
         { term: 'Ngưỡng sai biệt (JND)', definition: 'Mức độ biến đổi nhỏ nhất giữa hai kích thích mà người tiêu dùng có thể nhận biết được.' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="25" y="30" width="165" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="107" y="60" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.1. TIẾP XÚC</text>
-        <text x="107" y="95" fill="#6633A6" fontSize="11" textAnchor="middle">• Ngưỡng tuyệt đối</text>
-        <text x="107" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Tiếp xúc chọn lọc</text>
-        <text x="107" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• Tiếp xúc chủ động</text>
-        <path d="M190 120 L220 120" stroke="#8B5CF6" strokeWidth="2.5"/>
-        <rect x="220" y="30" width="165" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="302" y="60" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.2. SỰ CHÚ Ý</text>
-        <text x="302" y="95" fill="#6633A6" fontSize="11" textAnchor="middle">• Chú ý có chọn lọc</text>
-        <text x="302" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Yếu tố kích thích</text>
-        <text x="302" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• Kích thước, màu sắc</text>
-        <path d="M385 120 L415 120" stroke="#8B5CF6" strokeWidth="2.5"/>
-        <rect x="415" y="30" width="175" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="502" y="60" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.3. HIỂU, DIỄN GIẢI</text>
-        <text x="502" y="95" fill="#6633A6" fontSize="11" textAnchor="middle">• Nguyên lý Gestalt</text>
-        <text x="502" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Bóp méo nhận thức</text>
-        <text x="502" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• Định kiến & Ấn tượng</text>
-        <path d="M590 120 L620 120" stroke="#8B5CF6" strokeWidth="2.5"/>
-        <rect x="620" y="30" width="155" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="697" y="60" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">4.4. CHIẾN LƯỢC</text>
-        <text x="697" y="95" fill="#6633A6" fontSize="11" textAnchor="middle">• Định vị thương hiệu</text>
-        <text x="697" y="125" fill="#6633A6" fontSize="11" textAnchor="middle">• Giá tâm lý chữ số 9</text>
-        <text x="697" y="155" fill="#6633A6" fontSize="11" textAnchor="middle">• Marketing đa giác quan</text>
+        <rect x="25" y="30" width="165" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="107" y="60" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.1. TIẾP XÚC</text>
+        <text x="107" y="95" fill="#6633A6" font-size="11" text-anchor="middle">• Ngưỡng tuyệt đối</text>
+        <text x="107" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Tiếp xúc chọn lọc</text>
+        <text x="107" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• Tiếp xúc chủ động</text>
+        <path d="M190 120 L220 120" stroke="#8B5CF6" stroke-width="2.5"/>
+        <rect x="220" y="30" width="165" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="302" y="60" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.2. SỰ CHÚ Ý</text>
+        <text x="302" y="95" fill="#6633A6" font-size="11" text-anchor="middle">• Chú ý có chọn lọc</text>
+        <text x="302" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Yếu tố kích thích</text>
+        <text x="302" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• Kích thước, màu sắc</text>
+        <path d="M385 120 L415 120" stroke="#8B5CF6" stroke-width="2.5"/>
+        <rect x="415" y="30" width="175" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="502" y="60" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.3. HIỂU, DIỄN GIẢI</text>
+        <text x="502" y="95" fill="#6633A6" font-size="11" text-anchor="middle">• Nguyên lý Gestalt</text>
+        <text x="502" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Bóp méo nhận thức</text>
+        <text x="502" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• Định kiến và Ấn tượng</text>
+        <path d="M590 120 L620 120" stroke="#8B5CF6" stroke-width="2.5"/>
+        <rect x="620" y="30" width="155" height="180" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="697" y="60" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">4.4. CHIẾN LƯỢC</text>
+        <text x="697" y="95" fill="#6633A6" font-size="11" text-anchor="middle">• Định vị thương hiệu</text>
+        <text x="697" y="125" fill="#6633A6" font-size="11" text-anchor="middle">• Giá tâm lý chữ số 9</text>
+        <text x="697" y="155" fill="#6633A6" font-size="11" text-anchor="middle">• Marketing đa giác quan</text>
       </svg>`,
       sections: [
         {
@@ -382,7 +386,7 @@ Thuyết Tự ý niệm (Self-concept): Khách hàng có xu hướng lựa chọ
   + Giá tham chiếu (Reference price): Đặt sản phẩm cạnh một sản phẩm siêu đắt để sản phẩm mục tiêu trông có vẻ hợp lý.
 - Marketing đa giác quan (Sensory Marketing): Tác động đồng thời lên thị giác (màu sắc tím sang trọng), thính giác (âm nhạc thư giãn), khứu giác (hương thơm độc quyền tại showroom), xúc giác và vị giác.`,
           examples: 'Showroom ô tô Mercedes-Benz xịt mùi hương nước hoa độc quyền và phục vụ trà thảo mộc thơm mát giúp khách hàng cảm nhận sâu sắc đẳng cấp xa xỉ của thương hiệu.',
-          caseStudy: 'Các chuỗi thời trang Zara, H&M niêm yết toàn bộ giá sản phẩm kết thúc bằng đuôi 99.000 VNĐ hoặc 499.000 VNĐ để tận dụng triệt để hiệu ứng tâm lý nhận thức chữ số bên trái.'
+          caseStudy: 'Các chuỗi thời trang Zara, Uniqlo niêm yết toàn bộ giá sản phẩm kết thúc bằng đuôi 99.000 VNĐ hoặc 499.000 VNĐ để tận dụng triệt để hiệu ứng tâm lý nhận thức chữ số bên trái.'
         }
       ],
       reviewQuestions: [
@@ -401,28 +405,28 @@ Thuyết Tự ý niệm (Self-concept): Khách hàng có xu hướng lựa chọ
         { term: 'Mô hình thái độ ABC', definition: 'Cấu trúc gồm 3 thành phần: Nhận thức (Cognition), Cảm xúc (Affect) và Hành vi (Behavior).' },
         { term: 'Mô hình ELM', definition: 'Mô hình khả năng suy ngẫm, chỉ ra hai tuyến đường thay đổi thái độ: Tuyến trung tâm (lập luận sâu) và Tuyến ngoại vi (hình ảnh, người nổi tiếng).' }
       ],
-      mindmapSvg: `<svg viewBox="0 0 800 240" className="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+      mindmapSvg: `<svg viewBox="0 0 800 240" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
         <rect width="800" height="240" rx="16" fill="#F1EAFE"/>
-        <rect x="25" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="135" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">5.1. THÁI ĐỘ (ABC)</text>
-        <text x="135" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• Cognition: Niềm tin, tri thức</text>
-        <text x="135" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• Affect: Cảm xúc yêu/ghét</text>
-        <text x="135" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• Behavior: Ý định mua sắm</text>
-        <text x="135" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">Mô hình đa thuộc tính Fishbein</text>
-        <path d="M245 120 L285 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="285" y="25" width="235" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="402" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">5.2. CHIẾN LƯỢC THAY ĐỔI</text>
-        <text x="402" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• 1. Thay đổi niềm tin về thuộc tính</text>
-        <text x="402" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• 2. Thay đổi tầm quan trọng thuộc tính</text>
-        <text x="402" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• 3. Bổ sung thuộc tính mới có giá trị</text>
-        <text x="402" y="180" fill="#6633A6" fontSize="11" textAnchor="middle">• 4. Thay đổi niềm tin đối thủ</text>
-        <path d="M520 120 L560 120" stroke="#8B5CF6" strokeWidth="3"/>
-        <rect x="560" y="25" width="215" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" strokeWidth="2"/>
-        <text x="667" y="55" fill="#32105F" fontSize="13" fontWeight="bold" textAnchor="middle">5.3 & 5.4. YẾU TỐ ẢNH HƯỞNG</text>
-        <text x="667" y="90" fill="#6633A6" fontSize="11" textAnchor="middle">• Đặc điểm cá nhân & Tình huống</text>
-        <text x="667" y="120" fill="#6633A6" fontSize="11" textAnchor="middle">• Nguồn truyền thông (KOLs/KOCs)</text>
-        <text x="667" y="150" fill="#6633A6" fontSize="11" textAnchor="middle">• Tuyến trung tâm vs Ngoại vi (ELM)</text>
-        <text x="667" y="180" fill="#32105F" fontSize="11" fontWeight="bold" textAnchor="middle">Thuyết cân bằng Heider</text>
+        <rect x="25" y="25" width="220" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="135" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">5.1. THÁI ĐỘ (ABC)</text>
+        <text x="135" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• Cognition: Niềm tin, tri thức</text>
+        <text x="135" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• Affect: Cảm xúc yêu/ghét</text>
+        <text x="135" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• Behavior: Ý định mua sắm</text>
+        <text x="135" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">Mô hình đa thuộc tính Fishbein</text>
+        <path d="M245 120 L285 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="285" y="25" width="235" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="402" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">5.2. CHIẾN LƯỢC THAY ĐỔI</text>
+        <text x="402" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• 1. Thay đổi niềm tin về thuộc tính</text>
+        <text x="402" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• 2. Thay đổi tầm quan trọng thuộc tính</text>
+        <text x="402" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• 3. Bổ sung thuộc tính mới có giá trị</text>
+        <text x="402" y="180" fill="#6633A6" font-size="11" text-anchor="middle">• 4. Thay đổi niềm tin đối thủ</text>
+        <path d="M520 120 L560 120" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="560" y="25" width="215" height="190" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+        <text x="667" y="55" fill="#32105F" font-size="13" font-weight="bold" text-anchor="middle">5.3 và 5.4. YẾU TỐ ẢNH HƯỞNG</text>
+        <text x="667" y="90" fill="#6633A6" font-size="11" text-anchor="middle">• Đặc điểm cá nhân và Tình huống</text>
+        <text x="667" y="120" fill="#6633A6" font-size="11" text-anchor="middle">• Nguồn truyền thông (KOLs/KOCs)</text>
+        <text x="667" y="150" fill="#6633A6" font-size="11" text-anchor="middle">• Tuyến trung tâm vs Ngoại vi (ELM)</text>
+        <text x="667" y="180" fill="#32105F" font-size="11" font-weight="bold" text-anchor="middle">Thuyết cân bằng Heider</text>
       </svg>`,
       sections: [
         {
@@ -488,11 +492,11 @@ Thuyết Tự ý niệm (Self-concept): Khách hàng có xu hướng lựa chọ
     }
   ],
   references: [
-    'Mothersbaugh, D. L., Hawkins, D. I., & Kleiser, S. B. (2020). Consumer Behavior: Building Marketing Strategy (14th ed.). McGraw-Hill Education.',
+    'Mothersbaugh, D. L., Hawkins, D. I. và Kleiser, S. B. (2020). Consumer Behavior: Building Marketing Strategy (14th ed.). McGraw-Hill Education.',
     'Bùi Xuân Phong. (2016). Tâm lý khách hàng và nghệ thuật phục vụ 5 sao. NXB Lao Động.',
-    'Schiffman, L. G., & Wisenblit, J. (2019). Consumer Behavior (12th ed.). Pearson. https://doi.org/10.1080/0267257X.2019.1624890',
+    'Schiffman, L. G. và Wisenblit, J. (2019). Consumer Behavior (12th ed.). Pearson. https://doi.org/10.1080/0267257X.2019.1624890',
     'Aaker, J. L. (1997). Dimensions of brand personality. Journal of Marketing Research, 34(3), 347-356. https://doi.org/10.1177/002224379703400304',
-    'Petty, R. E., & Cacioppo, J. T. (1986). The Elaboration Likelihood Model of persuasion. Advances in Experimental Social Psychology, 19, 123-205. https://doi.org/10.1016/S0065-2601(08)60214-2',
-    'Kotler, P., & Armstrong, G. (2021). Principles of Marketing (18th ed.). Pearson.'
+    'Petty, R. E. và Cacioppo, J. T. (1986). The Elaboration Likelihood Model of persuasion. Advances in Experimental Social Psychology, 19, 123-205. https://doi.org/10.1016/S0065-2601(08)60214-2',
+    'Kotler, P. và Armstrong, G. (2021). Principles of Marketing (18th ed.). Pearson.'
   ]
 };
