@@ -60,8 +60,10 @@ export default function LearningHubPage({ onSelectCourse, onOpenQuizModal }) {
             >
               <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-purple-100">
                 <div className="flex items-center space-x-4">
-                  <CourseIcon3D courseId={course.id} size={56} />
-                  <div>
+                  <div className="shrink-0">
+                    <CourseIcon3D courseId={course.id} size={56} />
+                  </div>
+                  <div className="min-w-0">
                     <span className="text-xs font-bold text-purple-primary uppercase tracking-wider">
                       Mã môn: {course.code} · {course.credits} Tín chỉ · {approvedTotal} câu đã duyệt
                     </span>

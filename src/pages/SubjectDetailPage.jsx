@@ -37,8 +37,10 @@ export default function SubjectDetailPage({ courseId, onBack, onOpenQuizModal })
       <div className="bg-gradient-royal rounded-3xl p-6 sm:p-10 text-white shadow-3d-lg relative overflow-hidden">
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="flex items-start space-x-4 sm:space-x-5">
-            <CourseIcon3D courseId={courseId} size={68} />
-            <div className="space-y-1.5">
+            <div className="shrink-0">
+              <CourseIcon3D courseId={courseId} size={64} />
+            </div>
+            <div className="space-y-1.5 min-w-0">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-white/20 text-purple-100 uppercase">
                   {courseObj.code}

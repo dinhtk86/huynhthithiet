@@ -37,16 +37,16 @@ export default function Navbar({
           <button
             type="button"
             onClick={() => handleNav('home')}
-            className="flex items-center space-x-3 group text-left focus:outline-none min-h-[44px]"
+            className="flex items-center space-x-2.5 sm:space-x-3 group text-left focus:outline-none min-h-[44px] min-w-0"
           >
-            <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#8B5CF6] via-[#6633A6] to-[#32105F] flex items-center justify-center shadow-3d-sm group-hover:scale-105 transition-transform duration-200 ring-2 ring-purple-300/50 shrink-0">
-              <GraduationCap className="w-6 h-6 text-white drop-shadow" />
+            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-[#8B5CF6] via-[#6633A6] to-[#32105F] flex items-center justify-center shadow-3d-sm group-hover:scale-105 transition-transform duration-200 ring-2 ring-purple-300/50 shrink-0">
+              <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6 text-white drop-shadow" />
             </div>
-            <div>
-              <span className="block text-lg sm:text-xl font-heading font-black tracking-tight text-purple-950 group-hover:text-purple-primary transition-colors">
+            <div className="min-w-0">
+              <span className="block text-base sm:text-xl font-heading font-black tracking-tight text-purple-950 group-hover:text-purple-primary transition-colors truncate">
                 HUỲNH THỊ THIỆT
               </span>
-              <span className="block text-xs font-semibold text-purple-700 tracking-wide">
+              <span className="block text-[11px] sm:text-xs font-semibold text-purple-700 tracking-wide truncate">
                 Học Tập và Khảo Thí Trực Tuyến
               </span>
             </div>
@@ -172,19 +172,19 @@ export default function Navbar({
           </nav>
 
           {/* Nút điều khiển trên Mobile */}
-          <div className="flex items-center lg:hidden space-x-2">
+          <div className="flex items-center lg:hidden space-x-1.5 shrink-0 ml-2">
             <button
               type="button"
               onClick={() => (hasActiveQuiz && currentView !== 'active-quiz' ? onResumeQuiz() : handleNav('quiz'))}
-              className="px-3.5 py-2 text-xs font-bold rounded-xl bg-purple-primary text-white flex items-center space-x-1 min-h-[44px]"
+              className="px-3 py-2 text-xs font-bold rounded-xl bg-purple-primary text-white flex items-center space-x-1 min-h-[44px] whitespace-nowrap shrink-0"
             >
-              <Sparkles className="w-3.5 h-3.5" />
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
               <span>{hasActiveQuiz && currentView !== 'active-quiz' ? 'Làm tiếp' : 'Làm bài'}</span>
             </button>
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl text-purple-950 hover:bg-purple-100/80 focus:outline-none"
+              className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl text-purple-950 hover:bg-purple-100/80 focus:outline-none shrink-0"
               aria-label="Mở hoặc đóng menu điều hướng"
               aria-expanded={isMobileMenuOpen}
             >
